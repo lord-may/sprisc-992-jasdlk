@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.758344,32.619683],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-28T16:13:37.387-06:00","outageName":"XFMR5981100748","outagePoint":{"lat":32.61968268205902,"lng":-99.75834387875116},"outageRecID":"2026-11-28-0116","outageStartTime":"2026-11-28T16:12:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["CR 347/ HOUSE"],"verified":false},"type":"Feature"}
 ]}
