@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.070377,34.98422],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":12,"customersOutNow":12,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-28T16:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-28T12:04:34.057-08:00","outageName":"2026-11-28-0869","outagePoint":{"lat":34.98421963432473,"lng":-92.07037727538795},"outageRecID":"2026-11-28-0869","outageStartTime":"2026-11-28T11:59:10-08:00","outageWorkStatus":"","streetsAffected":["HIGHWAY 5 LOT 06","HIGHWAY 5 LOT 07","HIGHWAY 5 LOT 08","HIGHWAY 5 LOT 09","HIGHWAY 5 LOT 10","HIGHWAY 5 LOT 11","HIGHWAY 5 LOT 12","HIGHWAY 5 LOT 13","HIGHWAY 5 LOT 14","HIGHWAY 5 LOT 15","HIGHWAY 5 LOT 16","HIGHWAY 5 LOT 17"],"verified":true},"type":"Feature"}
+
 ]}
