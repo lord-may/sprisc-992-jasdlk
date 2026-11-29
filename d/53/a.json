@@ -1,10 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.999976,34.02394],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781180","nbrOut":12,"planned":false,"timeOff":1795971934407},"type":"Feature"},
-{"geometry":{"coordinates":[-93.087993,34.139895],"type":"Point"},"properties":{"cause":"Power Supplier               ","crewAssigned":true,"id":"781327","nbrOut":1992,"planned":false,"timeOff":1795973208699},"type":"Feature"},
 {"geometry":{"coordinates":[-93.042008,34.177679],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781355","nbrOut":12,"planned":false,"timeOff":1795974027270},"type":"Feature"},
-{"geometry":{"coordinates":[-93.614972,34.075044],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781379","nbrOut":25,"planned":false,"timeOff":1795978497061},"type":"Feature"},
-{"geometry":{"coordinates":[-93.640987,34.017417],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781381","nbrOut":28,"planned":false,"timeOff":1795978160674},"type":"Feature"},
 {"geometry":{"coordinates":[-93.157936,34.034295],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781385","nbrOut":1,"planned":false,"timeOff":1795979082804},"type":"Feature"},
-{"geometry":{"coordinates":[-93.075794,33.815007],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781386","nbrOut":92,"planned":false,"timeOff":1795977205806},"type":"Feature"},
-{"geometry":{"coordinates":[-93.191847,34.006896],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781388","nbrOut":1,"planned":false,"timeOff":1795980642116},"type":"Feature"}
+{"geometry":{"coordinates":[-93.191847,34.006896],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"781388","nbrOut":1,"planned":false,"timeOff":1795980642116},"type":"Feature"},
+{"geometry":{"coordinates":[-93.062481,33.850407],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":false,"id":"781389","nbrOut":1,"planned":false,"timeOff":1795985572000},"type":"Feature"}
 ]}
