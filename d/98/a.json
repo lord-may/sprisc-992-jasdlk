@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.079289,32.879636],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-29T07:07:05.15-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-29T05:55:37.887-06:00","outageName":"FDR7704","outagePoint":{"lat":32.879636298350135,"lng":-96.07928943902647},"outageRecID":"2026-11-29-3515","outageStartTime":"2026-11-29T04:06:44-06:00","outageWorkStatus":"Dispatcher Reviewing","streetsAffected":null,"verified":false},"type":"Feature"}
+
 ]}
