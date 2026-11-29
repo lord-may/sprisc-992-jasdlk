@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.933532,33.983969],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":47,"customersOutNow":47,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-29T10:32:06.793-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-29T06:37:45.38-06:00","outageName":"","outagePoint":{"lat":33.983968704320745,"lng":-91.9335320747272},"outageRecID":"2026-11-29-0385","outageStartTime":"2026-11-29T06:31:56-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["ACE DR.","ADMIRAL LANE","ADMIRAL LN","ALEXANDER RD.","AUBURN LN","AUTUMN HILLS RD.","COUNTY LINE RD","COUNTY LINE RD.","FEENYVILLE","FEENYVILLE RD"],"verified":false},"type":"Feature"}
 ]}
