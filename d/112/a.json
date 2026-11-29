@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.914592,34.074896],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"JJ","CaseNumber":"261129-P0002","CaseStatus":"Predicted","Cause":"","CutomersAffected":1348,"ElementName":"FUS-34838","EndTime":"/Date(-62135571600000)/","OutageTime":"11/29/2026 7:49:00 AM","PoleNumber":"34838","RestorationTime":null,"StartTime":"/Date(-62135571600000)/","X":-106.91459188834735,"Y":34.07489570493324,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"},
-{"geometry":{"coordinates":[-106.90589,34.071455],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"JJ","CaseNumber":"261129-P0006","CaseStatus":"Predicted","Cause":"","CutomersAffected":2,"ElementName":"T-33620","EndTime":"/Date(-62135571600000)/","OutageTime":"11/29/2026 7:54:00 AM","PoleNumber":"33620","RestorationTime":null,"StartTime":"/Date(-62135571600000)/","X":-106.90588952144195,"Y":34.07145494741394,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
+
 ]}
