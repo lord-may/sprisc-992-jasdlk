@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.766648,35.420396],"type":"Point"},"properties":{"comment":"Crew on site at 1:10 am. Pole will need to be replaced. Two more crews dispatched to outage.","crewAssigned":true,"id":"381531","nbrOut":341,"planned":false,"timeOff":1795931982174},"type":"Feature"}
+{"geometry":{"coordinates":[-92.766648,35.420396],"type":"Point"},"properties":{"comment":"Crew on site at 1:10 am. Pole will need to be replaced. Two more crews dispatched to outage.","crewAssigned":true,"id":"381531","nbrOut":341,"planned":false,"timeOff":1795931982174},"type":"Feature"},
+{"geometry":{"coordinates":[-92.602094,35.642553],"type":"Point"},"properties":{"crewAssigned":false,"id":"381537","nbrOut":61,"planned":false,"timeOff":1795949132625},"type":"Feature"}
 ]}
