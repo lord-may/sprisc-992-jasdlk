@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.45839,35.090733],"type":"Point"},"properties":{"cause":"Scheduled","code":"135","crewAssigned":true,"customersOutInitially":6,"customersOutNow":6,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T15:15:00-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T10:20:26.61-06:00","outageName":"XFMR3652 - W204","outagePoint":{"lat":35.09073330613565,"lng":-92.45839049564579},"outageRecID":"2026-11-30-0181","outageStartTime":"2026-11-30T10:11:21-06:00","outageWorkStatus":"","streetsAffected":["PRINCE ST STE 10","PRINCE ST STE 11","PRINCE ST STE 12","PRINCE ST STE 13","PRINCE ST STE 15","PRINCE ST STE 9"],"verified":true},"type":"Feature"}
+
 ]}

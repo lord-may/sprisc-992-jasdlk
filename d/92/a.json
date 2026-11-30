@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-105.318185,35.802951],"type":"Point"},"properties":{"incident":{"affected_count":1,"etr":"","incident_category":"Power Outage","incident_department":"Power","polygon_coords":[],"sk_id":"incident-power-poweroutage-7ddb3b5e-321a-4ad8-ae8d-43761ff335e8","start_time":1796075665,"status":"New","title":"Resident Reported Power Outage"},"map":{"center":{"lat":35.80295104,"lng":-105.318185},"radius":200,"type":"circle"}},"type":"Feature"},
-{"geometry":{"coordinates":[-105.341323,35.852757],"type":"Point"},"properties":{"incident":{"affected_count":40,"etr":"","incident_category":"Power Outage","incident_department":"Power","polygon_coords":[],"sk_id":"incident-power-poweroutage-2ba2cf99-8f32-409f-b643-c85de3c6db92","start_time":1796059567,"status":"New","title":"Resident Reported Power Outage"},"map":{"center":{"lat":35.852757167804874,"lng":-105.34132292439024},"radius":39732.95350864278,"type":"circle"}},"type":"Feature"}
+
 ]}
