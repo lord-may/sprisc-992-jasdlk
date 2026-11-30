@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.225952,34.847135],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":35,"customersOutNow":35,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T07:52:29-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T04:03:30.157-06:00","outageName":"","outagePoint":{"lat":34.84713452357265,"lng":-92.22595244596465},"outageRecID":"2026-11-30-0255","outageStartTime":"2026-11-30T03:47:17-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["FARRIS AVE","HILLCREST RD","HILLWOOD DR","HILLWOOD DR #B"],"verified":true},"type":"Feature"}
+
 ]}
