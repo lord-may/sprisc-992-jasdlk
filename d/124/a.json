@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.80838,33.518544],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"CaseNumber":"261130-P0003","CaseStatus":"Predicted","Cause":"","CutomersAffected":1,"ElementName":"T-1920834101","EndTime":"/Date(-62135575200000)/","OutageTime":"11/30/2026 10:52:00 AM","PoleNumber":"1920834101","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-92.80838001534104,"Y":33.51854431926128,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
