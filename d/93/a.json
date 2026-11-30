@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-98.43224,30.56007],[-98.43215,30.56029],[-98.43238,30.56027],[-98.43224,30.56007]]],"type":"Polygon"},{"coordinates":[-98.43226,30.56021],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Public caused damage","es-US":"Daño causado por el publico","orig":"FIRE - ACBO"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Dispatched","es-US":"Despachado","orig":"Assigned"},"cust_a":{"val":3},"etr":"2026-11-30T07:15:00Z","etr_confidence":null,"inc_id":"J.26.11.2826","n_out":1,"start_time":"2026-11-30T05:09:32Z","title":"Area Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-97.80193,29.98592],"type":"Point"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On-site","es-US":"En sitio","orig":"On-Site"},"cust_a":{"val":1},"etr":"2026-11-30T07:45:00Z","etr_confidence":null,"inc_id":"J.26.11.2827","n_out":1,"start_time":"2026-11-30T05:30:04.563Z","title":"Area Outage"},"type":"Feature"}
+
 ]}
