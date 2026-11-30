@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-90.720374,35.579983],"type":"Point"},"properties":{"cause":"500 Lightning","code":"500","crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T09:06:17.887-06:00","outageName":"I0713077FU123","outagePoint":{"lat":35.57998347786385,"lng":-90.72037415957571},"outageRecID":"2026-11-30-0258","outageStartTime":"2026-11-30T09:04:23-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
