@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.707631,29.029295],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":63,"customersOutNow":63,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T06:33:47.597-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T04:35:41.807-06:00","outageName":"RCL66607631001","outagePoint":{"lat":29.029295272202678,"lng":-97.70763054782623},"outageRecID":"2026-11-30-1428","outageStartTime":"2026-11-30T04:29:05-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
