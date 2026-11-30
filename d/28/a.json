@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.590354,32.046751],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"732763","nbrOut":1},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-94.665956,31.920587],[-94.665686,31.920633],[-94.665902,31.92074],[-94.665956,31.920587]]],"type":"Polygon"},{"coordinates":[-94.665848,31.920648],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"732764","nbrOut":3},"type":"Feature"}
+{"geometry":{"coordinates":[-94.590354,32.046751],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"732763","nbrOut":1},"type":"Feature"}
 ]}
