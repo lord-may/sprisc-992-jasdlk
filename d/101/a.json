@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.289913,34.808635],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T03:03:50-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-29T23:04:27.363-06:00","outageName":"","outagePoint":{"lat":34.80863454149385,"lng":-92.28991264241353},"outageRecID":"2026-11-29-0254","outageStartTime":"2026-11-29T23:03:50-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["COORS DR"],"verified":false},"type":"Feature"}
+
 ]}
