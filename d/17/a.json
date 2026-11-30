@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.69552,29.950938],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"418515","lifeCycleStatus":"Crew Assigned","nbrOut":2,"planned":false,"timeOff":1796030280000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.69552,29.950938],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"418515","lifeCycleStatus":"Crew Enroute","nbrOut":2,"planned":false,"timeOff":1796030280000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.694424,29.959765],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"418516","nbrOut":1,"planned":false,"timeOff":1796030969946},"type":"Feature"},
 {"geometry":{"coordinates":[-98.69993,29.950285],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"418517","nbrOut":1,"planned":false,"timeOff":1796030880000},"type":"Feature"}
 ]}
