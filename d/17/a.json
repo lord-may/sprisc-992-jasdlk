@@ -3,5 +3,6 @@
 {"geometry":{"coordinates":[-98.903318,30.277717],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"418519","nbrOut":1,"planned":true,"timeOff":1796043830085},"type":"Feature"},
 {"geometry":{"coordinates":[-98.504026,30.515801],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418521","nbrOut":1,"planned":true,"timeOff":1796047236980},"type":"Feature"},
 {"geometry":{"coordinates":[-98.429286,30.677355],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"418522","nbrOut":1,"planned":true,"timeOff":1796052690000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.790373,30.76749],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"418523","nbrOut":1,"planned":false,"timeOff":1796052875000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.790373,30.76749],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"418523","nbrOut":1,"planned":false,"timeOff":1796052875000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.446974,30.850424],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418524","nbrOut":1,"planned":true,"timeOff":1796054459000},"type":"Feature"}
 ]}
