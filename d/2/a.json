@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.38939,35.08579],"type":"Point"},"properties":{"cause":{"EN-US":"wind damage to our equipment","orig":"wind damage to our equipment"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"ETR-NULL","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-11-29T13:00:34Z","title":"Area Outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-97.28457,35.4253],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"2026-11-30T12:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-11-30T00:52:20Z","title":"Area Outage"},"type":"Feature"}
 ]}
