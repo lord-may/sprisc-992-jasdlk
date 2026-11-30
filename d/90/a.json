@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-100.911638,35.034195],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-29T18:41:27.697-06:00","outageName":"XFMR2174049","outagePoint":{"lat":35.034194775219866,"lng":-100.91163843588512},"outageRecID":"2026-11-29-0251","outageStartTime":"2026-11-29T18:39:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}

@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.276136,30.602139],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-29T20:36:54.75-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-29T18:40:23.93-06:00","outageName":"8104","outagePoint":{"lat":30.60213894513729,"lng":-96.27613643743483},"outageRecID":"2026-11-29-0219","outageStartTime":"2026-11-29T18:36:17-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
