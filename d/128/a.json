@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.800756,36.921793],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"Truck 64","CaseNumber":"261130-P0001","CaseStatus":"Predicted","Cause":"","CutomersAffected":1,"ElementName":"T-123986","EndTime":"/Date(-62135575200000)/","OutageTime":"11/30/2026 5:00:44 AM","PoleNumber":"123986","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-99.80075613076399,"Y":36.92179262107837,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"},
-{"geometry":{"coordinates":[-99.76546,36.870407],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"","AssignedTo":"","CaseNumber":"261130-X0003","CaseStatus":"Calls Bundle","Cause":"","CutomersAffected":27,"ElementName":"","EndTime":"/Date(-62135575200000)/","OutageTime":"11/30/2026 5:02:36 AM","PoleNumber":"DEV98914-4","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-99.76546036445336,"Y":36.87040707264606,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
+
 ]}
