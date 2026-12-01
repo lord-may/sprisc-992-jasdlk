@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.038414,34.003163],"type":"Point"},"properties":{"cause":"100 Construction","code":"100","crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-01T12:46:31-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T08:46:57.667-06:00","outageName":"","outagePoint":{"lat":34.00316344636577,"lng":-92.03841415645724},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T08:46:31-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":["NORTON RD","PARKER LOOP"],"verified":true},"type":"Feature"}
 ]}
