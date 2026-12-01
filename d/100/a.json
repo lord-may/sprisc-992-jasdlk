@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.371151,30.743541],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T12:02:04.147-06:00","outageName":"T39848","outagePoint":{"lat":30.743540701380333,"lng":-93.37115075135323},"outageRecID":"2026-12-01-0013","outageStartTime":"2026-12-01T11:51:06-06:00","outageWorkStatus":"","streetsAffected":["PONDEROSA RD"],"verified":false},"type":"Feature"}
+
 ]}

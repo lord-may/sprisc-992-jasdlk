@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.605154,32.326192],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":9,"customersOutNow":9,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T13:04:50.52-06:00","outageName":"F839052","outagePoint":{"lat":32.32619166734308,"lng":-99.6051544021175},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T13:01:00-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["CR 216","CR 216 (SL ONLY)","CR 216 / MOBILE HOME","CR 238","HOUSE","PR 216"],"verified":false},"type":"Feature"}
 ]}
