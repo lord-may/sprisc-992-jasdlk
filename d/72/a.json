@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.302694,34.12264],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T21:55:12.253-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T18:29:23.737-06:00","outageName":"","outagePoint":{"lat":34.12264005680959,"lng":-92.30269390964891},"outageRecID":"2026-11-30-0604","outageStartTime":"2026-11-30T17:54:23-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["GRANT 19"],"verified":false},"type":"Feature"}
+
 ]}
