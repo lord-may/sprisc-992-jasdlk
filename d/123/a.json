@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-97.80125,32.76413],"type":"Point"},"properties":{"cause":"Maintenance","code":"110","crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-01T08:26:12.057-06:00","outageName":"05592","outagePoint":{"lat":32.76413041715858,"lng":-97.80124960964847},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T08:24:00-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
