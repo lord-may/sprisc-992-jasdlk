@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.178783,35.568232],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T04:51:31.977-08:00","outageName":"2026-12-01-0001","outagePoint":{"lat":35.568231738144874,"lng":-92.17878302984967},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T04:50:48-08:00","outageWorkStatus":"","streetsAffected":["VICTORY LN UNIT 11"],"verified":false},"type":"Feature"}
 ]}
