@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.279886,31.116442],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T06:43:36.113-06:00","outageName":"T64382","outagePoint":{"lat":31.116442337886742,"lng":-93.27988575323008},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T06:43:11-06:00","outageWorkStatus":"","streetsAffected":["STANTON","STANTON ST","STANTON ST MH"],"verified":false},"type":"Feature"}
 ]}
