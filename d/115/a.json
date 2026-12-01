@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.312818,30.597787],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T10:39:02.407-06:00","outageName":"2309","outagePoint":{"lat":30.597786617579537,"lng":-96.31281849878563},"outageRecID":"2026-12-01-0005","outageStartTime":"2026-12-01T10:35:54-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
