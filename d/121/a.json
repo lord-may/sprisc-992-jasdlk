@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.518947,31.057325],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":5,"customersOutNow":5,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-01T20:20:56.25-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T16:42:43.907-06:00","outageName":"4E-80","outagePoint":{"lat":31.05732522644596,"lng":-95.51894708568742},"outageRecID":"2026-12-01-0008","outageStartTime":"2026-12-01T16:20:24-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
