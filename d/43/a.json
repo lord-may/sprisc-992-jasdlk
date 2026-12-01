@@ -178,7 +178,6 @@
 {"geometry":{"coordinates":[-102.959831,29.189584],"type":"Point"},"properties":{"id":"703320","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-103.55148,29.331488],"type":"Point"},"properties":{"id":"703325","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-102.164589,30.404498],"type":"Point"},"properties":{"id":"703326","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-102.075476,30.492798],"type":"Point"},"properties":{"id":"703329","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-100.676503,29.793947],"type":"Point"},"properties":{"id":"703330","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-100.69437,29.835918],"type":"Point"},"properties":{"id":"703333","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-100.542663,29.773013],"type":"Point"},"properties":{"id":"703334","nbrOut":1},"type":"Feature"},
@@ -222,5 +221,6 @@
 {"geometry":{"coordinates":[-100.164481,28.201966],"type":"Point"},"properties":{"id":"703447","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-99.84548,28.646706],"type":"Point"},"properties":{"id":"703448","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-103.213129,30.272116],"type":"Point"},"properties":{"id":"703449","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-103.141659,31.128788],"type":"Point"},"properties":{"id":"703450","nbrOut":1},"type":"Feature"}
+{"geometry":{"coordinates":[-103.141659,31.128788],"type":"Point"},"properties":{"id":"703450","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-102.068101,30.480969],"type":"Point"},"properties":{"id":"703452","nbrOut":4},"type":"Feature"}
 ]}

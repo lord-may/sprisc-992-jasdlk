@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.39775,30.358307],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":34,"customersOutNow":34,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T09:26:02.323-06:00","outageName":"D21327","outagePoint":{"lat":30.358307478639027,"lng":-93.3977502117977},"outageRecID":"2026-12-01-0007","outageStartTime":"2026-12-01T09:23:42-06:00","outageWorkStatus":"","streetsAffected":["EDITH ST","HWY 27 N","ROUTE 66","ROUTE 66 TEMP","RT 66","WANDA LANE","WANDA LANE LOT 6 MH","WANDA LANE MH","WANDA LN","WANDA LN FEMA","WANDA LN HSE","WANDA LN MH","WANDA LN--MH"],"verified":false},"type":"Feature"}
 ]}
