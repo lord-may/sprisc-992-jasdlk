@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-96.779144,29.898511],[-96.777967,29.899375],[-96.781425,29.901392],[-96.782198,29.900863],[-96.779144,29.898511]]],"type":"Polygon"},{"coordinates":[-96.78006,29.899951],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Fayette Electric is aware of a power outage in the Halsted area.","crewAssigned":true,"id":"228632","nbrOut":7,"planned":false,"timeOff":1796138634427},"type":"Feature"}
 ]}
