@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.169399,35.572805],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T20:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T18:35:15.997-08:00","outageName":"2026-11-30-1007","outagePoint":{"lat":35.572804729952004,"lng":-92.16939949760739},"outageRecID":"2026-11-30-1007","outageStartTime":"2026-11-30T18:14:07-08:00","outageWorkStatus":"","streetsAffected":["OBRIEN DR"],"verified":false},"type":"Feature"}
+
 ]}
