@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.483952,33.02714],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-01T12:04:58.113-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T09:06:17.617-06:00","outageName":"FDR0104","outagePoint":{"lat":33.027140002291546,"lng":-96.48395204035964},"outageRecID":"2026-12-01-0003","outageStartTime":"2026-12-01T09:04:39-06:00","outageWorkStatus":"Dispatcher Reviewing","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
