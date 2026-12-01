@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-98.22584,30.17778],"type":"Point"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Confirmed","es-US":"Confirmado","orig":"Created"},"cust_a":{"val":1},"etr":"2026-12-01T16:00:00Z","etr_confidence":null,"inc_id":"J.26.12.0004","n_out":1,"start_time":"2026-12-01T13:55:27Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-98.51699,30.0354],"type":"Point"},"properties":{"cause":{"EN-US":"Scheduled outage","es-US":"Apagón programado","orig":"PLAN- Planned Interruptions"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On-site","es-US":"En sitio","orig":"On-Site"},"cust_a":{"val":1},"etr":"2026-12-01T19:00:00Z","etr_confidence":null,"inc_id":"J.26.12.0005","n_out":1,"start_time":"2026-12-01T14:02:39.560Z","title":"Area Outage"},"type":"Feature"}
 ]}
