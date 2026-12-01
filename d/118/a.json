@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-97.675164,30.653967],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":16,"customersOutNow":16,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-01T06:05:06-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T04:26:36.073-06:00","outageName":"T6559","outagePoint":{"lat":30.65396650163528,"lng":-97.67516358353404},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T04:05:06-06:00","outageWorkStatus":"Crew in Route","streetsAffected":null,"verified":false},"type":"Feature"}
+
 ]}
