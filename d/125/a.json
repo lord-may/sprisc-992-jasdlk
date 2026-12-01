@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.545801,31.585658],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":7,"customersOutNow":7,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T08:43:42.437-06:00","outageName":"FUS_314","outagePoint":{"lat":31.58565846643977,"lng":-99.54580149999802},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T08:23:34-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"},
+{"geometry":{"coordinates":[-99.560343,31.579729],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T08:43:42.443-06:00","outageName":"TR_6433","outagePoint":{"lat":31.57972900007377,"lng":-99.5603430000039},"outageRecID":"2026-12-01-0002","outageStartTime":"2026-12-01T08:23:34-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}

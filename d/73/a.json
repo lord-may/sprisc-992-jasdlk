@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.441692,35.078451],"type":"Point"},"properties":{"cause":"Scheduled","code":"135","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T08:30:45.197-06:00","outageName":"562 - S201","outagePoint":{"lat":35.07845091216292,"lng":-92.44169181931015},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T08:25:05-06:00","outageWorkStatus":"","streetsAffected":["OLIVER ST"],"verified":true},"type":"Feature"}
 ]}
