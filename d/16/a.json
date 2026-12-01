@@ -1,9 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.717501,30.730672],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796148900000,"id":"625718","nbrOut":1,"planned":false,"timeOff":1796141154000},"type":"Feature"},
 {"geometry":{"coordinates":[-95.35535,30.470943],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796151600000,"id":"625731","nbrOut":1,"planned":false,"timeOff":1796144086390},"type":"Feature"},
-{"geometry":{"coordinates":[-94.766675,30.392233],"type":"Point"},"properties":{"comment":"Crew on site","estimateTime":1796152500000,"id":"625734","nbrOut":1,"planned":false,"timeOff":1796145180264},"type":"Feature"},
-{"geometry":{"coordinates":[-94.815687,30.108678],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796157900000,"id":"625739","nbrOut":1,"planned":false,"timeOff":1796149774000},"type":"Feature"},
 {"geometry":{"coordinates":[-95.308853,30.340186],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796158800000,"id":"625740","nbrOut":1,"planned":false,"timeOff":1796151303150},"type":"Feature"},
 {"geometry":{"coordinates":[-95.189207,30.849552],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796159700000,"id":"625742","nbrOut":2,"planned":false,"timeOff":1796152000000},"type":"Feature"},
-{"geometry":{"coordinates":[-94.707224,30.847925],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796161500000,"id":"625744","nbrOut":1,"planned":false,"timeOff":1796153250000},"type":"Feature"}
+{"geometry":{"coordinates":[-94.707224,30.847925],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796161500000,"id":"625744","nbrOut":1,"planned":false,"timeOff":1796153250000},"type":"Feature"},
+{"geometry":{"coordinates":[-94.861411,30.108297],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1796161500000,"id":"625745","nbrOut":2,"planned":false,"timeOff":1796154057638},"type":"Feature"},
+{"geometry":{"coordinates":[-94.771472,30.477648],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1796162400000,"id":"625746","nbrOut":1,"planned":false,"timeOff":1796154403150},"type":"Feature"}
 ]}
