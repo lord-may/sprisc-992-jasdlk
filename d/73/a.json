@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.47042,35.07811],"type":"Point"},"properties":{"cause":"Scheduled","code":"135","crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T09:13:04.607-06:00","outageName":"XFMR3848 - W104","outagePoint":{"lat":35.07810983480351,"lng":-92.47042041126781},"outageRecID":"2026-12-02-0006","outageStartTime":"2026-12-02T09:06:13-06:00","outageWorkStatus":"","streetsAffected":["CARL STUART ST"],"verified":true},"type":"Feature"}
 ]}
