@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.42941,35.116173],"type":"Point"},"properties":{"cause":"Scheduled","code":"135","crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-02T12:30:00-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T10:26:21.943-06:00","outageName":"XFMR2342 - M102","outagePoint":{"lat":35.11617269234164,"lng":-92.42940967806629},"outageRecID":"2026-12-02-0008","outageStartTime":"2026-12-02T10:22:39-06:00","outageWorkStatus":"","streetsAffected":["LAKEFRONT DR"],"verified":true},"type":"Feature"}
+
 ]}
