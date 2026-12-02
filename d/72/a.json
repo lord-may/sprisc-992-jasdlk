@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.319841,34.160468],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-01T23:35:24.133-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T19:39:33.06-06:00","outageName":"","outagePoint":{"lat":34.160468114133025,"lng":-92.31984111801569},"outageRecID":"2026-12-01-0016","outageStartTime":"2026-12-01T19:34:51-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["HIGHWAY 35 S"],"verified":false},"type":"Feature"}
 ]}
