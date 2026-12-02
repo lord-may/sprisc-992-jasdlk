@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.243291,30.31299],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T07:07:00.547-06:00","outageName":"T10840","outagePoint":{"lat":30.312989863503645,"lng":-93.2432906843973},"outageRecID":"2026-12-02-0025","outageStartTime":"2026-12-02T07:06:06-06:00","outageWorkStatus":"","streetsAffected":["APACHE DR","SIOUX DR"],"verified":true},"type":"Feature"}
+
 ]}
