@@ -1,3 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-94.861555,32.005054],[-94.861025,32.008405],[-94.866648,32.008573],[-94.861555,32.005054]]],"type":"Polygon"},{"coordinates":[-94.863073,32.007346],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"733121","nbrOut":5},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-94.708841,32.015185],[-94.708716,32.016205],[-94.708886,32.026495],[-94.726179,32.08416],[-94.739384,32.091565],[-94.765651,32.099936],[-94.7661,32.099716],[-94.788378,32.057015],[-94.782431,32.041109],[-94.77246,32.030448],[-94.708841,32.015185]]],"type":"Polygon"},{"coordinates":[-94.748134,32.055933],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"RCEC Personnel","id":"733178","nbrOut":241},"type":"Feature"},
+{"geometry":{"coordinates":[-94.736402,32.069705],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733179","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-94.75364,32.05116],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733180","nbrOut":2},"type":"Feature"},
+{"geometry":{"coordinates":[-94.746193,32.082295],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733181","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-94.73686,32.054129],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733182","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-94.744882,32.075186],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733183","nbrOut":1},"type":"Feature"}
 ]}
