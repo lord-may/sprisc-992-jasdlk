@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.545025,28.903087],"type":"Point"},"properties":{"crewAssigned":false,"id":"335326","nbrOut":1,"planned":false,"timeOff":1796220637000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.206198,28.992803],"type":"Point"},"properties":{"comment":"KEC crew working at location.","crewAssigned":true,"id":"335327","nbrOut":1,"planned":true,"timeOff":1796221271294},"type":"Feature"},
+{"geometry":{"coordinates":[-98.437937,28.990335],"type":"Point"},"properties":{"crewAssigned":false,"id":"335333","nbrOut":780,"planned":false,"timeOff":1796221505000},"type":"Feature"}
 ]}
