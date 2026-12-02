@@ -6,5 +6,7 @@
 {"geometry":{"coordinates":[-98.909561,30.041637],"type":"Point"},"properties":{"cause":"AMI Self-report","comment":"If you are experiencing an outage please call 1-800-900-2832 and ask to speak with a dispatcher.  We need to confirm details or your outage prior to dispatching a crew.","id":"418569","nbrOut":1,"planned":false,"timeOff":1796220342000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.874159,30.189433],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418571","nbrOut":1,"planned":true,"timeOff":1796222369000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.721176,30.37389],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418576","nbrOut":1,"planned":true,"timeOff":1796227583000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.042871,30.301252],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418577","nbrOut":1,"planned":true,"timeOff":1796227653000},"type":"Feature"}
+{"geometry":{"coordinates":[-99.042871,30.301252],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418577","nbrOut":1,"planned":true,"timeOff":1796227653000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.732881,30.269602],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418578","nbrOut":1,"planned":true,"timeOff":1796229286000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.452957,30.638663],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418579","nbrOut":1,"planned":true,"timeOff":1796229631000},"type":"Feature"}
 ]}
