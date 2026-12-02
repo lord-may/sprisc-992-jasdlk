@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-97.700796,30.704869],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-02T16:03:03-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T14:03:24.703-06:00","outageName":"UG987439","outagePoint":{"lat":30.70486891746511,"lng":-97.70079627445146},"outageRecID":"2026-12-02-0016","outageStartTime":"2026-12-02T14:03:03-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
