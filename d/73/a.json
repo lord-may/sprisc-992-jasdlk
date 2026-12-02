@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.424775,35.099535],"type":"Point"},"properties":{"cause":"Squirrel","code":"620","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T12:57:19.387-06:00","outageName":"14750 - I102","outagePoint":{"lat":35.09953529845288,"lng":-92.42477515375792},"outageRecID":"2026-12-02-0009","outageStartTime":"2026-12-02T12:56:04-06:00","outageWorkStatus":"","streetsAffected":["CHDC CAMPUS (TAPE NW)"],"verified":true},"type":"Feature"}
 ]}
