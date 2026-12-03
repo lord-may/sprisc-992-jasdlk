@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.352236,30.748204],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-03T04:49:52.463-06:00","outageName":"T581","outagePoint":{"lat":30.748204219774795,"lng":-93.35223567637617},"outageRecID":"2026-12-03-0061","outageStartTime":"2026-12-03T04:49:15-06:00","outageWorkStatus":"","streetsAffected":["OTTO FRANKLIN RD HOUSE"],"verified":false},"type":"Feature"}
 ]}
