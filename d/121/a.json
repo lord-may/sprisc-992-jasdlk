@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.102652,31.318458],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":24,"customersOutNow":24,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-03T14:18:29.267-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-03T10:18:45.357-06:00","outageName":"1BS-","outagePoint":{"lat":31.318458410230484,"lng":-95.10265216374606},"outageRecID":"2026-12-03-0107","outageStartTime":"2026-12-03T10:18:23-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
