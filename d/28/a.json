@@ -2,8 +2,7 @@
 {"geometry":{"coordinates":[-94.401546,32.012321],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733225","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-94.53005,31.984788],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733226","nbrOut":1},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-94.540901,32.071532],[-94.531469,32.083863],[-94.54445,32.080423],[-94.552175,32.076381],[-94.540901,32.071532]]],"type":"Polygon"},{"coordinates":[-94.541656,32.077622],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"733230","nbrOut":10},"type":"Feature"},
-{"geometry":{"coordinates":[-94.719774,31.845461],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733233","nbrOut":1},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-94.685404,31.842034],[-94.675631,31.844255],[-94.664725,31.847719],[-94.663692,31.848803],[-94.663171,31.851893],[-94.680023,31.85113],[-94.687596,31.847277],[-94.685404,31.842034]]],"type":"Polygon"},{"coordinates":[-94.676044,31.847674],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"733236","nbrOut":26},"type":"Feature"},
-{"geometry":{"coordinates":[-94.704278,31.864796],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733237","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.57086,32.114889],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733238","nbrOut":1},"type":"Feature"}
+{"geometry":{"coordinates":[-94.57086,32.114889],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"733238","nbrOut":1},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-94.624867,32.132044],[-94.624229,32.132622],[-94.625163,32.13673],[-94.626771,32.137392],[-94.624867,32.132044]]],"type":"Polygon"},{"coordinates":[-94.625343,32.134912],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"733240","nbrOut":6},"type":"Feature"}
 ]}
