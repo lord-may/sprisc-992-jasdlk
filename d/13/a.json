@@ -2,5 +2,6 @@
 {"geometry":{"coordinates":[-97.131553,33.048686],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796329800000,"id":"625067","nbrOut":7,"planned":false,"timeOff":1796314750899},"type":"Feature"},
 {"geometry":{"coordinates":[-97.044542,33.016039],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796327100000,"id":"625080","nbrOut":1,"planned":false,"timeOff":1796319267696},"type":"Feature"},
 {"geometry":{"coordinates":[-96.809758,33.10949],"type":"Point"},"properties":{"comment":"Schedule outage by electrician. Contact apartment office.","crewAssigned":false,"estimateTime":1796337900000,"id":"625082","nbrOut":26,"planned":false,"timeOff":1796319621615},"type":"Feature"},
-{"geometry":{"coordinates":[-96.937867,33.165523],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796328900000,"id":"625085","nbrOut":1,"planned":false,"timeOff":1796321672304},"type":"Feature"}
+{"geometry":{"coordinates":[-96.937867,33.165523],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796328900000,"id":"625085","nbrOut":1,"planned":false,"timeOff":1796321672304},"type":"Feature"},
+{"geometry":{"coordinates":[-96.735477,33.104569],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796331600000,"id":"625086","nbrOut":1,"planned":false,"timeOff":1796323716067},"type":"Feature"}
 ]}
