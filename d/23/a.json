@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.354012,29.208192],"type":"Point"},"properties":{"crewAssigned":true,"id":"876561","nbrOut":1,"planned":false,"timeOff":1796254852000},"type":"Feature"}
+{"geometry":{"coordinates":[-99.354012,29.208192],"type":"Point"},"properties":{"cause":"Wind","crewAssigned":true,"id":"876561","nbrOut":1,"planned":false,"timeOff":1796254852000},"type":"Feature"}
 ]}
