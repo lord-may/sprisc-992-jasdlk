@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.517162,35.084998],"type":"Point"},"properties":{"cause":"Customer Service","code":"120","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-03T12:13:34.603-06:00","outageName":"24351 - T102","outagePoint":{"lat":35.08499772774058,"lng":-92.51716212021246},"outageRecID":"2026-12-03-0018","outageStartTime":"2026-12-03T11:40:58-06:00","outageWorkStatus":"","streetsAffected":["QUIET CV"],"verified":true},"type":"Feature"}
 ]}
