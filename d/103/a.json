@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.914256,29.901435],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-03T05:22:32.47-06:00","outageName":"","outagePoint":{"lat":29.90143530216015,"lng":-97.91425646353326},"outageRecID":"2026-12-03-0013","outageStartTime":"2026-12-03T05:18:51-06:00","outageWorkStatus":"","streetsAffected":["MILL ST 9106"],"verified":false},"type":"Feature"}
 ]}
