@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-97.78539,30.45555],[-97.78558,30.45599],[-97.78587,30.45594],[-97.78539,30.45555]]],"type":"Polygon"},{"coordinates":[-97.78561,30.45583],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Under Investigation","ES-ES":"Investigación en curso","es-US":"Investigación en curso","orig":"No Selection"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"One or more crews have been assigned. ","ES-ES":"Uno o más equipos se ha asignado. ","es-US":"Una o más tripulaciones están en camino.  ","orig":"En Route"},"cust_a":{"val":3},"etr":"2026-12-04T17:31:13Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-04T15:07:09Z","title":"Area Outage"},"type":"Feature"}
 ]}
