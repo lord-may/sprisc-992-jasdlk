@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-94.869221,31.278386],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":35,"customersOutNow":35,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-04T02:57:27.78-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-03T23:03:01.24-06:00","outageName":"5-31P6P1","outagePoint":{"lat":31.278386391858266,"lng":-94.86922076873893},"outageRecID":"2026-12-03-0117","outageStartTime":"2026-12-03T22:57:02-06:00","outageWorkStatus":"Crew in Route","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
