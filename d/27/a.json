@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.321749,29.110369],"type":"Point"},"properties":{"comment":"active power fail","crewAssigned":true,"id":"335381","nbrOut":19,"planned":false,"timeOff":1796416818000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.321749,29.110369],"type":"Point"},"properties":{"comment":"active power fail","crewAssigned":true,"id":"335381","nbrOut":19,"planned":false,"timeOff":1796416818000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.291574,29.120241],"type":"Point"},"properties":{"comment":"KEC CREW ENROUTE","crewAssigned":true,"id":"335386","nbrOut":1,"planned":false,"timeOff":1796420925195},"type":"Feature"},
+{"geometry":{"coordinates":[-98.299138,29.102379],"type":"Point"},"properties":{"comment":"KEC CREW ENROUTE","crewAssigned":true,"id":"335387","nbrOut":1,"planned":false,"timeOff":1796421241251},"type":"Feature"}
 ]}
