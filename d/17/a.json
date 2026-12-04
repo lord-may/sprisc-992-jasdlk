@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.782566,30.814046],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","comment":"If you are experiencing an outage please call 1-800-900-2832 and ask to speak with a dispatcher.  We need to confirm details or your outage prior to dispatching a crew.","id":"417771","nbrOut":1,"planned":true,"timeOff":1796395129000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.895862,30.295869],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418672","nbrOut":1,"planned":false,"timeOff":1796406809000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.894568,30.296303],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418673","nbrOut":1,"planned":false,"timeOff":1796406813000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.894793,30.295543],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418674","nbrOut":1,"planned":false,"timeOff":1796406819000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.895458,30.296047],"type":"Point"},"properties":{"cause":"Caused by Consumer/Vehicles/Equipment Damage","comment":"The crew is enroute to the location.","id":"418672","lifeCycleStatus":"Issue Identified","nbrOut":1,"planned":false,"timeOff":1796406809000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.894568,30.296303],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"418673","nbrOut":1,"planned":false,"timeOff":1796406813000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.894793,30.295543],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"418674","nbrOut":1,"planned":false,"timeOff":1796406819000},"type":"Feature"}
 ]}
