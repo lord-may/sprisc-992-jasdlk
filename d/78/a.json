@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.135388,32.328753],"type":"Point"},"properties":{"consumers_affected":"1","estimated_restore_time":null,"feeder":"4","formatted_ert":null,"incident_id":"C573984","lat":"32.328753006000056","lon":"-95.13538823999994","opt_code":null,"start_date":"12/03 06:06 pm","substation":"11"},"type":"Feature"},
+{"geometry":{"coordinates":[-95.256038,32.141559],"type":"Point"},"properties":{"consumers_affected":"1","estimated_restore_time":null,"feeder":"2","formatted_ert":null,"incident_id":"C573985","lat":"32.14155920300005","lon":"-95.25603790899999","opt_code":null,"start_date":"12/03 06:12 pm","substation":"14"},"type":"Feature"}
 ]}
