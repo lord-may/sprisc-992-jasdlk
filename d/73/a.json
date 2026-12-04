@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.435167,35.092895],"type":"Point"},"properties":{"cause":"Scheduled","code":"135","crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-04T13:28:13.94-06:00","outageName":"6224 - S203","outagePoint":{"lat":35.092895305120514,"lng":-92.43516655249917},"outageRecID":"2026-12-04-0039","outageStartTime":"2026-12-04T13:26:08-06:00","outageWorkStatus":"","streetsAffected":["MERRIMAN ST BLDG C"],"verified":true},"type":"Feature"}
 ]}

@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.942973,34.59589],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":64,"customersOutNow":64,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-04T13:18:52-06:00","outageName":"RC18232","outagePoint":{"lat":34.5958903095669,"lng":-97.942972560893},"outageRecID":"2026-12-04-0013","outageStartTime":"2026-12-04T13:07:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}

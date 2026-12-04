@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.686895,35.632908],"type":"Point"},"properties":{"comment":"ADDITIONAL CREW DISPATCHED TO ASSIST WITH LARGE TREE ON THE MAINLINE","crewAssigned":true,"id":"381866","nbrOut":13,"planned":false,"timeOff":1796395399863},"type":"Feature"},
-{"geometry":{"coordinates":[-92.713009,35.529471],"type":"Point"},"properties":{"crewAssigned":false,"id":"381873","nbrOut":8,"planned":false,"timeOff":1796411176841},"type":"Feature"}
+{"geometry":{"coordinates":[-92.713009,35.529471],"type":"Point"},"properties":{"comment":"DISPATCHED CREW","crewAssigned":true,"id":"381873","nbrOut":8,"planned":false,"timeOff":1796411176841},"type":"Feature"}
 ]}
