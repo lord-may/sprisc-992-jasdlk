@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.411151,34.316201],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-04T22:26:43-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-04T20:24:21.897-06:00","outageName":"","outagePoint":{"lat":34.31620086829623,"lng":-92.4111506441037},"outageRecID":"2026-12-04-0187","outageStartTime":"2026-12-04T17:25:30-06:00","outageWorkStatus":"Waiting on Equipment","streetsAffected":["HORTON HILLS DR"],"verified":false},"type":"Feature"}
+
 ]}
