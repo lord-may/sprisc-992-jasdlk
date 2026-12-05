@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.10296,30.03543],"type":"Point"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"En-route ","es-US":"En camino","orig":"En-Route"},"cust_a":{"val":2},"etr":"2026-12-05T02:15:00Z","etr_confidence":null,"inc_id":"J.26.12.0623","n_out":1,"start_time":"2026-12-04T23:09:01.213Z","title":"Area Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-98.10296,30.03543],"type":"Point"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On-site","es-US":"En sitio","orig":"On-Site"},"cust_a":{"val":2},"etr":"2026-12-05T02:15:00Z","etr_confidence":null,"inc_id":"J.26.12.0623","n_out":1,"start_time":"2026-12-04T23:09:01.213Z","title":"Area Outage"},"type":"Feature"}
 ]}
