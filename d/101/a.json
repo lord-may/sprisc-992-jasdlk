@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.194431,34.751995],"type":"Point"},"properties":{"cause":"Tree Branch","code":"410","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-05T19:55:58-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-05T16:38:54.987-06:00","outageName":"","outagePoint":{"lat":34.751995100209705,"lng":-92.19443058185868},"outageRecID":"2026-12-05-0033","outageStartTime":"2026-12-05T15:55:58-06:00","outageWorkStatus":"Repair in Progress","statusMessage":null,"streetsAffected":["SPEAR RD"],"verified":true},"type":"Feature"}
+
 ]}
