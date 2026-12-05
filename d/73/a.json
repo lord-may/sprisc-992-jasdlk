@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.489968,35.098222],"type":"Point"},"properties":{"cause":"Unknown","code":"999","crewAssigned":true,"customersOutInitially":21,"customersOutNow":1,"customersRestored":20,"estimatedTimeOfRestoral":"2026-12-05T14:00:00-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-05T10:57:51.71-06:00","outageName":"FUS626 - T101","outagePoint":{"lat":35.0982216953759,"lng":-92.48996840933867},"outageRecID":"2026-12-05-0047","outageStartTime":"2026-12-05T09:55:10-06:00","outageWorkStatus":"","streetsAffected":["NEW OXFORD RD"],"verified":true},"type":"Feature"}
+
 ]}
