@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.431251,35.089165],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-05T12:28:57.02-06:00","outageName":"51147 - S203","outagePoint":{"lat":35.089165325456996,"lng":-92.43125079023643},"outageRecID":"2026-12-05-0048","outageStartTime":"2026-12-05T12:26:18-06:00","outageWorkStatus":"","streetsAffected":["INGRAM VILLAGE DR APT A"],"verified":true},"type":"Feature"}
 ]}
