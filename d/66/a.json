@@ -1,3 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.678092,30.8301],"type":"Point"},"properties":{"crewAssigned":true,"id":"228437","nbrOut":1,"planned":false,"timeOff":1796573280000},"type":"Feature"}
+{"geometry":{"coordinates":[-96.678092,30.8301],"type":"Point"},"properties":{"crewAssigned":true,"id":"228437","nbrOut":1,"planned":false,"timeOff":1796573280000},"type":"Feature"},
+{"geometry":{"coordinates":[-97.515133,31.639356],"type":"Point"},"properties":{"crewAssigned":false,"id":"228438","nbrOut":1,"planned":false,"timeOff":1796575602062},"type":"Feature"},
+{"geometry":{"coordinates":[-97.513912,31.669484],"type":"Point"},"properties":{"crewAssigned":false,"id":"228440","nbrOut":1,"planned":false,"timeOff":1796575642027},"type":"Feature"},
+{"geometry":{"coordinates":[-97.532938,31.742615],"type":"Point"},"properties":{"crewAssigned":false,"id":"228441","nbrOut":1,"planned":false,"timeOff":1796575620000},"type":"Feature"},
+{"geometry":{"coordinates":[-97.571575,31.608453],"type":"Point"},"properties":{"crewAssigned":false,"id":"228443","nbrOut":1,"planned":false,"timeOff":1796575920000},"type":"Feature"},
+{"geometry":{"coordinates":[-97.517397,31.726532],"type":"Point"},"properties":{"crewAssigned":false,"id":"228444","nbrOut":1,"planned":false,"timeOff":1796575680000},"type":"Feature"}
 ]}
