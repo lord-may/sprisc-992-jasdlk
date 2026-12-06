@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-90.16457,31.000407],"type":"Point"},"properties":{"cause":"DEAD TREE, OFF RW","crewAssigned":true,"id":"1345731","nbrOut":1,"planned":false,"timeOff":1796575269761},"type":"Feature"},
-{"geometry":{"coordinates":[-90.297359,30.794456],"type":"Point"},"properties":{"crewAssigned":true,"id":"1345732","nbrOut":1,"planned":false,"timeOff":1796577347737},"type":"Feature"}
+{"geometry":{"coordinates":[-90.297359,30.794456],"type":"Point"},"properties":{"crewAssigned":true,"id":"1345732","nbrOut":1,"planned":false,"timeOff":1796577347737},"type":"Feature"},
+{"geometry":{"coordinates":[-89.869716,30.572587],"type":"Point"},"properties":{"crewAssigned":false,"id":"1345734","nbrOut":1,"planned":false,"timeOff":1796579240343},"type":"Feature"},
+{"geometry":{"coordinates":[-89.892632,30.535007],"type":"Point"},"properties":{"crewAssigned":true,"id":"1345738","nbrOut":35,"planned":false,"timeOff":1796579140046},"type":"Feature"}
 ]}
