@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.910373,31.268341],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":93,"customersOutNow":93,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-06T04:43:43.923-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-06T00:48:22.157-06:00","outageName":"23R-45P2A","outagePoint":{"lat":31.268341179948475,"lng":-95.91037319998532},"outageRecID":"2026-12-06-0130","outageStartTime":"2026-12-06T00:43:26-06:00","outageWorkStatus":"Crew in Route","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
