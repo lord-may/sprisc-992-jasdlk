@@ -1,14 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.789133,36.102076],"type":"Point"},"properties":{"id":"438997","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.858213,36.148841],"type":"Point"},"properties":{"id":"438998","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.900389,36.144619],"type":"Point"},"properties":{"id":"439000","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-94.993553,36.017946],"type":"Point"},"properties":{"id":"439001","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.841397,36.15645],"type":"Point"},"properties":{"id":"439002","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.846751,36.161345],"type":"Point"},"properties":{"id":"439004","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.847604,36.161033],"type":"Point"},"properties":{"id":"439005","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.853443,36.161498],"type":"Point"},"properties":{"id":"439006","nbrOut":1},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-95.001818,35.857505],[-95.000632,35.862187],[-95.001081,35.864596],[-95.008762,35.863068],[-95.006417,35.858437],[-95.001818,35.857505]]],"type":"Polygon"},{"coordinates":[-95.004154,35.861197],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"439008","nbrOut":25},"type":"Feature"},
-{"geometry":{"coordinates":[-94.876602,36.127599],"type":"Point"},"properties":{"id":"439009","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.85162,36.154673],"type":"Point"},"properties":{"id":"439013","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.877168,36.123057],"type":"Point"},"properties":{"id":"439014","nbrOut":1},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-95.001818,35.857505],[-95.000632,35.862187],[-95.001081,35.864596],[-95.008762,35.863068],[-95.006417,35.858437],[-95.001818,35.857505]]],"type":"Polygon"},{"coordinates":[-95.004154,35.861197],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"439008","nbrOut":25},"type":"Feature"}
 ]}
