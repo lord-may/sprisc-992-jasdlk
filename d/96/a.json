@@ -1,8 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.566072,36.175414],"type":"Point"},"properties":{"id":"470428","nbrOut":70},"type":"Feature"},
 {"geometry":{"coordinates":[-94.923889,36.552296],"type":"Point"},"properties":{"id":"470474","nbrOut":2},"type":"Feature"},
 {"geometry":{"coordinates":[-94.975524,36.294665],"type":"Point"},"properties":{"id":"470479","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-95.089664,36.823346],"type":"Point"},"properties":{"id":"470480","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.650559,36.834872],"type":"Point"},"properties":{"id":"470513","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.645923,36.847769],"type":"Point"},"properties":{"id":"470517","nbrOut":752},"type":"Feature"}
+{"geometry":{"coordinates":[-94.645923,36.847769],"type":"Point"},"properties":{"comment":"We are currently experiencing a large outage around the Seneca, Miami, Peoria, and Wyandotte areas.","id":"470517","nbrOut":752},"type":"Feature"},
+{"geometry":{"coordinates":[-94.644037,36.838812],"type":"Point"},"properties":{"id":"470518","nbrOut":4},"type":"Feature"}
 ]}
