@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.488642,34.647462],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":32,"customersOutNow":32,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-06T03:21:47.813-08:00","outageName":"2026-12-06-0277","outagePoint":{"lat":34.64746212846997,"lng":-92.48864166673238},"outageRecID":"2026-12-06-0277","outageStartTime":"2026-12-06T03:17:38-08:00","outageWorkStatus":"","streetsAffected":["HOOKS CV","OAK MEADOWS RD","OAKBROOK RD","OAKDALE RD","OAKMONT","OAKMONT DR"],"verified":false},"type":"Feature"}
 ]}
