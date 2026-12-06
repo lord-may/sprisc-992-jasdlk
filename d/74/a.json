@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.306906,31.154694],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-06T15:07:11.477-06:00","outageName":"T40693","outagePoint":{"lat":31.1546938205472,"lng":-96.30690604871897},"outageRecID":"2026-12-06-0154","outageStartTime":"2026-12-06T15:04:57-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
