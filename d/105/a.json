@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-100.153134,32.44748],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-05T19:53:25-06:00","outageName":"F1599","outagePoint":{"lat":32.44748004725163,"lng":-100.15313370734827},"outageRecID":"2026-12-05-0013","outageStartTime":"2026-12-05T19:46:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["CR 222","CR 222/DEER CAMP","MP 444.15"],"verified":false},"type":"Feature"}
 ]}
