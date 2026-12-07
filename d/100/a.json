@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.168673,30.556753],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-07T11:37:59.16-06:00","outageName":"T42699","outagePoint":{"lat":30.55675328946292,"lng":-93.16867317368335},"outageRecID":"2026-12-07-0436","outageStartTime":"2026-12-07T11:32:30-06:00","outageWorkStatus":"","streetsAffected":["GIMNICK RD"],"verified":false},"type":"Feature"}
 ]}
