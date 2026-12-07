@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.458229,35.681585],"type":"Point"},"properties":{"comment":"Truck dispatched","crewAssigned":false,"id":"382006","nbrOut":10,"planned":false,"timeOff":1796619296374},"type":"Feature"}
+{"geometry":{"coordinates":[-92.458229,35.681585],"type":"Point"},"properties":{"comment":"Crew in route at 1:22 am.","crewAssigned":true,"id":"382006","nbrOut":10,"planned":false,"timeOff":1796619296374},"type":"Feature"}
 ]}
