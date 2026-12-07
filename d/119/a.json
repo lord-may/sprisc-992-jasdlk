@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-90.547218,35.668057],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-07T05:08:15.417-06:00","outageName":"41150","outagePoint":{"lat":35.6680566845338,"lng":-90.54721765657595},"outageRecID":"2026-12-07-0063","outageStartTime":"2026-12-07T05:07:21-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
