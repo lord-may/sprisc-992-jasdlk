@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-97.698462,34.583829],"type":"Point"},"properties":{"crewAssigned":true,"id":"571934","nbrOut":1,"planned":false,"timeOff":1796573640000},"type":"Feature"},
 {"geometry":{"coordinates":[-97.603779,34.781903],"type":"Point"},"properties":{"cause":"EQUIPMENT                     ","crewAssigned":true,"id":"571938","nbrOut":1,"planned":false,"timeOff":1796045651000},"type":"Feature"},
-{"geometry":{"coordinates":[-97.634187,34.849319],"type":"Point"},"properties":{"crewAssigned":true,"id":"571943","nbrOut":1,"planned":false,"timeOff":1796600820000},"type":"Feature"},
+{"geometry":{"coordinates":[-97.634187,34.849319],"type":"Point"},"properties":{"cause":"THUNDERSTORM DOWNBURST WINDS","crewAssigned":true,"id":"571943","nbrOut":1,"planned":false,"timeOff":1796651220000},"type":"Feature"},
 {"geometry":{"coordinates":[-97.545982,34.958486],"type":"Point"},"properties":{"crewAssigned":true,"id":"571985","nbrOut":1,"planned":false,"timeOff":1796649840538},"type":"Feature"},
 {"geometry":{"coordinates":[-97.360174,34.883445],"type":"Point"},"properties":{"crewAssigned":true,"id":"571986","nbrOut":1,"planned":false,"timeOff":1796649871049},"type":"Feature"},
 {"geometry":{"coordinates":[-97.482147,34.704972],"type":"Point"},"properties":{"crewAssigned":false,"id":"571987","nbrOut":1,"planned":false,"timeOff":1796649893242},"type":"Feature"},
