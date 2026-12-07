@@ -3,6 +3,6 @@
 {"geometry":{"coordinates":[-98.783519,30.803754],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418615","nbrOut":1,"planned":true,"timeOff":1796656134000},"type":"Feature"},
 {"geometry":{"coordinates":[-99.003642,30.426251],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"418720","nbrOut":1,"planned":true,"timeOff":1796649467176},"type":"Feature"},
 {"geometry":{"coordinates":[-99.305458,30.222366],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418727","nbrOut":1,"planned":true,"timeOff":1796654349000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.459236,30.668037],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418730","nbrOut":2,"planned":true,"timeOff":1796655684000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.697752,30.066549],"type":"Point"},"properties":{"cause":"Caused by Consumer/Vehicles/Equipment Damage","estimateTime":1796671800000,"id":"418732","lifeCycleStatus":"Issue Identified","nbrOut":1,"planned":false,"timeOff":1796657865396},"type":"Feature"}
+{"geometry":{"coordinates":[-99.697752,30.066549],"type":"Point"},"properties":{"cause":"Caused by Consumer/Vehicles/Equipment Damage","estimateTime":1796671800000,"id":"418732","lifeCycleStatus":"Issue Identified","nbrOut":1,"planned":false,"timeOff":1796657865396},"type":"Feature"},
+{"geometry":{"coordinates":[-98.481307,30.644707],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418734","nbrOut":2,"planned":true,"timeOff":1796661058000},"type":"Feature"}
 ]}
