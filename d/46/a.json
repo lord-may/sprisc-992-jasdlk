@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.557772,34.550467],"type":"Point"},"properties":{"id":"195035","nbrOut":1,"planned":false,"timeOff":1796426448000},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-92.570779,34.595499],[-92.570671,34.595743],[-92.571067,34.595757],[-92.571165,34.595528],[-92.570779,34.595499]]],"type":"Polygon"},{"coordinates":[-92.570923,34.595632],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"195037","nbrOut":9,"planned":false,"timeOff":1796428671000},"type":"Feature"},
 {"geometry":{"coordinates":[-92.582143,34.584753],"type":"Point"},"properties":{"id":"195073","nbrOut":1,"planned":false,"timeOff":1796587526000},"type":"Feature"}
 ]}
