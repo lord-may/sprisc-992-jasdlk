@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.408143,30.74345],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-06T22:18:42.08-06:00","outageName":"T5027","outagePoint":{"lat":30.743449891903502,"lng":-93.40814297886193},"outageRecID":"2026-12-06-0407","outageStartTime":"2026-12-06T22:18:03-06:00","outageWorkStatus":"","streetsAffected":["GARY WILSON RD HSE","GARY WILSON RD RV"],"verified":false},"type":"Feature"}
 ]}
