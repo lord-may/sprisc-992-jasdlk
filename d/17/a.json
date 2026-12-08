@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.428612,30.85785],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418750","nbrOut":1,"planned":false,"timeOff":1796751903000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.814663,30.293891],"type":"Point"},"properties":{"cause":"Caused by Consumer/Vehicles/Equipment Damage","id":"418751","nbrOut":2,"planned":true,"timeOff":1796752097414},"type":"Feature"},
 {"geometry":{"coordinates":[-98.86531,30.362675],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418752","nbrOut":1,"planned":true,"timeOff":1796753640000},"type":"Feature"}
 ]}
