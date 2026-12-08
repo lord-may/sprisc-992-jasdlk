@@ -5,5 +5,7 @@
 {"geometry":{"coordinates":[-98.849841,30.114133],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418744","nbrOut":1,"planned":true,"timeOff":1796741729000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.897057,30.255062],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","estimateTime":1796752800000,"id":"418746","nbrOut":1,"planned":true,"timeOff":1796742815000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.897102,30.255489],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418748","nbrOut":1,"planned":true,"timeOff":1796744878000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.182847,30.087763],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418749","nbrOut":2,"planned":true,"timeOff":1796751442386},"type":"Feature"}
+{"geometry":{"coordinates":[-99.182847,30.087763],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418749","nbrOut":2,"planned":true,"timeOff":1796751442386},"type":"Feature"},
+{"geometry":{"coordinates":[-98.428612,30.85785],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418750","nbrOut":1,"planned":false,"timeOff":1796751903000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.814663,30.293891],"type":"Point"},"properties":{"cause":"Caused by Consumer/Vehicles/Equipment Damage","id":"418751","nbrOut":2,"planned":true,"timeOff":1796752097414},"type":"Feature"}
 ]}
