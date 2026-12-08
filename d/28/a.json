@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-94.555822,32.316043],[-94.556038,32.316946],[-94.556658,32.317227],[-94.555822,32.316043]]],"type":"Polygon"},{"coordinates":[-94.556173,32.316741],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"734222","nbrOut":3},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-94.555822,32.316043],[-94.556038,32.316946],[-94.556658,32.317227],[-94.555822,32.316043]]],"type":"Polygon"},{"coordinates":[-94.556173,32.316741],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"734222","nbrOut":3},"type":"Feature"},
+{"geometry":{"coordinates":[-94.624076,32.04851],"type":"Point"},"properties":{"cause":"Change Cause Code","id":"734225","nbrOut":1},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-94.456729,32.171152],[-94.456397,32.171213],[-94.456181,32.171479],[-94.456729,32.171152]]],"type":"Polygon"},{"coordinates":[-94.456433,32.171274],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Change Cause Code","id":"734226","nbrOut":3},"type":"Feature"}
 ]}
