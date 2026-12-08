@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.972374,35.51953],"type":"Point"},"properties":{"cause":"110 Scheduled Maintenance (no equipment failure)","code":"110","crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-08T08:00:00-08:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-08T05:21:20.65-08:00","outageName":"2026-12-08-0470","outagePoint":{"lat":35.519529515421155,"lng":-91.97237402262184},"outageRecID":"2026-12-08-0470","outageStartTime":"2026-12-08T05:19:55-08:00","outageWorkStatus":"","streetsAffected":["RAINBOW RD"],"verified":true},"type":"Feature"}
 ]}
