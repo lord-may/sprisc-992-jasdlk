@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.51029,29.7844],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Iberia (1)","St. Martin (17)","St. Mary (807)"]},{"property":"feeder","value":"3890"},{"property":"predictedDevice","value":"3890"},{"property":"substation","value":"Teche"}],"cause":"","etrTime":1796725800000,"id":2266522,"identifier":"INC 8106077908","lastUpdatedTime":1796718310000,"latitude":29.7844,"longitude":-91.51029,"numPeople":826,"startTime":1796718072000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-91.4928,29.80305],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Mary (1)"]},{"property":"feeder","value":"SS01"},{"property":"predictedDevice","value":"SSUG3"},{"property":"substation","value":"Sterling Sugar"}],"cause":"","etrTime":1796725800000,"id":2266523,"identifier":"INC 8106077909","lastUpdatedTime":1796718310000,"latitude":29.80305,"longitude":-91.4928,"numPeople":2,"startTime":1796718077000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
