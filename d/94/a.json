@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-90.191097,30.786824],"type":"Point"},"properties":{"cause":"SCHEDULED MAINTENANCE    ","crewAssigned":true,"id":"1345910","nbrOut":10,"planned":false,"timeOff":1796750822790},"type":"Feature"},
-{"geometry":{"coordinates":[-90.292068,30.872655],"type":"Point"},"properties":{"cause":"DEAD TREE, OFF RW","crewAssigned":true,"id":"1345911","nbrOut":206,"planned":false,"timeOff":1796751600000},"type":"Feature"}
+{"geometry":{"coordinates":[-90.06642,30.565835],"type":"Point"},"properties":{"crewAssigned":true,"id":"1345914","nbrOut":1,"planned":false,"timeOff":1796754104472},"type":"Feature"},
+{"geometry":{"coordinates":[-90.083919,30.591581],"type":"Point"},"properties":{"crewAssigned":false,"id":"1345915","nbrOut":1,"planned":false,"timeOff":1796754287591},"type":"Feature"}
 ]}
