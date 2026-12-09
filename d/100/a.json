@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.24971,30.577707],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T12:50:17.253-06:00","outageName":"T82290","outagePoint":{"lat":30.57770678249228,"lng":-93.24970961106989},"outageRecID":"2026-12-09-0491","outageStartTime":"2026-12-09T12:49:40-06:00","outageWorkStatus":"","streetsAffected":["ALCOCK RD SHOP"],"verified":false},"type":"Feature"}
 ]}
