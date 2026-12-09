@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.212398,34.76742],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-09T13:34:55-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T09:41:44.757-06:00","outageName":"","outagePoint":{"lat":34.767420248755826,"lng":-92.21239811742626},"outageRecID":"2026-12-09-0101","outageStartTime":"2026-12-09T09:34:55-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["VAN ST"],"verified":false},"type":"Feature"}
+
 ]}
