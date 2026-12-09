@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.289347,34.779702],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-09T03:58:43-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T00:10:06.453-06:00","outageName":"","outagePoint":{"lat":34.77970192938358,"lng":-92.28934660876958},"outageRecID":"2026-12-08-0098","outageStartTime":"2026-12-08T23:58:43-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["JOHN ASHLEY DR"],"verified":true},"type":"Feature"}
+
 ]}
