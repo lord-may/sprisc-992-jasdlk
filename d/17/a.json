@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-98.782477,30.814154],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","comment":"If you are experiencing an outage please call 1-800-900-2832 and ask to speak with a dispatcher.  We need to confirm details or your outage prior to dispatching a crew.","id":"417771","nbrOut":1,"planned":true,"timeOff":1796828400000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.874626,29.89084],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418765","nbrOut":1,"planned":true,"timeOff":1796826601849},"type":"Feature"},
 {"geometry":{"coordinates":[-99.273442,30.940759],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418766","nbrOut":1,"planned":true,"timeOff":1796826675000},"type":"Feature"},
 {"geometry":{"coordinates":[-99.526776,30.749195],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418767","nbrOut":1,"planned":true,"timeOff":1796827337000},"type":"Feature"}

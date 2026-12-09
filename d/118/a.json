@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.68212,30.656093],"type":"Point"},"properties":{"cause":"Scheduled","code":"31","crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-09T09:08:42.843-06:00","outageName":"T16711T","outagePoint":{"lat":30.656092883783536,"lng":-97.68212012619816},"outageRecID":"2026-12-09-0044","outageStartTime":"2026-12-09T09:07:32-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
