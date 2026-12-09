@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.178864,35.567498],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T05:22:45.093-08:00","outageName":"2026-12-09-0533","outagePoint":{"lat":35.56749844449478,"lng":-92.1788638393082},"outageRecID":"2026-12-09-0533","outageStartTime":"2026-12-09T05:22:22-08:00","outageWorkStatus":"","streetsAffected":["EDGEMONT RD","EDGEMONT ROAD"],"verified":true},"type":"Feature"}
 ]}
