@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.883511,32.667411],"type":"Point"},"properties":{"cause":"110 Maintenance","code":"110","crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-09T14:29:16.203-06:00","outageName":"2026-12-09-0377","outagePoint":{"lat":32.66741052291438,"lng":-95.88351118526808},"outageRecID":"2026-12-09-0377","outageStartTime":"2026-12-09T14:27:59-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
