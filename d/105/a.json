@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.798064,32.372573],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T17:24:55-06:00","outageName":"XFMR5862717089","outagePoint":{"lat":32.37257283303259,"lng":-99.79806383263517},"outageRecID":"2026-12-09-0031","outageStartTime":"2026-12-09T16:57:00-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["ANTILLEY"],"verified":true},"type":"Feature"}
+
 ]}
