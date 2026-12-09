@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.23743,34.791176],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":5,"customersOutNow":5,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-09T20:03:16.75-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T16:09:20.61-06:00","outageName":"","outagePoint":{"lat":34.791175839381964,"lng":-92.23743029761664},"outageRecID":"2026-12-09-0103","outageStartTime":"2026-12-09T15:54:52-06:00","outageWorkStatus":"Scouting","statusMessage":null,"streetsAffected":["CARAWAY CT","SEVIER DR"],"verified":true},"type":"Feature"}
 ]}
