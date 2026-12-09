@@ -1,9 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.728524,36.701673],"type":"Point"},"properties":{"cause":"CONTRACTOR","crewAssigned":true,"id":"445361","nbrOut":1,"planned":true,"timeOff":1722524423000},"type":"Feature"},
-{"geometry":{"coordinates":[-97.009993,36.423002],"type":"Point"},"properties":{"cause":"CONTRACTOR","crewAssigned":true,"id":"446285","nbrOut":1,"planned":true,"timeOff":1723475615000},"type":"Feature"},
-{"geometry":{"coordinates":[-96.959229,36.427259],"type":"Point"},"properties":{"cause":"CONTRACTOR","crewAssigned":false,"id":"446397","nbrOut":1,"planned":true,"timeOff":1723490104000},"type":"Feature"},
-{"geometry":{"coordinates":[-96.97,36.42027],"type":"Point"},"properties":{"cause":"CONTRACTOR","crewAssigned":false,"id":"446398","nbrOut":1,"planned":true,"timeOff":1723490728000},"type":"Feature"},
-{"geometry":{"coordinates":[-96.811905,36.640544],"type":"Point"},"properties":{"cause":"CONTRACTOR","crewAssigned":true,"id":"447019","nbrOut":1,"planned":true,"timeOff":1724697576000},"type":"Feature"},
-{"geometry":{"coordinates":[-96.824104,36.594218],"type":"Point"},"properties":{"cause":"CONTRACTOR","crewAssigned":true,"id":"447020","nbrOut":1,"planned":true,"timeOff":1724697885000},"type":"Feature"},
 {"geometry":{"coordinates":[-96.298249,36.200645],"type":"Point"},"properties":{"cause":"CAUSE UNKNOWN","crewAssigned":false,"id":"471424","nbrOut":1,"planned":false,"timeOff":1796833308516},"type":"Feature"}
 ]}

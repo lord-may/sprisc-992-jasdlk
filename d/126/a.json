@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.166206,35.743578],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":6,"customersOutNow":6,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T10:36:52.717-06:00","outageName":"56 26 SSE fuse","outagePoint":{"lat":35.74357769486163,"lng":-97.16620567615985},"outageRecID":"2026-12-09-0078","outageStartTime":"2026-12-09T10:34:44-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
