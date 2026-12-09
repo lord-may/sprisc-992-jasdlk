@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.331051,33.87645],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-09T06:44:32-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T02:53:02.32-06:00","outageName":"","outagePoint":{"lat":33.87645025918435,"lng":-92.33105134116093},"outageRecID":"2026-12-09-0419","outageStartTime":"2026-12-08T20:02:50-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":["CAMP SPRINGS RD"],"verified":true},"type":"Feature"}
+
 ]}
