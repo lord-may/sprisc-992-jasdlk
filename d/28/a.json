@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-94.598043,32.340037],[-94.597926,32.340432],[-94.597675,32.342253],[-94.598277,32.342617],[-94.598043,32.340037]]],"type":"Polygon"},{"coordinates":[-94.597989,32.341585],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Pole Chg Out","id":"734274","nbrOut":4},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-94.598043,32.340037],[-94.597926,32.340432],[-94.597675,32.342253],[-94.598277,32.342617],[-94.598043,32.340037]]],"type":"Polygon"},{"coordinates":[-94.597989,32.341585],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Pole Chg Out","id":"734274","nbrOut":4},"type":"Feature"},
+{"geometry":{"coordinates":[-94.4107,32.243527],"type":"Point"},"properties":{"cause":"RCEC Personnel","id":"734276","nbrOut":1},"type":"Feature"}
 ]}
