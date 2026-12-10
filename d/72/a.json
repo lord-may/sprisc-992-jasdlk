@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.388971,34.259804],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-10T12:35:41.107-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-10T08:41:01.23-06:00","outageName":"","outagePoint":{"lat":34.25980410944733,"lng":-92.38897098193218},"outageRecID":"2026-12-10-0442","outageStartTime":"2026-12-10T08:35:29-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["GRANT 66"],"verified":false},"type":"Feature"}
 ]}
