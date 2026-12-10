@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.809722,35.682893],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-09T20:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-09T16:43:31.087-08:00","outageName":"2026-12-09-0572","outagePoint":{"lat":35.68289303416135,"lng":-91.80972245868485},"outageRecID":"2026-12-09-0572","outageStartTime":"2026-12-09T16:41:20-08:00","outageWorkStatus":"","streetsAffected":["HEBER SPRINGS RD"],"verified":false},"type":"Feature"}
 ]}
