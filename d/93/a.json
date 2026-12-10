@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-97.81841,30.53612],[-97.81863,30.53634],[-97.81847,30.53613],[-97.81841,30.53612]]],"type":"Polygon"},{"coordinates":[-97.8185,30.5362],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Scheduled outage","es-US":"Apagón programado","orig":"PLAN- Planned Interruptions"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On-site","es-US":"En sitio","orig":"On-Site"},"cust_a":{"val":4},"etr":"2026-12-10T15:15:00Z","etr_confidence":null,"inc_id":"J.26.12.1215","n_out":1,"start_time":"2026-12-10T13:05:44Z","title":"Area Outage"},"type":"Feature"}
+
 ]}
