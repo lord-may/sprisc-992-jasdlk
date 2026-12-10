@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-99.25385,30.266918],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418795","lifeCycleStatus":"Crew On-Site","nbrOut":1,"planned":false,"timeOff":1796909116181},"type":"Feature"},
-{"geometry":{"coordinates":[-99.217423,30.757085],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418796","nbrOut":1,"planned":true,"timeOff":1796911749446},"type":"Feature"}
+{"geometry":{"coordinates":[-99.217423,30.757085],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"418796","nbrOut":1,"planned":true,"timeOff":1796911749446},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-99.353634,30.088758],[-99.349287,30.093569],[-99.348559,30.097059],[-99.377925,30.138522],[-99.3785,30.136805],[-99.378877,30.134024],[-99.368933,30.101629],[-99.362869,30.091556],[-99.353634,30.088758]]],"type":"Polygon"},{"coordinates":[-99.36401,30.108786],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Cause to be determined","id":"418805","nbrOut":37,"planned":false,"timeOff":1796912175000},"type":"Feature"}
 ]}
