@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.06659,30.6028],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Landry (2)"]},{"property":"feeder","value":"6838B"},{"property":"predictedDevice","value":"7693070472"},{"property":"substation","value":"Washington"}],"cause":"","etrTime":1796872500000,"id":2267686,"identifier":"INC 8106078512","lastUpdatedTime":1796865013000,"latitude":30.6028,"longitude":-92.06659,"numPeople":2,"startTime":1796864619000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
