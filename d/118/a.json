@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.682837,30.651381],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-10T14:57:39-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-10T12:58:41.993-06:00","outageName":"T16543T","outagePoint":{"lat":30.651381105520333,"lng":-97.68283723069175},"outageRecID":"2026-12-10-0053","outageStartTime":"2026-12-10T12:57:39-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
