@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.110517,34.323895],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"BURKHALTER, LEITH","CaseNumber":"261210-P0006","CaseStatus":"Predicted","Cause":"","CutomersAffected":7,"ElementName":"FUS-253893365826F1","EndTime":"/Date(-62135575200000)/","OutageTime":"12/10/2026 11:00:32 AM","PoleNumber":"253893365826F1","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-96.11051726411118,"Y":34.32389467715918,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
