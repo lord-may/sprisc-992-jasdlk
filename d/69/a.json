@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-91.876951,35.602893],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":8,"customersOutNow":8,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-10T16:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-10T13:04:31.467-08:00","outageName":"2026-12-10-0594","outagePoint":{"lat":35.602892752384115,"lng":-91.87695140430594},"outageRecID":"2026-12-10-0594","outageStartTime":"2026-12-10T12:45:56-08:00","outageWorkStatus":"","streetsAffected":["ALTOM RD"],"verified":true},"type":"Feature"}
+
 ]}

@@ -211,5 +211,7 @@
 {"geometry":{"coordinates":[-105.052933,32.103802],"type":"Point"},"properties":{"id":"703894","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-104.361221,30.452081],"type":"Point"},"properties":{"id":"703895","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-103.532103,30.66833],"type":"Point"},"properties":{"id":"703904","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-105.201999,31.945654],"type":"Point"},"properties":{"id":"703905","nbrOut":1},"type":"Feature"}
+{"geometry":{"coordinates":[-105.201272,31.943992],"type":"Point"},"properties":{"id":"703906","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-105.201936,31.945204],"type":"Point"},"properties":{"id":"703910","nbrOut":3},"type":"Feature"},
+{"geometry":{"coordinates":[-105.201928,31.944663],"type":"Point"},"properties":{"id":"703911","nbrOut":6},"type":"Feature"}
 ]}
