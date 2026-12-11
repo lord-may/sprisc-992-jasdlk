@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.420964,34.27326],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"OSTEEN, CASEY","CaseNumber":"261211-O0004","CaseStatus":"CauseUnknown","Cause":"","CutomersAffected":3,"ElementName":"FUS-244553345807F1","EndTime":"/Date(-62135575200000)/","OutageTime":"12/11/2026 11:27:00 AM","PoleNumber":"244553345807F1","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-96.42096443482956,"Y":34.27326036592948,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"},
+{"geometry":{"coordinates":[-96.41796,34.025209],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"RICE, MARCUS","CaseNumber":"261211-P0006","CaseStatus":"Predicted","Cause":"","CutomersAffected":1,"ElementName":"T-244784255546","EndTime":"/Date(-62135575200000)/","OutageTime":"12/11/2026 11:33:48 AM","PoleNumber":"244784255546","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-96.41795977816918,"Y":34.02520886543721,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
