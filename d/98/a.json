@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.301763,32.970304],"type":"Point"},"properties":{"cause":"110 Maintenance","code":"110","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-10T22:33:25.837-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-10T19:37:18.56-06:00","outageName":"FDR0205","outagePoint":{"lat":32.970304323007916,"lng":-96.30176301073561},"outageRecID":"2026-12-10-0488","outageStartTime":"2026-12-10T19:31:23-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
