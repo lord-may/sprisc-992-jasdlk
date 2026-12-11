@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-94.965634,30.346412],"type":"Point"},"properties":{"comment":"Broke Pole. Crew on site.","estimateTime":1797011100000,"id":"626917","nbrOut":1,"planned":false,"timeOff":1797003283862},"type":"Feature"},
-{"geometry":{"coordinates":[-94.899338,30.775502],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797015600000,"id":"626926","nbrOut":1,"planned":false,"timeOff":1797007821048},"type":"Feature"},
-{"geometry":{"coordinates":[-94.888927,30.503147],"type":"Point"},"properties":{"estimateTime":1797016500000,"id":"626928","nbrOut":1,"planned":false,"timeOff":1797009051189},"type":"Feature"}
+{"geometry":{"coordinates":[-94.899338,30.775502],"type":"Point"},"properties":{"comment":"Crew on site","estimateTime":1797015600000,"id":"626926","nbrOut":1,"planned":false,"timeOff":1797007821048},"type":"Feature"}
 ]}
