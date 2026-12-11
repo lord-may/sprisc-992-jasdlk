@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.27214,30.69337],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Evangeline (1)"]},{"property":"feeder","value":"6849C"},{"property":"predictedDevice","value":"7050573819"},{"property":"substation","value":"Lincoln Street"}],"cause":"","etrTime":1796977800000,"id":2268150,"identifier":"INC 8106078675","lastUpdatedTime":1796970553000,"latitude":30.69337,"longitude":-92.27214,"numPeople":1,"startTime":1796970120000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-89.78624,30.27002],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Tammany (12)"]},{"property":"feeder","value":"4211E"},{"property":"predictedDevice","value":"4883858624"},{"property":"substation","value":"Bayou Liberty"}],"cause":"","etrTime":1796978700000,"id":2268151,"identifier":"INC 8106078676","lastUpdatedTime":1796971154000,"latitude":30.27002,"longitude":-89.78624,"numPeople":12,"startTime":1796970736000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
