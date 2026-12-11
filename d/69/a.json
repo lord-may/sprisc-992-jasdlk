@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.009131,34.961383],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-11T15:37:05.03-08:00","outageName":"2026-12-11-0610","outagePoint":{"lat":34.96138272877221,"lng":-92.00913106524453},"outageRecID":"2026-12-11-0610","outageStartTime":"2026-12-11T15:34:38-08:00","outageWorkStatus":"","streetsAffected":["POND ST","S PINE ST","S PINE STREET","SYCAMORE"],"verified":false},"type":"Feature"}
 ]}
