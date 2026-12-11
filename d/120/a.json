@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-105.993668,36.138531],"type":"Point"},"properties":{"Actions":null,"ClosingDispatcher":null,"CostEstimate":null,"CrewDispatched":false,"CrewResponsible":null,"CustomerResponsible":null,"CustomersAffected":null,"CustomersOutInitially":null,"CustomersOutNow":1,"CustomersRestored":0,"CustomersServed":null,"Dispatcher":null,"District":null,"EstimatedTime":null,"Feeder":null,"MapLocation":null,"Notes":null,"OutageEndTime":null,"OutageLocation":{"X":-105.99366803777389,"Y":36.13853117688592},"OutageName":"TR.12164","OutagePolygon":[],"OutageRecID":"2026-12-11-0104","OutageStartTime":"2026-12-11T12:11:04-07:00","OutageStatus":null,"OutagedPhase":null,"PriorityCustomers":null,"Status":null,"Substation":null,"SuspectedCause":null,"TroubledElement":null,"UplineElement":null,"Verified":false,"VerifiedCause":null},"type":"Feature"}
 ]}
