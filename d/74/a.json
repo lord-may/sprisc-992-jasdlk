@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.258235,31.355366],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-11T14:33:26.16-06:00","outageName":"T17067","outagePoint":{"lat":31.355365624116182,"lng":-96.25823533378686},"outageRecID":"2026-12-11-0241","outageStartTime":"2026-12-11T14:30:06-06:00","outageWorkStatus":"Crew in Route","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
