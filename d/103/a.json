@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.935279,29.875783],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-11T09:07:24.667-06:00","outageName":"","outagePoint":{"lat":29.87578347994003,"lng":-97.93527887032504},"outageRecID":"2026-12-11-0040","outageStartTime":"2026-12-11T09:02:32-06:00","outageWorkStatus":"","streetsAffected":["CM ALLEN PKWY"],"verified":false},"type":"Feature"}
 ]}
