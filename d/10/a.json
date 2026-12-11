@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.25976,30.69088],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Evangeline (7)"]},{"property":"feeder","value":"6380C"},{"property":"predictedDevice","value":"7088173725"},{"property":"substation","value":"Jackson St."}],"cause":"","etrTime":1796998500000,"id":2268170,"identifier":"INC 8106078697","lastUpdatedTime":1796991011000,"latitude":30.69088,"longitude":-92.25976,"numPeople":7,"startTime":1796990866000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
