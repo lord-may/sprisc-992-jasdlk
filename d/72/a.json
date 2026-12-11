@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.559694,33.573606],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-11T20:26:50.313-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-11T16:27:10.147-06:00","outageName":"","outagePoint":{"lat":33.573605564162115,"lng":-91.55969395667347},"outageRecID":"2026-12-11-0483","outageStartTime":"2026-12-11T16:23:07-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["BARNARD RD"],"verified":false},"type":"Feature"}
 ]}

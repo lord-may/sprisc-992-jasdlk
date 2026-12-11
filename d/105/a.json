@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-100.083704,32.171099],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-11T16:24:26.38-06:00","outageName":"XFMR715860","outagePoint":{"lat":32.17109854346773,"lng":-100.08370417359401},"outageRecID":"2026-12-11-0048","outageStartTime":"2026-12-11T16:20:24.98-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["OIL WELL/ CR 228"],"verified":false},"type":"Feature"}
 ]}
