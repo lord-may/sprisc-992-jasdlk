@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.438983,34.011653],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"","AssignedTo":"","CaseNumber":"261212-X0001","CaseStatus":"Calls Bundle","Cause":"","CutomersAffected":2,"ElementName":"","EndTime":"/Date(-62135575200000)/","OutageTime":"11/15/2026 8:58:55 AM","PoleNumber":"244155250514","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-96.43898271102532,"Y":34.01165273875078,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"},
+{"geometry":{"coordinates":[-96.552038,33.969318],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"","AssignedTo":"","CaseNumber":"261212-X0002","CaseStatus":"Calls Bundle","Cause":"","CutomersAffected":1,"ElementName":"","EndTime":"/Date(-62135575200000)/","OutageTime":"11/15/2026 9:47:53 AM","PoleNumber":"240751234599","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-96.55203782191433,"Y":33.96931826690844,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
