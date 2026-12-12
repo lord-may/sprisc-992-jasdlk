@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.36133,30.269948],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-12T13:10:31.863-06:00","outageName":"T10050","outagePoint":{"lat":30.269947881445063,"lng":-93.36133048549156},"outageRecID":"2026-12-12-0582","outageStartTime":"2026-12-12T13:05:12-06:00","outageWorkStatus":"","streetsAffected":["N BEGLIS PKWY","N BEGLIS PKWY HSE"],"verified":false},"type":"Feature"}
 ]}
