@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-106.903149,34.071456],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"False","AssignedTo":"","CaseNumber":"261212-P0004","CaseStatus":"Predicted","Cause":"","CutomersAffected":32,"ElementName":"T-16777","EndTime":"/Date(-62135571600000)/","OutageTime":"12/12/2026 3:23:56 PM","PoleNumber":"16777","RestorationTime":null,"StartTime":"/Date(-62135571600000)/","X":-106.90314864568947,"Y":34.07145580484852,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
