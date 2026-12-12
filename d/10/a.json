@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-89.83617,30.22561],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Tammany (3)"]},{"property":"feeder","value":"4016"},{"property":"predictedDevice","value":"4728356990"},{"property":"substation","value":"Front Street"}],"cause":"","etrTime":1797052500000,"id":2268443,"identifier":"INC 8106078809","lastUpdatedTime":1797045252000,"latitude":30.22561,"longitude":-89.83617,"numPeople":3,"startTime":1797044809000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
