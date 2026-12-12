@@ -1,7 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-94.778021,36.559562],"type":"Point"},"properties":{"id":"470945","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-94.86337,36.482418],"type":"Point"},"properties":{"comment":"We are currently experiencing a large outage around the Zena, Eucha, and Jay areas.","id":"470987","nbrOut":1134},"type":"Feature"},
 {"geometry":{"coordinates":[-94.612192,36.269009],"type":"Point"},"properties":{"id":"470988","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-94.927446,36.568473],"type":"Point"},"properties":{"id":"470994","nbrOut":7},"type":"Feature"},
-{"geometry":{"coordinates":[-94.780186,36.510705],"type":"Point"},"properties":{"id":"470995","nbrOut":1},"type":"Feature"}
+{"geometry":{"coordinates":[-94.780186,36.510705],"type":"Point"},"properties":{"id":"470995","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-94.854198,36.496046],"type":"Point"},"properties":{"id":"470997","nbrOut":201},"type":"Feature"},
+{"geometry":{"coordinates":[-94.854198,36.496046],"type":"Point"},"properties":{"id":"470998","nbrOut":201},"type":"Feature"}
 ]}
