@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.260786,34.756379],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-13T15:14:37-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T11:25:30.157-06:00","outageName":"","outagePoint":{"lat":34.75637877245688,"lng":-92.26078609996634},"outageRecID":"2026-12-13-0139","outageStartTime":"2026-12-13T11:14:37-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["E BROADWAY ST"],"verified":true},"type":"Feature"}
 ]}
