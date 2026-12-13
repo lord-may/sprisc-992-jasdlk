@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.071519,30.27743],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418868","lifeCycleStatus":"Crew Enroute","nbrOut":1,"planned":false,"timeOff":1797181860000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.070881,30.277461],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418869","nbrOut":1,"planned":false,"timeOff":1797183000000},"type":"Feature"}
+{"geometry":{"coordinates":[-99.071599,30.277857],"type":"Point"},"properties":{"cause":"Birds and Animals","id":"418868","lifeCycleStatus":"Issue Identified","nbrOut":2,"planned":false,"timeOff":1797181860000},"type":"Feature"}
 ]}
