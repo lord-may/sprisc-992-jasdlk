@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.346001,34.171493],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":73,"customersOutNow":73,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-13T05:23:31.593-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T01:27:48.88-06:00","outageName":"","outagePoint":{"lat":34.17149349575871,"lng":-92.3460010005825},"outageRecID":"2026-12-13-0498","outageStartTime":"2026-12-13T01:22:21-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["GRANT 14","GRANT 14 RD.","GRANT 142","GRANT 16","GRANT 16 RD.","HIGHWAY 35 S"],"verified":false},"type":"Feature"}
 ]}
