@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-98.651642,34.425379],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":58,"customersOutNow":58,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T07:21:37-06:00","outageName":"OCD9935020","outagePoint":{"lat":34.42537854469391,"lng":-98.65164217014238},"outageRecID":"2026-12-13-0144","outageStartTime":"2026-12-13T07:13:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
