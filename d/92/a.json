@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-105.735417,35.587609],"type":"Point"},"properties":{"incident":{"affected_count":1,"etr":"","incident_category":"Power Outage","incident_department":"Power","polygon_coords":[],"sk_id":"incident-power-poweroutage-ff7714b2-b637-44cb-a566-61140b8c9dca","start_time":1797170685,"status":"In Progress","title":"Resident Reported Power Outage"},"map":{"center":{"lat":35.5876085,"lng":-105.735417},"radius":200,"type":"circle"}},"type":"Feature"}
 ]}
