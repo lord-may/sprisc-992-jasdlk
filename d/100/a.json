@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.890695,30.503465],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T07:11:21.88-06:00","outageName":"T90163","outagePoint":{"lat":30.50346498070926,"lng":-92.89069487378143},"outageRecID":"2026-12-13-0616","outageStartTime":"2026-12-13T07:11:20-06:00","outageWorkStatus":"","streetsAffected":["SPEARS RD HSE","SPEARS RD SHOP"],"verified":true},"type":"Feature"}
 ]}
