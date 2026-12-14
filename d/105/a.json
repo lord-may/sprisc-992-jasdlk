@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.72289,32.373076],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":16,"customersOutNow":16,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T08:13:20.027-06:00","outageName":"XFMR543872","outagePoint":{"lat":32.37307627655948,"lng":-99.72289035344684},"outageRecID":"2026-12-14-0053","outageStartTime":"2026-12-14T08:13:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["COLONY HILL #801","COLONY HILL #802","COLONY HILL #803","COLONY HILL #804","COLONY HILL #805","COLONY HILL #806","COLONY HILL #901","COLONY HILL #902","COLONY HILL #903","COLONY HILL #904","COLONY HILL #905","COLONY HILL #906","COLONY HILL #907","COLONY HILL #908","COLONY HILL BLD #8/HOUS","COLONY HILL BLD 9/HOUSE"],"verified":false},"type":"Feature"}
 ]}
