@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.815612,32.210961],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T15:36:34.417-06:00","outageName":"XFMR4257","outagePoint":{"lat":32.21096079616751,"lng":-99.81561180153038},"outageRecID":"2026-12-14-0056","outageStartTime":"2026-12-14T15:36:34.01-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["IRR 10 HP"],"verified":false},"type":"Feature"}
+
 ]}
