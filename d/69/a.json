@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-91.812778,34.984233],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":16,"customersOutNow":16,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-14T01:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T21:20:48.54-08:00","outageName":"2026-12-13-0636","outagePoint":{"lat":34.9842326730835,"lng":-91.81277780639114},"outageRecID":"2026-12-13-0636","outageStartTime":"2026-12-13T21:16:14-08:00","outageWorkStatus":"","streetsAffected":["EVANS LN","EVANS RD","SIMS LANE","SIMS LN"],"verified":true},"type":"Feature"}
+
 ]}
