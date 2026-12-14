@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-93.950405,32.561952],"type":"Point"},"properties":{"consumers_affected":"1","estimated_restore_time":null,"feeder":"4","formatted_ert":null,"incident_id":"C639342","lat":"32.561951670000674","lon":"-93.9504050000001","opt_code":null,"start_date":"12/14 02:40 pm","substation":"13"},"type":"Feature"},
-{"geometry":{"coordinates":[-94.07808,32.459268],"type":"Point"},"properties":{"consumers_affected":"1","estimated_restore_time":null,"feeder":"3","formatted_ert":null,"incident_id":"C639343","lat":"32.45926833000066","lon":"-94.0780800000002","opt_code":null,"start_date":"12/14 02:51 pm","substation":"1"},"type":"Feature"},
 {"geometry":{"coordinates":[-93.951905,32.562271],"type":"Point"},"properties":{"consumers_affected":"1","estimated_restore_time":null,"feeder":"4","formatted_ert":null,"incident_id":"C639344","lat":"32.56227072328022","lon":"-93.9519052671865","opt_code":null,"start_date":"12/14 04:01 pm","substation":"13"},"type":"Feature"}
 ]}
