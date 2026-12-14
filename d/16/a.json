@@ -2,5 +2,6 @@
 {"geometry":{"coordinates":[-95.417145,30.591906],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797210900000,"id":"627243","nbrOut":1,"planned":false,"timeOff":1797202607000},"type":"Feature"},
 {"geometry":{"coordinates":[-95.284922,30.912756],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797211800000,"id":"627287","nbrOut":1,"planned":false,"timeOff":1797204060000},"type":"Feature"},
 {"geometry":{"coordinates":[-95.314396,30.738463],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797211800000,"id":"627304","nbrOut":1,"planned":false,"timeOff":1797204311000},"type":"Feature"},
-{"geometry":{"coordinates":[-94.76813,30.253673],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1797262200000,"id":"627363","nbrOut":1,"planned":false,"timeOff":1797254501000},"type":"Feature"}
+{"geometry":{"coordinates":[-94.76813,30.253673],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1797262200000,"id":"627363","nbrOut":1,"planned":false,"timeOff":1797254501000},"type":"Feature"},
+{"geometry":{"coordinates":[-95.310569,30.771759],"type":"Point"},"properties":{"estimateTime":1797263100000,"id":"627364","nbrOut":1,"planned":false,"timeOff":1797255278418},"type":"Feature"}
 ]}

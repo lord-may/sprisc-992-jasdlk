@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.429964,30.85212],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T07:43:41.197-06:00","outageName":"D25336","outagePoint":{"lat":30.852120497483966,"lng":-93.42996410706746},"outageRecID":"2026-12-14-0681","outageStartTime":"2026-12-14T07:42:20-06:00","outageWorkStatus":"","streetsAffected":["LAWTON RD HSE","WADDLE LN","WADDLE LN SHED"],"verified":false},"type":"Feature"}
 ]}
