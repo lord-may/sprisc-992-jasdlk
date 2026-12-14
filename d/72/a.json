@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.351653,33.956356],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":64,"customersOutNow":64,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-14T07:14:10.753-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T03:22:34.893-06:00","outageName":"","outagePoint":{"lat":33.95635560282132,"lng":-92.3516525084335},"outageRecID":"2026-12-14-0540","outageStartTime":"2026-12-14T03:12:34-06:00","outageWorkStatus":"","streetsAffected":["0","BRAZIL RD","BRAZIL RD.","CLEMENTS RD","CLEMENTS RD.","CROSSROADS RD.","GREENWOOD RD.","HAMPTON GARNER","HAMPTON GARNER RD.","HOGAN RD","IRA FILES RD","IRA FILES RD.","KENNEDY CEMETERY RD.","PETERS RD","PETERS RD.","SIMS RD","TRIGG RD.","WILL DYKES RD."],"verified":false},"type":"Feature"}
 ]}
