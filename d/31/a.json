@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-94.80471,34.294819],"type":"Point"},"properties":{"cause":"Wind","crewAssigned":false,"estimateTime":1797216777935,"id":"471961","nbrOut":1,"planned":false,"timeOff":1797072319000},"type":"Feature"},
 {"geometry":{"coordinates":[-94.947865,33.929146],"type":"Point"},"properties":{"crewAssigned":true,"id":"471992","nbrOut":1,"planned":false,"timeOff":1797211332109},"type":"Feature"},
-{"geometry":{"coordinates":[-95.276065,34.126615],"type":"Point"},"properties":{"crewAssigned":true,"id":"471996","nbrOut":1,"planned":false,"timeOff":1797215640000},"type":"Feature"},
 {"geometry":{"coordinates":[-94.818382,34.109168],"type":"Point"},"properties":{"crewAssigned":true,"id":"472000","nbrOut":28,"planned":false,"timeOff":1797215340000},"type":"Feature"}
 ]}
