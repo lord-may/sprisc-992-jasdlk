@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-99.085757,30.662628],[-99.083197,30.662666],[-99.042512,30.666638],[-99.051136,30.677926],[-99.067072,30.697857],[-99.082532,30.685567],[-99.085874,30.669937],[-99.085757,30.662628]]],"type":"Polygon"},{"coordinates":[-99.067701,30.676729],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"418918","lifeCycleStatus":"Crew Assigned","nbrOut":60,"planned":false,"timeOff":1797285855852},"type":"Feature"}
 ]}
