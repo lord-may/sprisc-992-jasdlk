@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.544685,30.95484],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-14T10:16:11.15-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T06:20:31.717-06:00","outageName":"4K-63P3P1","outagePoint":{"lat":30.954840251432852,"lng":-95.54468483518414},"outageRecID":"2026-12-14-0220","outageStartTime":"2026-12-14T06:15:38-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
