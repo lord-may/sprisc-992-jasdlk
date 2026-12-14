@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-97.710633,30.710412],"type":"Point"},"properties":{"cause":"Equipment","code":"64","crewAssigned":true,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-14T15:21:18-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T13:23:23.817-06:00","outageName":"T8285","outagePoint":{"lat":30.71041238859914,"lng":-97.71063298647496},"outageRecID":"2026-12-14-0063","outageStartTime":"2026-12-14T13:21:18-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
