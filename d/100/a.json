@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.281628,30.803589],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":33,"customersOutNow":33,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T22:37:39.337-06:00","outageName":"D35200","outagePoint":{"lat":30.803588936537786,"lng":-93.28162752465286},"outageRecID":"2026-12-13-0675","outageStartTime":"2026-12-13T22:27:45-06:00","outageWorkStatus":"","streetsAffected":["GRANBERRY RD","GRANBERRY RD BARN","GRANBERRY RD HSE","GRANBERRY RD MH","GRANBERRY RD TEMP","JESSIE JOHNSON RD","JESSIE JOHNSON RD SHED","JESSIE JOHNSON RD TRA","MICHAEL RD","MICHAEL RD HSE","MICHAEL ST","PATRICE CIR","PATRICE CIR HOUSE","PATRICE CIR HSE","PATRICE CIRCLE"],"verified":false},"type":"Feature"}
 ]}
