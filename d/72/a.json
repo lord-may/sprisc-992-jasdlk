@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.101566,34.059174],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-14T02:27:29.627-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T22:50:00.393-06:00","outageName":"","outagePoint":{"lat":34.05917373466491,"lng":-92.10156560466041},"outageRecID":"2026-12-13-0536","outageStartTime":"2026-12-13T22:16:42-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["DOGWOOD","PINEWOOD RD"],"verified":false},"type":"Feature"}
+
 ]}
