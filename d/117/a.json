@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.655321,30.763701],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T11:09:36.36-06:00","outageName":"042412","outagePoint":{"lat":30.76370069595102,"lng":-95.65532083928669},"outageRecID":"2026-12-14-0232","outageStartTime":"2026-12-14T11:01:43-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
