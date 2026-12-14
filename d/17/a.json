@@ -3,6 +3,6 @@
 {"geometry":{"coordinates":[-98.654332,30.208874],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418902","nbrOut":1,"planned":true,"timeOff":1797254274431},"type":"Feature"},
 {"geometry":{"coordinates":[-99.005699,30.384569],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418903","nbrOut":1,"planned":true,"timeOff":1797254502021},"type":"Feature"},
 {"geometry":{"coordinates":[-99.102088,30.556158],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418904","nbrOut":1,"planned":true,"timeOff":1797254690078},"type":"Feature"},
-{"geometry":{"coordinates":[-98.693391,31.093986],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crew has arrived on-site.","id":"418912","lifeCycleStatus":"Crew On-Site","nbrOut":1,"planned":false,"timeOff":1797261232523},"type":"Feature"},
+{"geometry":{"coordinates":[-98.693391,31.093986],"type":"Point"},"properties":{"cause":"Consumers Problem","comment":"Crew has arrived on-site.","id":"418912","lifeCycleStatus":"Issue Identified","nbrOut":1,"planned":false,"timeOff":1797261232523},"type":"Feature"},
 {"geometry":{"coordinates":[-98.43411,30.657396],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"418914","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1797267649000},"type":"Feature"}
 ]}
