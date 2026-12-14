@@ -3,9 +3,9 @@
 {"geometry":{"coordinates":[-89.991168,30.606412],"type":"Point"},"properties":{"crewAssigned":true,"id":"1347246","nbrOut":1,"planned":false,"timeOff":1797256505792},"type":"Feature"},
 {"geometry":{"coordinates":[-89.968423,30.504911],"type":"Point"},"properties":{"crewAssigned":true,"id":"1347297","nbrOut":1,"planned":false,"timeOff":1797259989884},"type":"Feature"},
 {"geometry":{"coordinates":[-89.968908,30.504269],"type":"Point"},"properties":{"crewAssigned":true,"id":"1347298","nbrOut":1,"planned":false,"timeOff":1797260027562},"type":"Feature"},
-{"geometry":{"coordinates":[-90.074873,30.572154],"type":"Point"},"properties":{"crewAssigned":true,"id":"1347305","nbrOut":1,"planned":false,"timeOff":1797260293138},"type":"Feature"},
 {"geometry":{"coordinates":[-90.163249,30.961152],"type":"Point"},"properties":{"cause":"SCHEDULED MAINTENANCE    ","crewAssigned":true,"id":"1347312","nbrOut":2,"planned":false,"timeOff":1797260972544},"type":"Feature"},
 {"geometry":{"coordinates":[-90.162656,30.961622],"type":"Point"},"properties":{"cause":"SCHEDULED MAINTENANCE    ","crewAssigned":true,"id":"1347313","nbrOut":1,"planned":false,"timeOff":1797260985391},"type":"Feature"},
-{"geometry":{"coordinates":[-90.092714,30.981609],"type":"Point"},"properties":{"crewAssigned":true,"id":"1347315","nbrOut":3,"planned":false,"timeOff":1797261033316},"type":"Feature"},
-{"geometry":{"coordinates":[-89.821476,30.906675],"type":"Point"},"properties":{"crewAssigned":false,"id":"1347316","nbrOut":1,"planned":false,"timeOff":1797262204095},"type":"Feature"}
+{"geometry":{"coordinates":[-89.821476,30.906675],"type":"Point"},"properties":{"crewAssigned":false,"id":"1347316","nbrOut":1,"planned":false,"timeOff":1797262204095},"type":"Feature"},
+{"geometry":{"coordinates":[-89.997402,30.599484],"type":"Point"},"properties":{"cause":"SCHEDULED MAINTENANCE    ","crewAssigned":true,"id":"1347317","nbrOut":2,"planned":false,"timeOff":1797263555955},"type":"Feature"},
+{"geometry":{"coordinates":[-89.996594,30.600218],"type":"Point"},"properties":{"cause":"SCHEDULED MAINTENANCE    ","crewAssigned":true,"id":"1347318","nbrOut":1,"planned":false,"timeOff":1797263560924},"type":"Feature"}
 ]}
