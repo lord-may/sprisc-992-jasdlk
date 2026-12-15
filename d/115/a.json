@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.323417,30.60464],"type":"Point"},"properties":{"cause":"110 Maintenance","code":"110","crewAssigned":true,"customersOutInitially":3,"customersOutNow":0,"customersRestored":3,"estimatedTimeOfRestoral":null,"isPlanned":true,"outageEndTime":"2026-12-15T11:57:29-06:00","outageModifiedTime":"2026-12-15T11:57:51.727-06:00","outageName":"6205","outagePoint":{"lat":30.604639783506595,"lng":-96.32341721820603},"outageRecID":"2026-12-15-0113","outageStartTime":"2026-12-15T09:02:02-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
