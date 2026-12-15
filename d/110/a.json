@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.976127,33.747979],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"CaseNumber":"261211-O0012","CaseStatus":"CauseFound","Cause":"","CutomersAffected":1,"ElementName":"TF-3440","EndTime":"/Date(-62135575200000)/","OutageTime":"12/11/2026 2:17:00 PM","PoleNumber":"67458","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-96.97612660738743,"Y":33.74797854341553,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"},
-{"geometry":{"coordinates":[-97.326948,33.690398],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"CaseNumber":"261215-X0004","CaseStatus":"Calls Bundle","Cause":"","CutomersAffected":1,"ElementName":"","EndTime":"/Date(-62135575200000)/","OutageTime":"12/14/2026 3:09:18 PM","PoleNumber":"42810","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-97.32694838558139,"Y":33.690397701567775,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
+
 ]}
