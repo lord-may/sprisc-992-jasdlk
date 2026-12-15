@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.842611,33.088149],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-14T23:12:01.523-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T20:15:05.53-06:00","outageName":"FDR701","outagePoint":{"lat":33.08814868541518,"lng":-95.84261091719604},"outageRecID":"2026-12-14-0596","outageStartTime":"2026-12-14T20:09:33-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
