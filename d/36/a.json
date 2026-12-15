@@ -92,5 +92,7 @@
 {"geometry":{"coordinates":[-98.460188,36.261158],"type":"Point"},"properties":{"cause":"NO CAUSE CODE                 ","crewAssigned":true,"id":"475904","nbrOut":1,"planned":false,"timeOff":1797344617584},"type":"Feature"},
 {"geometry":{"coordinates":[-98.425522,36.286976],"type":"Point"},"properties":{"cause":"NO CAUSE CODE                 ","crewAssigned":true,"id":"475905","nbrOut":1,"planned":false,"timeOff":1797344706328},"type":"Feature"},
 {"geometry":{"coordinates":[-98.355525,36.218403],"type":"Point"},"properties":{"cause":"NO CAUSE CODE                 ","crewAssigned":true,"id":"475906","nbrOut":1,"planned":false,"timeOff":1797345165698},"type":"Feature"},
-{"geometry":{"coordinates":[-98.407448,36.195556],"type":"Point"},"properties":{"cause":"NO CAUSE CODE                 ","crewAssigned":true,"id":"475907","nbrOut":1,"planned":false,"timeOff":1797345498645},"type":"Feature"}
+{"geometry":{"coordinates":[-98.407448,36.195556],"type":"Point"},"properties":{"cause":"NO CAUSE CODE                 ","crewAssigned":true,"id":"475907","nbrOut":1,"planned":false,"timeOff":1797345498645},"type":"Feature"},
+{"geometry":{"coordinates":[-98.479313,36.222867],"type":"Point"},"properties":{"cause":"NO CAUSE CODE                 ","crewAssigned":false,"id":"475908","nbrOut":1,"planned":false,"timeOff":1797346096047},"type":"Feature"},
+{"geometry":{"coordinates":[-98.339446,36.269639],"type":"Point"},"properties":{"cause":"NO CAUSE CODE                 ","crewAssigned":false,"id":"475909","nbrOut":1,"planned":false,"timeOff":1797346208756},"type":"Feature"}
 ]}
