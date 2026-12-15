@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.406701,36.405265],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"Truck 62","CaseNumber":"261215-O0011","CaseStatus":"CauseUnknown","Cause":"","CutomersAffected":2,"ElementName":"T-7940","EndTime":"/Date(-62135575200000)/","OutageTime":"12/15/2026 4:19:14 PM","PoleNumber":"7940","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-99.40670068030207,"Y":36.405265210059575,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
