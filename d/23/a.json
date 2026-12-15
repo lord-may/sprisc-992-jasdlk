@@ -6,5 +6,6 @@
 {"geometry":{"coordinates":[-99.144147,26.621016],"type":"Point"},"properties":{"crewAssigned":false,"id":"876906","nbrOut":1,"planned":false,"timeOff":1797343200000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.556344,26.598134],"type":"Point"},"properties":{"crewAssigned":true,"id":"876907","nbrOut":1,"planned":false,"timeOff":1797333808000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.703524,26.697669],"type":"Point"},"properties":{"comment":"Currently (23) meters are without power. At this time, the crews on scene have found wires down and restoration time is unknown. We appreciate your patience as crews work to restore power as quickly and safely as possible. Outage updates will be posted on our outage map as they become available.","crewAssigned":true,"id":"876909","nbrOut":23,"planned":false,"timeOff":1797325770000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.976621,29.261442],"type":"Point"},"properties":{"crewAssigned":true,"id":"876912","nbrOut":4,"planned":false,"timeOff":1797337713000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.976621,29.261442],"type":"Point"},"properties":{"crewAssigned":true,"id":"876912","nbrOut":4,"planned":false,"timeOff":1797337713000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.097525,29.199849],"type":"Point"},"properties":{"crewAssigned":false,"id":"876913","nbrOut":1,"planned":false,"timeOff":1797344551000},"type":"Feature"}
 ]}
