@@ -1,4 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.615767,26.665619],"type":"Point"},"properties":{"crewAssigned":true,"id":"876871","nbrOut":23,"planned":false,"timeOff":1797319416000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.619055,26.708294],"type":"Point"},"properties":{"comment":"Currently 73 meters are without power. At this time, the cause of the outage and restoration time are unknown. We appreciate your patience as crews work to restore power as quickly and safely as possible. Outage updates will be posted on our outage map as they become available.","crewAssigned":true,"id":"876902","nbrOut":73,"planned":false,"timeOff":1797325770000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.619055,26.708294],"type":"Point"},"properties":{"comment":"Currently 73 meters are without power. At this time, the cause of the outage and restoration time are unknown. We appreciate your patience as crews work to restore power as quickly and safely as possible. Outage updates will be posted on our outage map as they become available.","crewAssigned":true,"id":"876902","nbrOut":73,"planned":false,"timeOff":1797325770000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.139862,28.466626],"type":"Point"},"properties":{"crewAssigned":false,"id":"876903","nbrOut":1,"planned":false,"timeOff":1797343200000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.139862,28.466626],"type":"Point"},"properties":{"crewAssigned":false,"id":"876904","nbrOut":1,"planned":false,"timeOff":1797343200000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.144345,26.621329],"type":"Point"},"properties":{"crewAssigned":false,"id":"876905","nbrOut":1,"planned":false,"timeOff":1797343200000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.144147,26.621016],"type":"Point"},"properties":{"crewAssigned":false,"id":"876906","nbrOut":1,"planned":false,"timeOff":1797343200000},"type":"Feature"}
 ]}
