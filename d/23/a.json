@@ -2,6 +2,5 @@
 {"geometry":{"coordinates":[-99.139755,28.464493],"type":"Point"},"properties":{"cause":"Motor Vehicle/Construction Equipment","crewAssigned":true,"id":"876903","nbrOut":2,"planned":false,"timeOff":1797343200000},"type":"Feature"},
 {"geometry":{"coordinates":[-99.09518,29.386192],"type":"Point"},"properties":{"cause":"Planned","crewAssigned":true,"id":"876929","nbrOut":1,"planned":true,"timeOff":1797363218000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.871033,28.828941],"type":"Point"},"properties":{"cause":"Planned","crewAssigned":true,"id":"876930","nbrOut":1,"planned":true,"timeOff":1797364090000},"type":"Feature"},
-{"geometry":{"coordinates":[-100.02826,29.511406],"type":"Point"},"properties":{"cause":"Planned","crewAssigned":true,"id":"876931","nbrOut":2,"planned":true,"timeOff":1797365484000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.091075,26.623907],"type":"Point"},"properties":{"crewAssigned":true,"id":"876933","nbrOut":1,"planned":false,"timeOff":1797366031254},"type":"Feature"}
+{"geometry":{"coordinates":[-100.02826,29.511406],"type":"Point"},"properties":{"cause":"Planned","crewAssigned":true,"id":"876931","nbrOut":2,"planned":true,"timeOff":1797365484000},"type":"Feature"}
 ]}
