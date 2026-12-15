@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.40027,29.079237],"type":"Point"},"properties":{"comment":"KEC crew working at location.","crewAssigned":true,"estimateTime":1797353160000,"id":"335579","nbrOut":1,"planned":false,"timeOff":1797349587000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.583446,29.150168],"type":"Point"},"properties":{"comment":"KEC crew working at location.","crewAssigned":true,"id":"335581","nbrOut":2,"planned":false,"timeOff":1797350778000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.614564,28.909292],"type":"Point"},"properties":{"comment":"Next available KEC crew to be enroute.","crewAssigned":false,"id":"335582","nbrOut":1,"planned":false,"timeOff":1797351275922},"type":"Feature"}
+{"geometry":{"coordinates":[-98.614564,28.909292],"type":"Point"},"properties":{"comment":"Next available KEC crew to be enroute.","crewAssigned":true,"id":"335582","nbrOut":1,"planned":false,"timeOff":1797351275922},"type":"Feature"},
+{"geometry":{"coordinates":[-98.550172,28.412138],"type":"Point"},"properties":{"comment":"KEC crew working at location.","crewAssigned":true,"id":"335584","nbrOut":5,"planned":true,"timeOff":1797352037275},"type":"Feature"},
+{"geometry":{"coordinates":[-98.405445,29.005067],"type":"Point"},"properties":{"crewAssigned":false,"id":"335585","nbrOut":1,"planned":false,"timeOff":1797352404000},"type":"Feature"}
 ]}
