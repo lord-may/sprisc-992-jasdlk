@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.996196,34.144101],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T11:25:42.253-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T07:27:10.01-06:00","outageName":"","outagePoint":{"lat":34.14410073390485,"lng":-91.99619585918413},"outageRecID":"2026-12-16-0565","outageStartTime":"2026-12-16T07:24:32-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["OPAL LAKE DR."],"verified":false},"type":"Feature"}
 ]}
