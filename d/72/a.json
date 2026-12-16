@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.927562,33.909763],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T15:51:29.543-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T11:51:29.62-06:00","outageName":"","outagePoint":{"lat":33.90976348442714,"lng":-91.92756244263018},"outageRecID":"2026-12-16-0576","outageStartTime":"2026-12-16T11:51:25-06:00","outageWorkStatus":"","streetsAffected":["JOSEPH LN."],"verified":false},"type":"Feature"}
 ]}

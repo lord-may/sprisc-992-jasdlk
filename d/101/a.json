@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.222589,34.805115],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T15:39:55-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T11:46:11.063-06:00","outageName":"","outagePoint":{"lat":34.80511468801953,"lng":-92.2225890066146},"outageRecID":"2026-12-16-0165","outageStartTime":"2026-12-16T11:39:55-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["CAMPDEN HILL RD"],"verified":false},"type":"Feature"}
 ]}
