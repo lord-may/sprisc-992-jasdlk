@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.274074,34.788481],"type":"Point"},"properties":{"cause":"Maintenance","code":"110","crewAssigned":true,"customersOutInitially":9,"customersOutNow":9,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T12:34:52.657-06:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-16T08:36:00.28-06:00","outageName":"","outagePoint":{"lat":34.78848078487904,"lng":-92.27407362313119},"outageRecID":"2026-12-16-0163","outageStartTime":"2026-12-16T08:27:49-06:00","outageWorkStatus":"Repair in Progress","statusMessage":null,"streetsAffected":["ALLEN ST","W 36TH ST","W 36TH ST #2","W 36TH ST #E"],"verified":true},"type":"Feature"}
 ]}
