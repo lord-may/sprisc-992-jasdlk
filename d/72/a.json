@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.02996,34.01067],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T21:32:21.513-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T17:32:49.873-06:00","outageName":"","outagePoint":{"lat":34.010670096330095,"lng":-92.02995980136366},"outageRecID":"2026-12-16-0582","outageStartTime":"2026-12-16T17:32:09-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["PARKER LOOP"],"verified":false},"type":"Feature"}
 ]}
