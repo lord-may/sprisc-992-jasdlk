@@ -3,5 +3,7 @@
 {"geometry":{"coordinates":[-93.509438,35.289456],"type":"Point"},"properties":{"id":"367253","nbrOut":4,"planned":true,"timeOff":1797433257000},"type":"Feature"},
 {"geometry":{"coordinates":[-93.660723,35.533711],"type":"Point"},"properties":{"id":"367258","nbrOut":1,"planned":false,"timeOff":1797435181120},"type":"Feature"},
 {"geometry":{"coordinates":[-93.313955,35.529676],"type":"Point"},"properties":{"id":"367261","nbrOut":9,"planned":false,"timeOff":1797435339000},"type":"Feature"},
-{"geometry":{"coordinates":[-93.313955,35.529676],"type":"Point"},"properties":{"id":"367262","nbrOut":1,"planned":false,"timeOff":1797435341000},"type":"Feature"}
+{"geometry":{"coordinates":[-93.313955,35.529676],"type":"Point"},"properties":{"id":"367262","nbrOut":1,"planned":false,"timeOff":1797435341000},"type":"Feature"},
+{"geometry":{"coordinates":[-93.385228,35.411523],"type":"Point"},"properties":{"id":"367264","nbrOut":2,"planned":true,"timeOff":1797435999000},"type":"Feature"},
+{"geometry":{"coordinates":[-94.034449,35.441015],"type":"Point"},"properties":{"id":"367265","nbrOut":1,"planned":true,"timeOff":1797436306000},"type":"Feature"}
 ]}
