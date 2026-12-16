@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.436892,31.548127],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":6,"customersOutNow":6,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T10:37:01.723-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T07:40:03.97-06:00","outageName":"9A-64P","outagePoint":{"lat":31.548127474114175,"lng":-95.43689241080241},"outageRecID":"2026-12-16-0247","outageStartTime":"2026-12-16T06:36:34-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
