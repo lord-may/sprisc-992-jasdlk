@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.61153,30.48251],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Evangeline (2)"]},{"property":"feeder","value":"3183"},{"property":"predictedDevice","value":"5972966237"},{"property":"substation","value":"Eunice"}],"cause":"","etrTime":1797539400000,"id":2272001,"identifier":"INC 8106080061","lastUpdatedTime":1797531913000,"latitude":30.48251,"longitude":-92.61153,"numPeople":2,"startTime":1797531644000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.52284,31.05873],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Rapides (17)"]},{"property":"feeder","value":"6437B"},{"property":"predictedDevice","value":"9916014228"},{"property":"substation","value":"Forest Hill"}],"cause":"","etrTime":1797539400000,"id":2272002,"identifier":"INC 8106080062","lastUpdatedTime":1797531913000,"latitude":31.05873,"longitude":-92.52284,"numPeople":17,"startTime":1797531809000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
