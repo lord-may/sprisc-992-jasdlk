@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.224881,31.393065],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-17T21:12:26.077-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T17:12:26.117-06:00","outageName":"1B-144P30P2","outagePoint":{"lat":31.393065001751875,"lng":-95.22488099997237},"outageRecID":"2026-12-17-0269","outageStartTime":"2026-12-17T17:12:04-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
