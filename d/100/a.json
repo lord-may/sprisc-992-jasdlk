@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.208831,30.32097],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T14:26:29.733-06:00","outageName":"T11621","outagePoint":{"lat":30.320969688197437,"lng":-93.20883054316087},"outageRecID":"2026-12-17-0856","outageStartTime":"2026-12-17T14:25:53-06:00","outageWorkStatus":"","streetsAffected":["HARDWOOD DR","HARDWOOD DR HSE"],"verified":false},"type":"Feature"}
 ]}
