@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.52177,31.51954],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Grant (2)"]},{"property":"feeder","value":"5549C"},{"property":"predictedDevice","value":"9933131000"},{"property":"substation","value":"Bentley"}],"cause":"","etrTime":1797528600000,"id":2271875,"identifier":"INC 8106080027","lastUpdatedTime":1797520812000,"latitude":31.51954,"longitude":-92.52177,"numPeople":2,"startTime":1797520643000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
