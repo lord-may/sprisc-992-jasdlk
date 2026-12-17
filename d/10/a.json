@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.29534,30.82217],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Beauregard (2)"]},{"property":"feeder","value":"6005"},{"property":"predictedDevice","value":"3842678903"},{"property":"substation","value":"DeRidder"}],"cause":"","etrTime":1797524100000,"id":2271787,"identifier":"INC 8106080014","lastUpdatedTime":1797516912000,"latitude":30.82217,"longitude":-93.29534,"numPeople":2,"startTime":1797516667000,"status":"","title":"Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-93.43806,30.45404],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Calcasieu (2)"]},{"property":"feeder","value":"6232C"},{"property":"predictedDevice","value":"3368565595"},{"property":"substation","value":"Plum Street"}],"cause":"","etrTime":1797525000000,"id":2271801,"identifier":"INC 8106080017","lastUpdatedTime":1797517510000,"latitude":30.45404,"longitude":-93.43806,"numPeople":2,"startTime":1797517360000,"status":"","title":"Outage"},"type":"Feature"}
+
 ]}

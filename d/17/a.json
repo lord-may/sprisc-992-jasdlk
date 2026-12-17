@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-98.710638,30.979984],[-98.710369,30.980161],[-98.710306,30.980385],[-98.710917,30.980778],[-98.711213,30.980346],[-98.710638,30.979984]]],"type":"Polygon"},{"coordinates":[-98.710746,30.980362],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Cause to be determined","comment":"Crew has arrived on-site.","id":"418979","lifeCycleStatus":"Crew On-Site","nbrOut":6,"planned":false,"timeOff":1797515247000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.273442,30.940759],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418766","nbrOut":1,"planned":true,"timeOff":1797517875000},"type":"Feature"},
 {"geometry":{"coordinates":[-99.160057,30.555129],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"418980","nbrOut":1,"planned":true,"timeOff":1797515970000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.874509,30.257475],"type":"Point"},"properties":{"cause":"Cause to be determined","estimateTime":1797523200000,"id":"418981","nbrOut":1,"planned":true,"timeOff":1797517025648},"type":"Feature"}
 ]}
