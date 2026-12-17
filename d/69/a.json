@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.879944,34.986034],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-17T18:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T14:19:14.79-08:00","outageName":"2026-12-17-0775","outagePoint":{"lat":34.986033946939045,"lng":-92.87994448806637},"outageRecID":"2026-12-17-0775","outageStartTime":"2026-12-17T14:15:43-08:00","outageWorkStatus":"","streetsAffected":["HIGHWAY 60 W"],"verified":false},"type":"Feature"}
+
 ]}
