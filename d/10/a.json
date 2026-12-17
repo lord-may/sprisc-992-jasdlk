@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.1959,30.95646],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Avoyelles (9)"]},{"property":"feeder","value":"6399A"},{"property":"predictedDevice","value":"0954410549"},{"property":"substation","value":"Hwy. 71 (Bunkie)"}],"cause":"","etrTime":1797486300000,"id":2271711,"identifier":"INC 8106079976","lastUpdatedTime":1797479111000,"latitude":30.95646,"longitude":-92.1959,"numPeople":9,"startTime":1797478981000,"status":"","title":"Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.19581,30.95536],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Avoyelles (4)"]},{"property":"feeder","value":"6399A"},{"property":"predictedDevice","value":"0952210508"},{"property":"substation","value":"Hwy. 71 (Bunkie)"}],"cause":"","etrTime":1797486300000,"id":2271712,"identifier":"INC 8106079977","lastUpdatedTime":1797479111000,"latitude":30.95536,"longitude":-92.19581,"numPeople":4,"startTime":1797478981000,"status":"","title":"Outage"},"type":"Feature"}
+
 ]}
