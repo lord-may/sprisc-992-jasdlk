@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.48183,31.41673],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Rapides (1)"]},{"property":"feeder","value":"5062C"},{"property":"predictedDevice","value":"0057727248"},{"property":"substation","value":"Kings Walk"}],"cause":"","etrTime":1797477300000,"id":2271681,"identifier":"INC 8106079972","lastUpdatedTime":1797470111000,"latitude":31.41673,"longitude":-92.48183,"numPeople":1,"startTime":1797470013000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.8544,32.14819],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["DeSoto (1)"]},{"property":"feeder","value":"1400"},{"property":"predictedDevice","value":"5809054167"},{"property":"substation","value":"Water St"}],"cause":"","etrTime":1797478200000,"id":2271684,"identifier":"INC 8106079973","lastUpdatedTime":1797470413000,"latitude":32.14819,"longitude":-93.8544,"numPeople":1,"startTime":1797470128000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
