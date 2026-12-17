@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.235963,30.700161],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T23:12:01.847-06:00","outageName":"T21506","outagePoint":{"lat":30.70016091512553,"lng":-93.23596315968064},"outageRecID":"2026-12-16-0833","outageStartTime":"2026-12-16T23:11:19-06:00","outageWorkStatus":"","streetsAffected":["EVERGREEN #1","EVERGREEN #11","EVERGREEN #3","EVERGREEN #7"],"verified":false},"type":"Feature"}
 ]}
