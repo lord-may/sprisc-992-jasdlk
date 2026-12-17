@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-90.18362,30.44284],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Tammany (4)"]},{"property":"feeder","value":"4415B"},{"property":"predictedDevice","value":"3623064772"},{"property":"substation","value":"Galatas Rd."}],"cause":"","etrTime":1797536700000,"id":2271983,"identifier":"INC 8106080057","lastUpdatedTime":1797529511000,"latitude":30.44284,"longitude":-90.18362,"numPeople":4,"startTime":1797529349000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.42446,30.50029],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Landry (1)"]},{"property":"feeder","value":"3141B"},{"property":"predictedDevice","value":"6564066836"},{"property":"substation","value":"Eighth Street (Eunice)"}],"cause":"","etrTime":1797537600000,"id":2271986,"identifier":"INC 8106080058","lastUpdatedTime":1797530111000,"latitude":30.50029,"longitude":-92.42446,"numPeople":1,"startTime":1797529918000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
