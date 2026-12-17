@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.606366,32.273878],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":9,"customersOutNow":9,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T07:44:13.75-06:00","outageName":"F172593","outagePoint":{"lat":32.27387826832957,"lng":-99.60636624615674},"outageRecID":"2026-12-17-0065","outageStartTime":"2026-12-17T07:39:00-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["FM 1178","FM 1178/MH","NEW BARN","OF #5","SHOP","ST HWY 36 S","STATE HIGHWAY 36 S/NEW","STATE HWY 36 S /HOUSE","WATER PUMP & RV HOOK UP"],"verified":false},"type":"Feature"}
 ]}
