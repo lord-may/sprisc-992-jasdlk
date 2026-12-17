@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.714043,31.489992],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T13:36:54.747-06:00","outageName":"T45614","outagePoint":{"lat":31.4899915206754,"lng":-96.71404311529301},"outageRecID":"2026-12-17-0376","outageStartTime":"2026-12-17T13:35:28-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
