@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.762511,30.953034],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T12:15:12.49-06:00","outageName":"T18110","outagePoint":{"lat":30.953034478064335,"lng":-92.76251122114},"outageRecID":"2026-12-18-0962","outageStartTime":"2026-12-18T12:13:04-06:00","outageWorkStatus":"","streetsAffected":["BERTIE PAUL RD TRA"],"verified":false},"type":"Feature"}
 ]}
