@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.41926,30.71527],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Evangeline (1)"]},{"property":"feeder","value":"6319B"},{"property":"predictedDevice","value":"6587874637"},{"property":"substation","value":"Pine Prarie"}],"cause":"","etrTime":1797608700000,"id":2272225,"identifier":"INC 8106080133","lastUpdatedTime":1797601211000,"latitude":30.71527,"longitude":-92.41926,"numPeople":1,"startTime":1797600831000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
