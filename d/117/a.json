@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.024231,30.500276],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T11:33:02.097-06:00","outageName":"072403","outagePoint":{"lat":30.50027551000912,"lng":-96.02423125492068},"outageRecID":"2026-12-18-0291","outageStartTime":"2026-12-18T11:33:00-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"},
+{"geometry":{"coordinates":[-95.61198,30.360252],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T11:38:24.72-06:00","outageName":"262414","outagePoint":{"lat":30.36025159157864,"lng":-95.61197993714467},"outageRecID":"2026-12-18-0292","outageStartTime":"2026-12-18T11:38:23-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}

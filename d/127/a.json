@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-98.586548,34.595868],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T11:33:15-06:00","outageName":"18-58-7-18-D","outagePoint":{"lat":34.59586826182648,"lng":-98.5865478051255},"outageRecID":"2026-12-18-0163","outageStartTime":"2026-12-18T11:33:06-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
