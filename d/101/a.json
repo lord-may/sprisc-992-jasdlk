@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.276958,34.769322],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-18T15:34:32-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T12:19:15.917-06:00","outageName":"","outagePoint":{"lat":34.769322237469,"lng":-92.27695832030007},"outageRecID":"2026-12-18-0187","outageStartTime":"2026-12-18T11:34:32-06:00","outageWorkStatus":"Meter Shop","statusMessage":null,"streetsAffected":["MARION ST S"],"verified":true},"type":"Feature"}
+
 ]}
