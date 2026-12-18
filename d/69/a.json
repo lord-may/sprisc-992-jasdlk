@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.538349,34.619576],"type":"Point"},"properties":{"cause":"110 Scheduled Maintenance (no equipment failure)","code":"110","crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-18T11:00:00-08:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-18T07:57:24.487-08:00","outageName":"2026-12-18-0785","outagePoint":{"lat":34.619576441122746,"lng":-92.5383487123427},"outageRecID":"2026-12-18-0785","outageStartTime":"2026-12-18T07:56:19-08:00","outageWorkStatus":"","streetsAffected":["HURRICANE SHORES DR"],"verified":true},"type":"Feature"}
 ]}
