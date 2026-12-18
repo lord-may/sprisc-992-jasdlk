@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-97.679027,30.662507],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-18T11:01:45-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T09:02:21.263-06:00","outageName":"T16899T","outagePoint":{"lat":30.662506574614888,"lng":-97.67902708318763},"outageRecID":"2026-12-18-0076","outageStartTime":"2026-12-18T09:01:45-06:00","outageWorkStatus":"Repair in Progress","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
