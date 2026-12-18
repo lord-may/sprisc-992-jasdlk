@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-99.304227,30.208222],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"419015","nbrOut":1,"planned":true,"timeOff":1797599121589},"type":"Feature"},
-{"geometry":{"coordinates":[-98.716379,30.873326],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419016","nbrOut":1,"planned":true,"timeOff":1797602661000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.716379,30.873326],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419016","nbrOut":1,"planned":true,"timeOff":1797602661000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.902932,30.277167],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419017","nbrOut":1,"planned":false,"timeOff":1797603876000},"type":"Feature"}
 ]}
