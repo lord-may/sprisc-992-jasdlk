@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.437622,28.450585],"type":"Point"},"properties":{"comment":"Next available KEC crew to be enroute.","crewAssigned":true,"id":"335665","nbrOut":1,"planned":false,"timeOff":1797539320799},"type":"Feature"},
-{"geometry":{"coordinates":[-98.424606,28.380007],"type":"Point"},"properties":{"crewAssigned":true,"id":"335672","nbrOut":13,"planned":false,"timeOff":1797548790000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.424606,28.3786],"type":"Point"},"properties":{"crewAssigned":true,"id":"335674","nbrOut":1,"planned":false,"timeOff":1797549556000},"type":"Feature"}
+
 ]}
