@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.241224,30.300676],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T15:11:41.83-06:00","outageName":"T38404","outagePoint":{"lat":30.30067643256841,"lng":-93.2412237181598},"outageRecID":"2026-12-18-0966","outageStartTime":"2026-12-18T15:09:13-06:00","outageWorkStatus":"","streetsAffected":["SAM HOUSTON J PKWY B","SAM HOUSTON JONES PKW A","SAM HOUSTON JONES PKWY"],"verified":false},"type":"Feature"}
 ]}
