@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.67629,30.591185],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T21:51:57.983-06:00","outageName":"D03321","outagePoint":{"lat":30.591185350502215,"lng":-93.67628984187417},"outageRecID":"2026-12-17-0944","outageStartTime":"2026-12-17T21:46:20-06:00","outageWorkStatus":"","streetsAffected":["GENE BROXON RD SHOP","GENE BROXSON RD CAMP","GENE BROXSON RD HSE"],"verified":false},"type":"Feature"}
 ]}
