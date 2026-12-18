@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.365846,32.858697],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":8,"customersOutNow":8,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-18T17:23:09.147-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T14:24:01.3-06:00","outageName":"FDR3301","outagePoint":{"lat":32.858697183874334,"lng":-96.3658460589016},"outageRecID":"2026-12-18-0789","outageStartTime":"2026-12-18T14:20:19-06:00","outageWorkStatus":"Dispatcher Reviewing","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
