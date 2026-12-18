@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.941479,29.879074],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T09:36:04.88-06:00","outageName":"","outagePoint":{"lat":29.879073860080837,"lng":-97.9414785150061},"outageRecID":"2026-12-18-0096","outageStartTime":"2026-12-18T09:30:42-06:00","outageWorkStatus":"","streetsAffected":["S GUADALUPE ST 534"],"verified":false},"type":"Feature"}
 ]}
