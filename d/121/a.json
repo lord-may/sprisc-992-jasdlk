@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.886975,31.277823],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-19T12:57:30.52-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-19T10:02:33.963-06:00","outageName":"23R-52P18","outagePoint":{"lat":31.277823099685474,"lng":-95.88697500467805},"outageRecID":"2026-12-19-0288","outageStartTime":"2026-12-19T08:57:03-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
