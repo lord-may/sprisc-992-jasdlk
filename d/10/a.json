@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.43647,31.37708],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Rapides (1)"]},{"property":"feeder","value":"5458B"},{"property":"predictedDevice","value":"0198525835"},{"property":"substation","value":"Rigolette Rd. (Pineville)"}],"cause":"","etrTime":1797647400000,"id":2272404,"identifier":"INC 8106080191","lastUpdatedTime":1797639610000,"latitude":31.37708,"longitude":-92.43647,"numPeople":1,"startTime":1797639462000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
