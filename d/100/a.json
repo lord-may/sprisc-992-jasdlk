@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.738158,30.957366],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":8,"customersOutNow":8,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-19T14:06:36.103-06:00","outageName":"D76334","outagePoint":{"lat":30.957366242990666,"lng":-92.7381577120123},"outageRecID":"2026-12-19-0980","outageStartTime":"2026-12-19T14:03:28-06:00","outageWorkStatus":"","streetsAffected":["LEON ODOM RD","LEON ODOM RD CAMP","LEON ODOM RD CAMPER","LEON ODOM RD HSE","LEON ODOM RD MH","LEON ODOM RD MH IN BACK","LEON ODOM RD TRA"],"verified":false},"type":"Feature"}
 ]}
