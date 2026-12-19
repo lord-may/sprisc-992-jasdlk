@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.812806,30.854081],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T20:11:03.587-06:00","outageName":"T31313","outagePoint":{"lat":30.854080502881843,"lng":-92.81280552699394},"outageRecID":"2026-12-18-0969","outageStartTime":"2026-12-18T20:10:13-06:00","outageWorkStatus":"","streetsAffected":["HWY 112"],"verified":false},"type":"Feature"}
 ]}
