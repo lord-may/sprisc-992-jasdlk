@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.563496,34.740911],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-19T11:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-19T08:12:33.653-08:00","outageName":"2026-12-19-0804","outagePoint":{"lat":34.74091106362855,"lng":-92.56349554940593},"outageRecID":"2026-12-19-0804","outageStartTime":"2026-12-19T07:53:25-08:00","outageWorkStatus":"","streetsAffected":["WOODLAND ACRES"],"verified":false},"type":"Feature"}
+
 ]}
