@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.980171,34.043325],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-19T09:05:21.937-06:00","outageName":"56-24-7-05-C","outagePoint":{"lat":34.043324548615615,"lng":-97.98017102578764},"outageRecID":"2026-12-19-0164","outageStartTime":"2026-12-19T09:05:07-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
