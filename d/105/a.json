@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.700267,32.342406],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-18T22:24:21.24-06:00","outageName":"XFMR5890890628","outagePoint":{"lat":32.342406000538084,"lng":-99.70026683342651},"outageRecID":"2026-12-18-0071","outageStartTime":"2026-12-18T22:19:46.677-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["PACK SADDLE PASS"],"verified":false},"type":"Feature"}
+
 ]}
