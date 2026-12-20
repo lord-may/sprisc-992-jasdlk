@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.369642,34.569407],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-20T15:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T11:33:15.97-08:00","outageName":"2026-12-20-0825","outagePoint":{"lat":34.569407136303866,"lng":-92.3696423164302},"outageRecID":"2026-12-20-0825","outageStartTime":"2026-12-20T11:31:57-08:00","outageWorkStatus":"","streetsAffected":["DOGWOOD TRAIL"],"verified":false},"type":"Feature"}
+
 ]}
