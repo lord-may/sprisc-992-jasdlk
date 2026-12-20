@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.030744,34.78803],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-20T13:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T10:57:09.277-08:00","outageName":"2026-12-20-0824","outagePoint":{"lat":34.78803049005077,"lng":-92.03074403560389},"outageRecID":"2026-12-20-0824","outageStartTime":"2026-12-20T10:55:50-08:00","outageWorkStatus":"","streetsAffected":["REM 4","REM-3-SE","REM-4-RELIFT"],"verified":true},"type":"Feature"}
+
 ]}
