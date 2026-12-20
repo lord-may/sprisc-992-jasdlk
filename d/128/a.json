@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.473748,36.303791],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"Truck 64","CaseNumber":"261220-P0005","CaseStatus":"Predicted","Cause":"","CutomersAffected":1,"ElementName":"T-65732","EndTime":"/Date(-62135575200000)/","OutageTime":"12/20/2026 1:36:42 PM","PoleNumber":"65732","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-99.47374772884795,"Y":36.303790756911205,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
