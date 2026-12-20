@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.235203,34.791272],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":5,"customersOutNow":5,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-20T12:25:08-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T08:27:45.603-06:00","outageName":"","outagePoint":{"lat":34.79127188183371,"lng":-92.23520344523166},"outageRecID":"2026-12-20-0215","outageStartTime":"2026-12-20T08:22:57-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["LAFFITE CIR"],"verified":true},"type":"Feature"}
 ]}

@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.592033,36.430295],"type":"Point"},"properties":{"crewAssigned":true,"id":"332291","nbrOut":2,"planned":false,"timeOff":1797773688102},"type":"Feature"}
+{"geometry":{"coordinates":[-92.592033,36.430295],"type":"Point"},"properties":{"crewAssigned":true,"id":"332291","nbrOut":2,"planned":false,"timeOff":1797773688102},"type":"Feature"},
+{"geometry":{"coordinates":[-92.410475,36.388385],"type":"Point"},"properties":{"crewAssigned":false,"id":"332292","nbrOut":1,"planned":false,"timeOff":1797776688026},"type":"Feature"}
 ]}
