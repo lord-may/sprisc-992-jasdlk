@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-90.0492,29.97583],"type":"Point"},"properties":{"cause":"Investigating","description":"An outage has been reported in your area. Additional information will be provided when available. We apologize for this inconvenience.","etrTime":1797742800000,"id":457472,"identifier":"2353543814","lastUpdatedTime":1797730816000,"latitude":29.97583,"longitude":-90.0492,"numPeople":1,"startTime":1797730439000,"status":"Outage Reported","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-90.04811,29.97653],"type":"Point"},"properties":{"cause":"Investigating","description":"An outage has been reported in your area. Additional information will be provided when available. We apologize for this inconvenience.","etrTime":1797742800000,"id":457473,"identifier":"2353543815","lastUpdatedTime":1797730816000,"latitude":29.97653,"longitude":-90.04811,"numPeople":1,"startTime":1797730439000,"status":"Outage Reported","title":"Outage"},"type":"Feature"}
 ]}
