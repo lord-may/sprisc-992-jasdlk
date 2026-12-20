@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.252661,34.807495],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-20T06:06:53.187-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T02:09:51.943-06:00","outageName":"","outagePoint":{"lat":34.80749459221633,"lng":-92.25266112010806},"outageRecID":"2026-12-20-0214","outageStartTime":"2026-12-20T01:59:36-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["BELLE POINT RD"],"verified":true},"type":"Feature"}
 ]}
