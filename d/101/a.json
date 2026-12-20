@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.233945,34.87776],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-20T13:36:52-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T09:46:25.777-06:00","outageName":"","outagePoint":{"lat":34.87776042812723,"lng":-92.23394456057942},"outageRecID":"2026-12-20-0216","outageStartTime":"2026-12-20T09:36:47-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["BROOKWAY LN","BROOKWAY LN A","PARKRIDGE DR"],"verified":true},"type":"Feature"}
 ]}
