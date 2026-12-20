@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.902185,35.04079],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-19T20:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-19T16:48:10.907-08:00","outageName":"2026-12-19-0815","outagePoint":{"lat":35.04079022785368,"lng":-92.90218538900248},"outageRecID":"2026-12-19-0815","outageStartTime":"2026-12-19T16:35:00-08:00","outageWorkStatus":"","streetsAffected":["RAILROAD AVE"],"verified":false},"type":"Feature"}
 ]}
