@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.468404,33.879393],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":100,"customersOutNow":100,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-20T15:46:16.453-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T11:50:41.343-06:00","outageName":"","outagePoint":{"lat":33.87939311525614,"lng":-91.46840439210854},"outageRecID":"2026-12-20-0600","outageStartTime":"2026-12-20T11:46:11-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["E WATERMAN ST","HAWTHORN ST","JACK DANTE DR.","MELROSE AVE.","MELROSE ST","MISTLETOE","MISTLETOE APT C-1","MISTLETOE APT D-2","MISTLETOE APT D3","MISTLETOE D-5","MISTLETOE ST","MISTLETOE ST # B","MISTLETOE ST # B-6","MISTLETOE ST.","MISTLETOE STREET"],"verified":false},"type":"Feature"}
 ]}
