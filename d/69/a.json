@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.077343,34.954479],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T07:09:32.013-08:00","outageName":"2026-12-20-0817","outagePoint":{"lat":34.95447850602606,"lng":-92.07734275511473},"outageRecID":"2026-12-20-0817","outageStartTime":"2026-12-20T07:09:21-08:00","outageWorkStatus":"","streetsAffected":["E CLELAND ROAD"],"verified":false},"type":"Feature"}
 ]}
