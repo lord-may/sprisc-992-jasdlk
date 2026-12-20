@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.63112,32.493844],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T16:43:41.763-06:00","outageName":"85111114180","outagePoint":{"lat":32.49384362751471,"lng":-99.63112034419026},"outageRecID":"2026-12-20-0077","outageStartTime":"2026-12-20T16:01:00-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["ELMDALE RV PARK PME"],"verified":true},"type":"Feature"}
+
 ]}
