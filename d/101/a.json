@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.255884,34.804362],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-21T19:53:08-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-21T16:30:38.683-06:00","outageName":"","outagePoint":{"lat":34.80436200030885,"lng":-92.25588426130598},"outageRecID":"2026-12-21-0241","outageStartTime":"2026-12-21T15:53:08-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["N WALNUT RD"],"verified":true},"type":"Feature"}
+
 ]}
