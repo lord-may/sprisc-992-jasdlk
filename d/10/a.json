@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-90.02535,30.37999],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Tammany (8)"]},{"property":"feeder","value":"4086B"},{"property":"predictedDevice","value":"4124662537"},{"property":"substation","value":"Soult St."}],"cause":"","etrTime":1797901200000,"id":2274427,"identifier":"INC 8106080474","lastUpdatedTime":1797893712000,"latitude":30.37999,"longitude":-90.02535,"numPeople":8,"startTime":1797893422000,"status":"","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-89.79248,30.29067],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Tammany (1)"]},{"property":"feeder","value":"4212A"},{"property":"predictedDevice","value":"4863459374"},{"property":"substation","value":"Bayou Liberty"}],"cause":"","etrTime":1797901200000,"id":2274428,"identifier":"INC 8106080475","lastUpdatedTime":1797893712000,"latitude":30.29067,"longitude":-89.79248,"numPeople":1,"startTime":1797893561000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
