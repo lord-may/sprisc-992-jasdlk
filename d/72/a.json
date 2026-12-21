@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.807899,33.807826],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":8,"customersOutNow":8,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-21T20:17:42.993-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-21T16:20:23.083-06:00","outageName":"","outagePoint":{"lat":33.807825580725066,"lng":-91.80789862377557},"outageRecID":"2026-12-21-0606","outageStartTime":"2026-12-21T16:17:30-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["LANCASTER RD.","LONESOME PINE","LONESOME PINE RD"],"verified":false},"type":"Feature"}
 ]}
