@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-99.443475,30.181699],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419121","nbrOut":1,"planned":true,"timeOff":1797870557000},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-99.114449,30.938024],[-99.111673,30.940852],[-99.105412,30.973476],[-99.114925,30.975063],[-99.135389,30.960474],[-99.13617,30.958579],[-99.13794,30.945151],[-99.114449,30.938024]]],"type":"Polygon"},{"coordinates":[-99.120755,30.956083],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Pre-arranged / Scheduled","comment":"CTEC Crews are currently onsite to safely make emergency repairs to a loose guy wire. Addtional updates will be posted soon.","id":"419126","nbrOut":39,"planned":true,"timeOff":1797883989000},"type":"Feature"},
 {"geometry":{"coordinates":[-99.156373,30.126526],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419127","nbrOut":1,"planned":true,"timeOff":1797884187000},"type":"Feature"}
 ]}
