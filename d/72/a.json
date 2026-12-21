@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.938893,33.980401],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-21T17:49:55.177-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-21T13:52:37.877-06:00","outageName":"","outagePoint":{"lat":33.980400624478975,"lng":-91.93889328046149},"outageRecID":"2026-12-21-0604","outageStartTime":"2026-12-21T13:49:43-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["ALBANY RD.","ANTHONY LANE"],"verified":false},"type":"Feature"}
 ]}
