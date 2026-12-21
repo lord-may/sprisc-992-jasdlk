@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.318654,30.741482],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797881400000,"id":"627814","nbrOut":1,"planned":false,"timeOff":1797779137000},"type":"Feature"},
+{"geometry":{"coordinates":[-95.318654,30.741482],"type":"Point"},"properties":{"comment":"Crew on site","estimateTime":1797881400000,"id":"627814","nbrOut":1,"planned":false,"timeOff":1797779137000},"type":"Feature"},
 {"geometry":{"coordinates":[-94.898691,30.892199],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797881400000,"id":"627824","nbrOut":1,"planned":false,"timeOff":1797807436000},"type":"Feature"},
-{"geometry":{"coordinates":[-95.311395,30.746323],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797867000000,"id":"627826","nbrOut":1,"planned":false,"timeOff":1797859684220},"type":"Feature"},
-{"geometry":{"coordinates":[-94.944694,30.611112],"type":"Point"},"properties":{"comment":"Crew on site","estimateTime":1797867900000,"id":"627828","nbrOut":2,"planned":false,"timeOff":1797859850930},"type":"Feature"},
-{"geometry":{"coordinates":[-94.842825,30.600791],"type":"Point"},"properties":{"comment":"Scheduled Maintenance/ System upgrade","estimateTime":1797868800000,"id":"627832","nbrOut":2,"planned":false,"timeOff":1797860738000},"type":"Feature"}
+{"geometry":{"coordinates":[-94.744765,30.181676],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1797868800000,"id":"627833","nbrOut":1,"planned":false,"timeOff":1797861572227},"type":"Feature"}
 ]}
