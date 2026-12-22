@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.827042,30.63496],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1797965100000,"id":"627884","nbrOut":1,"planned":false,"timeOff":1797957540667},"type":"Feature"},
 {"geometry":{"coordinates":[-94.943113,30.168124],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797966000000,"id":"627887","nbrOut":1,"planned":false,"timeOff":1797957963236},"type":"Feature"},
-{"geometry":{"coordinates":[-94.75824,30.330952],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797969600000,"id":"627889","nbrOut":1,"planned":false,"timeOff":1797962013956},"type":"Feature"}
+{"geometry":{"coordinates":[-94.75824,30.330952],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797969600000,"id":"627889","nbrOut":1,"planned":false,"timeOff":1797962013956},"type":"Feature"},
+{"geometry":{"coordinates":[-95.321016,30.393504],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1797970500000,"id":"627893","nbrOut":1,"planned":false,"timeOff":1797962857348},"type":"Feature"}
 ]}
