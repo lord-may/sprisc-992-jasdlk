@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.493408,35.107039],"type":"Point"},"properties":{"cause":"Customer Service","code":"120","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T14:53:06.62-06:00","outageName":"23063 - T202","outagePoint":{"lat":35.10703912826191,"lng":-92.49340781519133},"outageRecID":"2026-12-22-0127","outageStartTime":"2026-12-22T14:37:17-06:00","outageWorkStatus":"","streetsAffected":["IRBY DR"],"verified":true},"type":"Feature"}
+
 ]}
