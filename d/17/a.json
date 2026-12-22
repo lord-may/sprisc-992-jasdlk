@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.437506,30.831612],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419128","nbrOut":1,"planned":false,"timeOff":1797947640000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.437506,30.831612],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419128","nbrOut":1,"planned":true,"timeOff":1797947640000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.449839,30.674929],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419129","nbrOut":1,"planned":true,"timeOff":1797948258000},"type":"Feature"}
 ]}
