@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.877615,31.68881],"type":"Point"},"properties":{"cause":"110 Maintenance","code":"110","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T13:19:19.69-06:00","outageName":"T41328","outagePoint":{"lat":31.688810028945518,"lng":-96.87761512317441},"outageRecID":"2026-12-22-0407","outageStartTime":"2026-12-22T12:33:04-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}

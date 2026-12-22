@@ -5,6 +5,10 @@
 {"geometry":{"coordinates":[-103.493745,33.168801],"type":"Point"},"properties":{"id":"284420","nbrOut":1,"planned":false,"timeOff":1797964431998},"type":"Feature"},
 {"geometry":{"coordinates":[-103.010712,32.767349],"type":"Point"},"properties":{"id":"284422","nbrOut":1,"planned":false,"timeOff":1797967392779},"type":"Feature"},
 {"geometry":{"coordinates":[-102.98811,32.769268],"type":"Point"},"properties":{"id":"284423","nbrOut":1,"planned":false,"timeOff":1797967533275},"type":"Feature"},
-{"geometry":{"coordinates":[-102.995638,32.764501],"type":"Point"},"properties":{"id":"284424","nbrOut":1,"planned":false,"timeOff":1797967561000},"type":"Feature"},
-{"geometry":{"coordinates":[-103.031661,32.77775],"type":"Point"},"properties":{"id":"284425","nbrOut":1,"planned":false,"timeOff":1797967571000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-102.995638,32.764501],[-102.995333,32.764531],[-102.995333,32.764554],[-102.995638,32.764531],[-102.995638,32.764501]]],"type":"Polygon"},{"coordinates":[-102.995486,32.764531],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"284426","nbrOut":4,"planned":false,"timeOff":1797967561000},"type":"Feature"},
+{"geometry":{"coordinates":[-102.995288,32.767734],"type":"Point"},"properties":{"id":"284427","nbrOut":1,"planned":false,"timeOff":1797967769386},"type":"Feature"},
+{"geometry":{"coordinates":[-103.351623,32.987139],"type":"Point"},"properties":{"id":"284428","nbrOut":1,"planned":false,"timeOff":1797967781574},"type":"Feature"},
+{"geometry":{"coordinates":[-102.993419,32.764569],"type":"Point"},"properties":{"id":"284430","nbrOut":1,"planned":false,"timeOff":1797968024159},"type":"Feature"},
+{"geometry":{"coordinates":[-103.405495,33.215928],"type":"Point"},"properties":{"id":"284432","nbrOut":1,"planned":false,"timeOff":1797968250315},"type":"Feature"},
+{"geometry":{"coordinates":[-102.984239,32.769011],"type":"Point"},"properties":{"id":"284433","nbrOut":1,"planned":false,"timeOff":1797968276154},"type":"Feature"}
 ]}
