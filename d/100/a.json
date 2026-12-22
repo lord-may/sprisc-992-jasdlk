@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.217626,30.825215],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T14:13:19.583-06:00","outageName":"T15126","outagePoint":{"lat":30.82521455766786,"lng":-93.21762639800664},"outageRecID":"2026-12-22-1044","outageStartTime":"2026-12-22T14:12:42-06:00","outageWorkStatus":"","streetsAffected":["KENNETH SMITH"],"verified":false},"type":"Feature"}
 ]}
