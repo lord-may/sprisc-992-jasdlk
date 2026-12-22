@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.884127,32.440682],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T06:28:12.327-06:00","outageName":"XFMR5844165117","outagePoint":{"lat":32.44068150047053,"lng":-99.88412733328637},"outageRecID":"2026-12-22-0086","outageStartTime":"2026-12-22T06:23:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["CR 309"],"verified":false},"type":"Feature"}
 ]}
