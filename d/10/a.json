@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.6811,31.53104],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Sabine (4)"]},{"property":"feeder","value":"5242"},{"property":"predictedDevice","value":"6320231641"},{"property":"substation","value":"Many 138"}],"cause":"","etrTime":1797952500000,"id":2274595,"identifier":"INC 8106080497","lastUpdatedTime":1797944709000,"latitude":31.53104,"longitude":-93.6811,"numPeople":4,"startTime":1797944587000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
