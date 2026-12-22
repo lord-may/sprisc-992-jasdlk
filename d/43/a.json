@@ -164,15 +164,14 @@
 {"geometry":{"coordinates":[-104.781121,30.876456],"type":"Point"},"properties":{"id":"704532","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-104.146479,31.066227],"type":"Point"},"properties":{"id":"704547","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-99.950754,28.681774],"type":"Point"},"properties":{"id":"704563","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-100.182699,29.289823],"type":"Point"},"properties":{"id":"704577","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-102.117625,30.381942],"type":"Point"},"properties":{"id":"704578","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-99.865593,28.794536],"type":"Point"},"properties":{"id":"704579","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-103.439379,30.082175],"type":"Point"},"properties":{"id":"704580","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-100.037854,28.300112],"type":"Point"},"properties":{"id":"704581","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-104.822892,31.131571],"type":"Point"},"properties":{"id":"704582","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-100.394315,28.660911],"type":"Point"},"properties":{"id":"704588","nbrOut":21},"type":"Feature"},
 {"geometry":{"coordinates":[-104.366674,31.024266],"type":"Point"},"properties":{"id":"704589","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-104.809669,30.922975],"type":"Point"},"properties":{"id":"704617","nbrOut":80},"type":"Feature"},
 {"geometry":{"coordinates":[-105.200571,31.945784],"type":"Point"},"properties":{"id":"704618","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-104.834391,31.993718],"type":"Point"},"properties":{"id":"704619","nbrOut":1},"type":"Feature"}
+{"geometry":{"coordinates":[-104.834391,31.993718],"type":"Point"},"properties":{"id":"704619","nbrOut":1},"type":"Feature"},
+{"geometry":{"coordinates":[-100.394315,28.660911],"type":"Point"},"properties":{"id":"704631","nbrOut":21},"type":"Feature"}
 ]}
