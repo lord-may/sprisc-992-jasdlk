@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.213851,34.796704],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-22T21:01:47-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T17:01:47.893-06:00","outageName":"","outagePoint":{"lat":34.796704312146474,"lng":-92.21385110368877},"outageRecID":"2026-12-22-0250","outageStartTime":"2026-12-22T17:01:47-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["E 46TH ST 15"],"verified":false},"type":"Feature"}
 ]}
