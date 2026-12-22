@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.678257,34.583235],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":8,"customersOutNow":8,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-22T09:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T05:37:23.763-08:00","outageName":"2026-12-22-0888","outagePoint":{"lat":34.583234671072674,"lng":-92.6782568893779},"outageRecID":"2026-12-22-0888","outageStartTime":"2026-12-22T05:31:23-08:00","outageWorkStatus":"","streetsAffected":["CATCH EM COVE","RIVER BEND RD","RIVERBEND RD"],"verified":true},"type":"Feature"}
 ]}
