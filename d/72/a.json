@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.897364,33.821099],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-23T05:56:11.753-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T01:56:11.817-06:00","outageName":"","outagePoint":{"lat":33.82109886907661,"lng":-91.8973636120042},"outageRecID":"2026-12-23-0617","outageStartTime":"2026-12-23T01:55:27-06:00","outageWorkStatus":"","streetsAffected":["KIOWA"],"verified":false},"type":"Feature"}
 ]}
