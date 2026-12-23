@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.233018,30.095598],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419165","nbrOut":1,"planned":true,"timeOff":1798034273041},"type":"Feature"}
+{"geometry":{"coordinates":[-99.233018,30.095598],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"419165","nbrOut":1,"planned":true,"timeOff":1798034273041},"type":"Feature"},
+{"geometry":{"coordinates":[-98.409137,30.688904],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419167","nbrOut":2,"planned":true,"timeOff":1798034540000},"type":"Feature"}
 ]}
