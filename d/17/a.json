@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-99.232739,30.09552],"type":"Point"},"properties":{"cause":"Wind","id":"419165","lifeCycleStatus":"Issue Identified","nbrOut":1,"planned":false,"timeOff":1798037573000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.409137,30.688904],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419167","nbrOut":2,"planned":true,"timeOff":1798034540000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.851521,30.712015],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419168","nbrOut":1,"planned":true,"timeOff":1798035361687},"type":"Feature"},
-{"geometry":{"coordinates":[-99.351532,30.87594],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419169","nbrOut":1,"planned":true,"timeOff":1798037377000},"type":"Feature"}
+{"geometry":{"coordinates":[-99.351532,30.87594],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419169","nbrOut":1,"planned":true,"timeOff":1798037377000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.06532,30.142119],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419171","lifeCycleStatus":"Crew On-Site","nbrOut":1,"planned":false,"timeOff":1798041280612},"type":"Feature"}
 ]}
