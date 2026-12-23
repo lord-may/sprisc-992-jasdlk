@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.280965,34.781706],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-23T11:33:05-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T09:06:00.157-06:00","outageName":"","outagePoint":{"lat":34.781705922715,"lng":-92.28096480943105},"outageRecID":"2026-12-23-0271","outageStartTime":"2026-12-23T07:33:05-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["CLIFFWOOD CIR"],"verified":true},"type":"Feature"}
+
 ]}

@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.325803,33.061189],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-23T13:11:32.733-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T10:11:32.813-06:00","outageName":"FDR6408","outagePoint":{"lat":33.06118890832961,"lng":-96.32580270685068},"outageRecID":"2026-12-23-0961","outageStartTime":"2026-12-23T10:08:31-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
