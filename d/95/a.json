@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-95.120117,32.875279],[-95.102977,32.875286],[-95.100776,32.878448],[-95.105969,32.902262],[-95.108259,32.9069],[-95.109391,32.906636],[-95.121536,32.901417],[-95.12168,32.899275],[-95.120117,32.875279]]],"type":"Polygon"},{"coordinates":[-95.111969,32.889326],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"A service crew has been dispatched and will be on the way to locate the cause of the outage in your area. Thank you for your patience.","crewAssigned":true,"id":"652618","nbrOut":46,"planned":false,"timeOff":1798005355012},"type":"Feature"}
 ]}
