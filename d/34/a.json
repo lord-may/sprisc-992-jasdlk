@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-105.833623,32.941887],[-105.832787,32.942204],[-105.832527,32.943124],[-105.829751,32.953941],[-105.829868,32.954167],[-105.839058,32.960114],[-105.848741,32.961772],[-105.882824,32.959248],[-105.880443,32.956662],[-105.879015,32.955343],[-105.878,32.954876],[-105.876239,32.95416],[-105.841654,32.943568],[-105.833623,32.941887]]],"type":"Polygon"},{"coordinates":[-105.851526,32.953572],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Cause unknown              ","comment":"OCEC is aware of an outage in this area and crews are in route","id":"489525","nbrOut":188,"planned":false,"timeOff":1798035609069},"type":"Feature"},
-{"geometry":{"coordinates":[-105.827056,32.953436],"type":"Point"},"properties":{"cause":"Cause unknown              ","id":"489549","nbrOut":1,"planned":false,"timeOff":1798036320000},"type":"Feature"},
 {"geometry":{"coordinates":[-105.833587,32.951197],"type":"Point"},"properties":{"cause":"Cause unknown              ","id":"489550","nbrOut":1,"planned":false,"timeOff":1798037220000},"type":"Feature"}
 ]}
