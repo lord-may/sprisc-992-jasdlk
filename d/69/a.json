@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.139637,35.552481],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":45,"customersOutNow":45,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T00:16:01.717-08:00","outageName":"2026-12-23-0912","outagePoint":{"lat":35.55248064501913,"lng":-92.13963742078249},"outageRecID":"2026-12-23-0912","outageStartTime":"2026-12-23T00:09:31-08:00","outageWorkStatus":"","streetsAffected":["COCHISE RD","CROSSROADS","CROSSROADS RD","FOX CHASE DR","HIGGINS","HIGGINS RD","HIGGINS UNIT B","LACKEY RD","LACKEY ROAD"],"verified":true},"type":"Feature"}
 ]}
