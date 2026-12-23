@@ -1,22 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.701835,26.430889],"type":"Point"},"properties":{"crewAssigned":false,"id":"877161","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.702158,26.405668],"type":"Point"},"properties":{"crewAssigned":false,"id":"877162","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.700586,26.405145],"type":"Point"},"properties":{"crewAssigned":false,"id":"877163","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.682225,26.46434],"type":"Point"},"properties":{"crewAssigned":false,"id":"877164","nbrOut":2,"planned":false,"timeOff":1798022471000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.693319,26.404847],"type":"Point"},"properties":{"crewAssigned":false,"id":"877166","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.690094,26.408814],"type":"Point"},"properties":{"crewAssigned":false,"id":"877168","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.6972,26.41665],"type":"Point"},"properties":{"crewAssigned":false,"id":"877169","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.698251,26.435562],"type":"Point"},"properties":{"crewAssigned":false,"id":"877170","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.699365,26.442456],"type":"Point"},"properties":{"crewAssigned":false,"id":"877171","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.699616,26.406746],"type":"Point"},"properties":{"crewAssigned":false,"id":"877172","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.706192,26.419522],"type":"Point"},"properties":{"crewAssigned":false,"id":"877173","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.695008,26.403946],"type":"Point"},"properties":{"crewAssigned":false,"id":"877174","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.698835,26.431388],"type":"Point"},"properties":{"crewAssigned":false,"id":"877175","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.698475,26.412096],"type":"Point"},"properties":{"crewAssigned":false,"id":"877177","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.651197,26.456418],"type":"Point"},"properties":{"crewAssigned":false,"id":"877179","nbrOut":4,"planned":false,"timeOff":1798022472000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.698116,26.40545],"type":"Point"},"properties":{"crewAssigned":false,"id":"877180","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.700272,26.437171],"type":"Point"},"properties":{"crewAssigned":false,"id":"877181","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.704674,26.406094],"type":"Point"},"properties":{"crewAssigned":false,"id":"877182","nbrOut":24,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.706389,26.417462],"type":"Point"},"properties":{"crewAssigned":false,"id":"877183","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.688863,26.40368],"type":"Point"},"properties":{"crewAssigned":false,"id":"877184","nbrOut":1,"planned":false,"timeOff":1798022469000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.734641,26.461308],"type":"Point"},"properties":{"comment":"Currently 86 meters are without power. At this time, the cause of the outage and restoration time are unknown. We appreciate your patience as crews work to restore power as quickly and safely as possible. Outage updates will be posted on our outage map as they become available.","crewAssigned":true,"id":"877188","nbrOut":86,"planned":false,"timeOff":1798022469000},"type":"Feature"}
 ]}
