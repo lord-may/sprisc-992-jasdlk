@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-98.047384,34.363466],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T08:58:13-06:00","outageName":"34-28-2-13-A","outagePoint":{"lat":34.36346550972082,"lng":-98.04738406914139},"outageRecID":"2026-12-23-0210","outageStartTime":"2026-12-23T08:57:19-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
