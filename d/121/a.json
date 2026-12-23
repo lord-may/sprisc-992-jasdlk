@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.075007,31.175228],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":12,"customersOutNow":12,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-23T00:36:23.097-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-22T20:43:48.863-06:00","outageName":"24C-163P14P3","outagePoint":{"lat":31.175227904853433,"lng":-96.07500659024308},"outageRecID":"2026-12-22-0322","outageStartTime":"2026-12-22T20:36:13-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}

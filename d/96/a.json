@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-95.38168,36.512084],"type":"Point"},"properties":{"comment":"We are currently experiencing a large outage around the Adair, Chelsea, Big Cabin and Whiteoak areas.","id":"471602","nbrOut":1774},"type":"Feature"},
 {"geometry":{"coordinates":[-95.366345,36.402572],"type":"Point"},"properties":{"id":"471622","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-95.274573,36.488268],"type":"Point"},"properties":{"comment":"We are currently experiencing a large outage around the Adair, Chelsea, and Big cabin areas.","id":"471623","nbrOut":1010},"type":"Feature"}
+{"geometry":{"coordinates":[-95.274573,36.488268],"type":"Point"},"properties":{"comment":"We are currently experiencing a large outage around the Adair, Chelsea, and Big cabin areas.","id":"471623","nbrOut":1010},"type":"Feature"},
+{"geometry":{"coordinates":[-95.152888,36.3171],"type":"Point"},"properties":{"id":"471626","nbrOut":25},"type":"Feature"}
 ]}
