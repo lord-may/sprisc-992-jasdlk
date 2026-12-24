@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.918275,29.79991],"type":"Point"},"properties":{"crewAssigned":false,"id":"228850","nbrOut":1,"planned":false,"timeOff":1798121351976},"type":"Feature"},
-{"geometry":{"coordinates":[-96.925003,29.746389],"type":"Point"},"properties":{"comment":"Fayette Electric is aware of an outage off of FM 2672.","crewAssigned":true,"id":"228855","nbrOut":1,"planned":false,"timeOff":1798123014215},"type":"Feature"}
+{"geometry":{"coordinates":[-96.918275,29.79991],"type":"Point"},"properties":{"crewAssigned":false,"id":"228850","nbrOut":1,"planned":false,"timeOff":1798121351976},"type":"Feature"}
 ]}
