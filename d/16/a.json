@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-95.024959,30.708918],"type":"Point"},"properties":{"comment":"Crew on site. Crew changing out broke pole.","estimateTime":1798157380474,"id":"628529","nbrOut":1,"planned":false,"timeOff":1798135780392},"type":"Feature"},
-{"geometry":{"coordinates":[-95.16744,30.688047],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1798157700000,"id":"628531","nbrOut":1,"planned":false,"timeOff":1798135740000},"type":"Feature"}
+{"geometry":{"coordinates":[-95.16744,30.688047],"type":"Point"},"properties":{"comment":"Crew on site","estimateTime":1798157700000,"id":"628531","nbrOut":1,"planned":false,"timeOff":1798135740000},"type":"Feature"}
 ]}
