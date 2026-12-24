@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.051436,35.393305],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-24T17:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-24T14:01:52.657-08:00","outageName":"2026-12-24-0983","outagePoint":{"lat":35.39330477870419,"lng":-92.05143557598946},"outageRecID":"2026-12-24-0983","outageStartTime":"2026-12-24T13:54:00-08:00","outageWorkStatus":"","streetsAffected":["LONE STAR RD"],"verified":false},"type":"Feature"}
 ]}
