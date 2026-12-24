@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-97.165527,29.758711],"type":"Point"},"properties":{"crewAssigned":false,"id":"228844","nbrOut":1,"planned":false,"timeOff":1798107706807},"type":"Feature"},
-{"geometry":{"coordinates":[-96.741082,30.111219],"type":"Point"},"properties":{"crewAssigned":false,"id":"228846","nbrOut":2,"planned":false,"timeOff":1798119228453},"type":"Feature"}
+{"geometry":{"coordinates":[-96.741082,30.111219],"type":"Point"},"properties":{"comment":"Fayette Electric is aware of an outage on Round Top road","crewAssigned":true,"id":"228846","nbrOut":2,"planned":false,"timeOff":1798119228453},"type":"Feature"},
+{"geometry":{"coordinates":[-96.738738,30.111895],"type":"Point"},"properties":{"crewAssigned":false,"id":"228847","nbrOut":1,"planned":false,"timeOff":1798119967905},"type":"Feature"},
+{"geometry":{"coordinates":[-96.738558,30.107838],"type":"Point"},"properties":{"crewAssigned":false,"id":"228848","nbrOut":1,"planned":false,"timeOff":1798120454774},"type":"Feature"}
 ]}
