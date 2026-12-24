@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-96.31561,35.82774],"type":"Point"},"properties":{"cause":{"EN-US":"a required equipment repair","orig":"a required equipment repair"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"2026-12-24T16:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-24T13:28:18Z","title":"Area Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-97.31377,35.4537],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"2026-12-24T17:15:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-24T14:17:55Z","title":"Area Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-97.67252,35.59105],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"val":21},"etr":"2026-12-24T18:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-24T15:20:08Z","title":"Area Outage"},"type":"Feature"}
 ]}
