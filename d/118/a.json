@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.686981,30.696021],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-24T04:41:04.403-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-24T02:41:07.7-06:00","outageName":"SER0088569","outagePoint":{"lat":30.696021152021395,"lng":-97.68698062909316},"outageRecID":"2026-12-24-0085","outageStartTime":"2026-12-24T02:41:04.403-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
