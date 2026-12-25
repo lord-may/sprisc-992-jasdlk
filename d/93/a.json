@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-97.92647,30.68146],[-97.92582,30.68213],[-97.92596,30.682],[-97.92647,30.68146]]],"type":"Polygon"},{"coordinates":[-97.92609,30.68186],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"En-route ","es-US":"En camino","orig":"En-Route"},"cust_a":{"val":3},"etr":"2026-12-25T17:00:00Z","etr_confidence":null,"inc_id":"J.26.12.2838","n_out":1,"start_time":"2026-12-25T14:48:19Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-98.37983,29.83176],"type":"Point"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Dispatched","es-US":"Despachado","orig":"Assigned"},"cust_a":{"val":1},"etr":"2026-12-25T17:00:00Z","etr_confidence":null,"inc_id":"J.26.12.2839","n_out":1,"start_time":"2026-12-25T14:50:23Z","title":"Area Outage"},"type":"Feature"}
 ]}
