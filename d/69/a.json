@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.957272,35.028013],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-25T16:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T12:25:59.65-08:00","outageName":"2026-12-25-1002","outagePoint":{"lat":35.02801346101446,"lng":-92.95727193241378},"outageRecID":"2026-12-25-1002","outageStartTime":"2026-12-25T12:25:24-08:00","outageWorkStatus":"","streetsAffected":["NELLA LN"],"verified":false},"type":"Feature"}
 ]}

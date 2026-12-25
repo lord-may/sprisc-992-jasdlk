@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-99.13865,30.443206],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"The crew is enroute to the location.","id":"419206","nbrOut":1,"planned":true,"timeOff":1798165500000},"type":"Feature"}
+{"geometry":{"coordinates":[-99.13865,30.443206],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"The crew is enroute to the location.","id":"419206","nbrOut":1,"planned":true,"timeOff":1798165500000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.138497,30.444058],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419221","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1798230900000},"type":"Feature"}
 ]}
