@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-98.57516,29.22735],[-98.57536,29.23108],[-98.57654,29.23327],[-98.57599,29.22811],[-98.57516,29.22735]]],"type":"Polygon"},{"coordinates":[-98.57579,29.23008],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Under Investigation ","ES-ES":"Bajo investigación"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"val":9},"etr":"2026-12-25T11:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":null,"title":"Area Outage"},"type":"Feature"}
 ]}
