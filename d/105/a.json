@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.850692,32.439003],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T14:11:31.843-06:00","outageName":"F67588","outagePoint":{"lat":32.439002743075335,"lng":-99.85069175126443},"outageRecID":"2026-12-25-0099","outageStartTime":"2026-12-25T14:08:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["AIR BASE RD","AIR BASE/RENTAL"],"verified":false},"type":"Feature"}
 ]}
