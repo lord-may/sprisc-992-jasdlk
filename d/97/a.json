@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-98.247175,29.606637],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1120,"customersOutNow":1120,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-25T03:58:48.873-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T01:59:11.597-06:00","outageName":"WD601","outagePoint":{"lat":29.606637437465018,"lng":-98.24717508877697},"outageRecID":"2026-12-25-1375","outageStartTime":"2026-12-25T01:58:46-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
