@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.230743,31.027871],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T09:26:24.543-06:00","outageName":"T66184","outagePoint":{"lat":31.027870994087554,"lng":-93.23074306391948},"outageRecID":"2026-12-25-3789","outageStartTime":"2026-12-25T09:25:45-06:00","outageWorkStatus":"","streetsAffected":["PITKIN RD APT 302      ","PITKIN RD APT 402"],"verified":false},"type":"Feature"}
 ]}
