@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.697051,33.895995],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-24T22:58:47.58-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-24T18:59:09.83-06:00","outageName":"","outagePoint":{"lat":33.89599483699805,"lng":-91.69705104717988},"outageRecID":"2026-12-24-0652","outageStartTime":"2026-12-24T18:58:34-06:00","outageWorkStatus":"","streetsAffected":["GERMAN RD."],"verified":false},"type":"Feature"}
 ]}
