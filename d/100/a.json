@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.832045,30.961232],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":13,"customersOutNow":13,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-24T19:45:22.707-06:00","outageName":"D76461","outagePoint":{"lat":30.961231847202733,"lng":-92.83204479714523},"outageRecID":"2026-12-24-3785","outageStartTime":"2026-12-24T19:43:50-06:00","outageWorkStatus":"","streetsAffected":["CLAUDE MARICLE RD DENNIS","CLAUDE MARICLE RD HSE","CLAUDE MARICLE RD TRA","PEG MARICLE RD","PEG MARICLE RD HSE","PEG MARICLE RD NEW MH","WILLIE DOYLE RD"],"verified":false},"type":"Feature"}
 ]}
