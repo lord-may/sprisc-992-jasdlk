@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.397528,31.548356],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-25T13:07:03.557-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T09:32:08.083-06:00","outageName":"9D-1","outagePoint":{"lat":31.548356488025146,"lng":-95.39752828388775},"outageRecID":"2026-12-25-0368","outageStartTime":"2026-12-25T09:07:01-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
