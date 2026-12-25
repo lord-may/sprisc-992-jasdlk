@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.135896,33.597186],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-25T19:45:00.81-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T15:49:22.38-06:00","outageName":"","outagePoint":{"lat":33.59718585159944,"lng":-92.13589608882853},"outageRecID":"2026-12-25-0659","outageStartTime":"2026-12-25T15:44:30-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["HWY 278 W"],"verified":false},"type":"Feature"}
+
 ]}
