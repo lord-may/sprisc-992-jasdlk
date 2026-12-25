@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.681077,30.689308],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-25T13:07:26.897-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T11:12:32.583-06:00","outageName":"T10906","outagePoint":{"lat":30.689308274443114,"lng":-97.68107718664687},"outageRecID":"2026-12-25-0094","outageStartTime":"2026-12-25T11:07:26.897-06:00","outageWorkStatus":"Awaiting Crew","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
