@@ -3,5 +3,5 @@
 {"geometry":{"coordinates":[-94.762516,30.512086],"type":"Point"},"properties":{"estimateTime":1798475400000,"id":"628561","nbrOut":1,"planned":false,"timeOff":1798018319000},"type":"Feature"},
 {"geometry":{"coordinates":[-94.798368,30.29002],"type":"Point"},"properties":{"estimateTime":1798475400000,"id":"628563","nbrOut":1,"planned":false,"timeOff":1798017986000},"type":"Feature"},
 {"geometry":{"coordinates":[-95.385156,30.730325],"type":"Point"},"properties":{"estimateTime":1798475400000,"id":"628566","nbrOut":1,"planned":false,"timeOff":1798119535000},"type":"Feature"},
-{"geometry":{"coordinates":[-95.450392,30.666213],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1798330761175,"id":"628571","nbrOut":1,"planned":false,"timeOff":1798309161116},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-95.450715,30.666043],[-95.450392,30.666213],[-95.448856,30.673128],[-95.450032,30.678313],[-95.450365,30.67788],[-95.452081,30.675091],[-95.452826,30.673298],[-95.452593,30.67224],[-95.450715,30.666043]]],"type":"Polygon"},{"coordinates":[-95.450715,30.672441],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Crew on site. Tree on the line.","estimateTime":1798330761000,"id":"628571","nbrOut":17,"planned":false,"timeOff":1798309161116},"type":"Feature"}
 ]}
