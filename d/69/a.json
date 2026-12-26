@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.239785,35.541912],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-26T11:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T07:37:46.12-08:00","outageName":"2026-12-26-1014","outagePoint":{"lat":35.541911637985905,"lng":-92.2397854979624},"outageRecID":"2026-12-26-1014","outageStartTime":"2026-12-26T07:33:41-08:00","outageWorkStatus":"","streetsAffected":["HIGHWAY 92W"],"verified":false},"type":"Feature"}
 ]}
