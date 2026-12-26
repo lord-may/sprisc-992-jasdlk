@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-100.066146,32.507422],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T19:58:46.447-06:00","outageName":"XFMR2252601","outagePoint":{"lat":32.50742225218818,"lng":-100.06614625062213},"outageRecID":"2026-12-25-0100","outageStartTime":"2026-12-25T19:54:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["DERSTINE RD","DERSTINE RD/SHOP"],"verified":false},"type":"Feature"}
 ]}
