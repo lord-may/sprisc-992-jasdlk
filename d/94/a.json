@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-90.215199,30.829028],"type":"Point"},"properties":{"crewAssigned":true,"id":"1348101","nbrOut":2,"planned":false,"timeOff":1798291666942},"type":"Feature"}
+{"geometry":{"coordinates":[-90.215199,30.829028],"type":"Point"},"properties":{"cause":"ANIMALS","crewAssigned":true,"id":"1348101","nbrOut":2,"planned":false,"timeOff":1798291666942},"type":"Feature"},
+{"geometry":{"coordinates":[-90.029706,31.001824],"type":"Point"},"properties":{"crewAssigned":true,"id":"1348102","nbrOut":1,"planned":false,"timeOff":1798294014818},"type":"Feature"}
 ]}
