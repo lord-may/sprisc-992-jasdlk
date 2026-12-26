@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.235422,34.877149],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-25T20:42:54-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T17:29:22.323-06:00","outageName":"","outagePoint":{"lat":34.877149152139786,"lng":-92.23542229827126},"outageRecID":"2026-12-25-0285","outageStartTime":"2026-12-25T16:40:39-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["PARKRIDGE DR"],"verified":true},"type":"Feature"}
+
 ]}
