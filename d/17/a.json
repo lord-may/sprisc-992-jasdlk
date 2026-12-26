@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.4531,30.661538],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"419238","lifeCycleStatus":"Crew On-Site","nbrOut":1,"planned":false,"timeOff":1798315500000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.453073,30.661445],"type":"Point"},"properties":{"cause":"Wind","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"419238","lifeCycleStatus":"Issue Identified","nbrOut":4,"planned":false,"timeOff":1798315500000},"type":"Feature"}
 ]}

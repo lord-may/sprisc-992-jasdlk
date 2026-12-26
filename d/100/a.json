@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.3457,30.311093],"type":"Point"},"properties":{"cause":"Bad Connection","code":"35","crewAssigned":true,"customersOutInitially":21,"customersOutNow":21,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T13:43:45.563-06:00","outageName":"D31336","outagePoint":{"lat":30.311093180639997,"lng":-93.34569998953856},"outageRecID":"2026-12-26-3799","outageStartTime":"2026-12-26T12:57:49-06:00","outageWorkStatus":"","streetsAffected":["PALM DR","PALM DR HSE","PALM DR SHOP","PALM DR TEMP POLE","PALM DR TRA","PALM DR VL"],"verified":true},"type":"Feature"}
+
 ]}
