@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-96.7219,33.99812],[-96.72041,34.00177],[-96.72047,34.00394],[-96.7219,33.99812]]],"type":"Polygon"},{"coordinates":[-96.72092,34.00127],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"val":27},"etr":"2026-12-26T08:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-26T01:45:24Z","title":"Area Outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-97.25252,35.94559],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"2026-12-26T09:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-26T04:10:08Z","title":"Area Outage"},"type":"Feature"}
 ]}
