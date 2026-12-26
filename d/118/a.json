@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.677082,30.624744],"type":"Point"},"properties":{"cause":"Momentary","code":"61","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-26T19:18:55-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T17:20:31.207-06:00","outageName":"10338-F","outagePoint":{"lat":30.624744428690157,"lng":-97.67708227709213},"outageRecID":"2026-12-26-0097","outageStartTime":"2026-12-26T17:18:55-06:00","outageWorkStatus":"Repair in Progress","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
