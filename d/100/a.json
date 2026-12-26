@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.548077,30.743879],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T07:24:55.233-06:00","outageName":"T1110","outagePoint":{"lat":30.743879344524835,"lng":-93.5480765330955},"outageRecID":"2026-12-26-3792","outageStartTime":"2026-12-26T07:24:15-06:00","outageWorkStatus":"","streetsAffected":["DIVISION ST FEMA"],"verified":false},"type":"Feature"}
 ]}
