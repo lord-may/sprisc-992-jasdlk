@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.392643,34.625959],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":7,"customersOutNow":7,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-26T10:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T06:09:41.56-08:00","outageName":"2026-12-26-1013","outagePoint":{"lat":34.625958782448976,"lng":-92.3926427964742},"outageRecID":"2026-12-26-1013","outageStartTime":"2026-12-26T05:57:28-08:00","outageWorkStatus":"","streetsAffected":["LADDIE DR"],"verified":true},"type":"Feature"}
+
 ]}

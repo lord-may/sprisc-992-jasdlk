@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.972135,34.603499],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T09:12:00.68-06:00","outageName":"17-23-5-21-R","outagePoint":{"lat":34.6034993908627,"lng":-97.97213457785045},"outageRecID":"2026-12-26-0225","outageStartTime":"2026-12-26T09:11:51-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
