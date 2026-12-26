@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.95303,29.900788],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-25T20:10:01.633-06:00","outageName":"","outagePoint":{"lat":29.900788110473993,"lng":-97.95302981978813},"outageRecID":"2026-12-25-0160","outageStartTime":"2026-12-25T20:04:55-06:00","outageWorkStatus":"","streetsAffected":["CAMARO WAY"],"verified":false},"type":"Feature"}
 ]}
