@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-89.917443,30.626883],"type":"Point"},"properties":{"crewAssigned":true,"id":"1348167","nbrOut":1,"planned":false,"timeOff":1798391797849},"type":"Feature"},
-{"geometry":{"coordinates":[-89.941329,30.650178],"type":"Point"},"properties":{"cause":"PUBLIC ACCIDENTS, OTHER","crewAssigned":true,"id":"1348168","nbrOut":1,"planned":false,"timeOff":1798391940000},"type":"Feature"},
-{"geometry":{"coordinates":[-90.049567,30.53103],"type":"Point"},"properties":{"crewAssigned":true,"id":"1348169","nbrOut":1,"planned":false,"timeOff":1798393275362},"type":"Feature"}
+{"geometry":{"coordinates":[-89.941329,30.650178],"type":"Point"},"properties":{"cause":"PUBLIC ACCIDENTS, OTHER","crewAssigned":true,"id":"1348168","nbrOut":1,"planned":false,"timeOff":1798391940000},"type":"Feature"}
 ]}
