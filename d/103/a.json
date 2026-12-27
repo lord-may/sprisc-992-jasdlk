@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.932973,29.882236],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T11:19:07.013-06:00","outageName":"","outagePoint":{"lat":29.882235663504616,"lng":-97.93297277002516},"outageRecID":"2026-12-27-0166","outageStartTime":"2026-12-27T11:14:54-06:00","outageWorkStatus":"","streetsAffected":["RIVIERA ST"],"verified":false},"type":"Feature"}
 ]}
