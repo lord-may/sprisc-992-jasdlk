@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-98.626422,34.58003],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T13:13:11.927-06:00","outageName":"19-61-2-18-B","outagePoint":{"lat":34.580029882578906,"lng":-98.62642179609082},"outageRecID":"2026-12-27-0229","outageStartTime":"2026-12-27T13:09:00-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}

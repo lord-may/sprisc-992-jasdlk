@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-89.941329,30.650178],"type":"Point"},"properties":{"cause":"PUBLIC ACCIDENTS, OTHER","crewAssigned":true,"id":"1348168","nbrOut":1,"planned":false,"timeOff":1798391940000},"type":"Feature"},
-{"geometry":{"coordinates":[-90.064228,30.804055],"type":"Point"},"properties":{"cause":"ANIMALS","crewAssigned":true,"id":"1348171","nbrOut":4,"planned":false,"timeOff":1798397616935},"type":"Feature"}
+{"geometry":{"coordinates":[-89.906843,30.649862],"type":"Point"},"properties":{"crewAssigned":true,"id":"1348174","nbrOut":177,"planned":false,"timeOff":1798391940000},"type":"Feature"}
 ]}

@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.620691,32.28897],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":9,"customersOutNow":9,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T13:19:31.607-06:00","outageName":"F95302","outagePoint":{"lat":32.28897004393107,"lng":-99.62069098405141},"outageRecID":"2026-12-27-0113","outageStartTime":"2026-12-27T13:10:00-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["CABIN","CR 203","CR 224","CR 224/SHOP","HWY 36","OFFICE & SCALES 60337","SHOP/60337                  "],"verified":false},"type":"Feature"}
 ]}
