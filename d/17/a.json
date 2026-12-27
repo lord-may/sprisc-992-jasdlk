@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.414239,30.600242],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"419239","nbrOut":1,"planned":true,"timeOff":1798327563429},"type":"Feature"},
 {"geometry":{"coordinates":[-98.414877,30.599638],"type":"Point"},"properties":{"cause":"Cause to be determined","estimateTime":1798466400000,"id":"419240","nbrOut":1,"planned":true,"timeOff":1798332198888},"type":"Feature"},
-{"geometry":{"coordinates":[-98.472082,30.756537],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"419251","lifeCycleStatus":"Crew Enroute","nbrOut":1,"planned":false,"timeOff":1798383600000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.472082,30.756537],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"419251","lifeCycleStatus":"Crew On-Site","nbrOut":1,"planned":false,"timeOff":1798383600000},"type":"Feature"}
 ]}
