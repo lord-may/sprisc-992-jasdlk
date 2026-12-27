@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.575921,30.999972],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T04:13:02.403-06:00","outageName":"T15776","outagePoint":{"lat":30.999971710005934,"lng":-92.57592143361293},"outageRecID":"2026-12-27-3809","outageStartTime":"2026-12-27T04:12:32-06:00","outageWorkStatus":"","streetsAffected":["MELDER CUTOFF RD"],"verified":false},"type":"Feature"}
 ]}
