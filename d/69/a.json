@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.181348,34.873821],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-27T04:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T23:19:39.923-08:00","outageName":"2026-12-26-1020","outagePoint":{"lat":34.873821157791625,"lng":-92.1813479433751},"outageRecID":"2026-12-26-1020","outageStartTime":"2026-12-26T20:39:39-08:00","outageWorkStatus":"","streetsAffected":["N VALLEY DR"],"verified":true},"type":"Feature"}
+
 ]}
