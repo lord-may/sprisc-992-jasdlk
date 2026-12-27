@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-108.351499,36.733773],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":4,"customersOutNow":4,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T10:14:47.687-08:00","outageName":"TAA011662","outagePoint":{"lat":36.73377345554779,"lng":-108.35149933760289},"outageRecID":"2026-12-27-0222","outageStartTime":"2026-12-27T10:12:24-08:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
