@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.849329,33.972842],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-27T20:09:57.197-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T16:12:10.587-06:00","outageName":"","outagePoint":{"lat":33.972841645182164,"lng":-91.84932898076532},"outageRecID":"2026-12-27-0678","outageStartTime":"2026-12-27T16:09:19-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["AVALON RD"],"verified":false},"type":"Feature"}
 ]}
