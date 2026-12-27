@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.241879,35.617229],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-27T18:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T13:05:39.46-08:00","outageName":"2026-12-27-1031","outagePoint":{"lat":35.61722933551437,"lng":-92.24187929020772},"outageRecID":"2026-12-27-1031","outageStartTime":"2026-12-27T13:03:57-08:00","outageWorkStatus":"","streetsAffected":["CASTLE RIDGE HTS"],"verified":false},"type":"Feature"}
+
 ]}
