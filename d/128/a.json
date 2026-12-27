@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.993196,36.083153],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"Truck 31","CaseNumber":"261227-P0001","CaseStatus":"Predicted","Cause":"","CutomersAffected":1,"ElementName":"T-73277","EndTime":"/Date(-62135575200000)/","OutageTime":"12/27/2026 9:57:20 AM","PoleNumber":"73277","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-99.99319643268299,"Y":36.083153471776406,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}
