@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.447856,33.065656],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-27T21:55:38-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T18:55:42.943-06:00","outageName":"FDR9702","outagePoint":{"lat":33.06565579251034,"lng":-96.44785595095611},"outageRecID":"2026-12-27-1126","outageStartTime":"2026-12-27T18:55:38-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
