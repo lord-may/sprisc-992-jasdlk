@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.030015,35.760886],"type":"Point"},"properties":{"cause":"110 Maintenance","code":"110","crewAssigned":false,"customersOutInitially":15,"customersOutNow":15,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-28T13:20:03.077-06:00","outageName":"F0531200RC01","outagePoint":{"lat":35.76088629843103,"lng":-91.03001535829566},"outageRecID":"2026-12-28-0196","outageStartTime":"2026-12-28T13:19:13-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
