@@ -179,10 +179,6 @@
 {"geometry":{"coordinates":[-99.861677,29.174768],"type":"Point"},"properties":{"id":"704865","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-102.959831,29.189584],"type":"Point"},"properties":{"id":"704867","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-102.896527,30.943726],"type":"Point"},"properties":{"id":"704868","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-103.16895,31.118306],"type":"Point"},"properties":{"id":"704869","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-103.11842,31.118129],"type":"Point"},"properties":{"id":"704870","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-103.161368,31.121152],"type":"Point"},"properties":{"id":"704871","nbrOut":1},"type":"Feature"},
-{"geometry":{"coordinates":[-103.106365,31.114561],"type":"Point"},"properties":{"id":"704872","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-105.470937,31.779758],"type":"Point"},"properties":{"id":"704873","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-105.201362,31.928273],"type":"Point"},"properties":{"id":"704874","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-105.156464,31.8917],"type":"Point"},"properties":{"id":"704875","nbrOut":1},"type":"Feature"},
@@ -208,5 +204,6 @@
 {"geometry":{"coordinates":[-104.704171,31.149325],"type":"Point"},"properties":{"id":"704899","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-104.774797,30.857804],"type":"Point"},"properties":{"id":"704900","nbrOut":1},"type":"Feature"},
 {"geometry":{"coordinates":[-101.659798,29.83118],"type":"Point"},"properties":{"id":"704901","nbrOut":5},"type":"Feature"},
-{"geometry":{"coordinates":[-100.407619,28.874096],"type":"Point"},"properties":{"id":"704903","nbrOut":3},"type":"Feature"}
+{"geometry":{"coordinates":[-100.407619,28.874096],"type":"Point"},"properties":{"id":"704903","nbrOut":3},"type":"Feature"},
+{"geometry":{"coordinates":[-103.100831,31.129018],"type":"Point"},"properties":{"id":"704904","nbrOut":22},"type":"Feature"}
 ]}
