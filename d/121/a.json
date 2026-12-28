@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.370455,31.462696],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-28T17:06:54.333-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-28T13:07:46.717-06:00","outageName":"1C-39P40P","outagePoint":{"lat":31.46269598499141,"lng":-95.37045502819942},"outageRecID":"2026-12-28-0379","outageStartTime":"2026-12-28T13:06:48-06:00","outageWorkStatus":"Crew in Route","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
