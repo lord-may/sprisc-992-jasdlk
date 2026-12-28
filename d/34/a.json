@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-105.64786,32.959172],[-105.64716,32.959805],[-105.647779,32.959835],[-105.64786,32.959172]]],"type":"Polygon"},{"coordinates":[-105.6476,32.959602],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Electrical Overload","comment":"Crew changing overloaded transformer. ETR 10 AM.","estimateTime":1798477200000,"id":"489640","nbrOut":3,"planned":false,"timeOff":1798473475677},"type":"Feature"},
 {"geometry":{"coordinates":[-105.956683,32.744934],"type":"Point"},"properties":{"cause":"OCEC Maintenance (scheduled)","estimateTime":1798490700000,"id":"489641","nbrOut":2,"planned":false,"timeOff":1798476585677},"type":"Feature"}
 ]}
