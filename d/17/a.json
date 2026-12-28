@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.414239,30.600242],"type":"Point"},"properties":{"cause":"Cause to be determined","comment":"Crews have been dispatched and we will restore power as safely and quickly as possible.","id":"419239","nbrOut":1,"planned":true,"timeOff":1798327563000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.414877,30.599638],"type":"Point"},"properties":{"cause":"Cause to be determined","estimateTime":1798466400000,"id":"419240","nbrOut":1,"planned":true,"timeOff":1798332198000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.369445,30.245882],"type":"Point"},"properties":{"cause":"AMI Self-report","id":"419271","nbrOut":1,"planned":true,"timeOff":1798463615634},"type":"Feature"},
-{"geometry":{"coordinates":[-98.829809,30.713729],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419272","nbrOut":1,"planned":true,"timeOff":1798466391075},"type":"Feature"},
-{"geometry":{"coordinates":[-98.403765,30.678166],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419273","nbrOut":2,"planned":true,"timeOff":1798466544384},"type":"Feature"}
+{"geometry":{"coordinates":[-98.403765,30.678166],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419273","nbrOut":2,"planned":true,"timeOff":1798466544384},"type":"Feature"},
+{"geometry":{"coordinates":[-98.911088,30.48909],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419276","nbrOut":1,"planned":true,"timeOff":1798470652942},"type":"Feature"}
 ]}
