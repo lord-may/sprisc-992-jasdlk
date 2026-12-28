@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-93.412042,33.463817],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"782028","nbrOut":7,"planned":false,"timeOff":1798143044000},"type":"Feature"},
-{"geometry":{"coordinates":[-93.128238,34.125767],"type":"Point"},"properties":{"cause":"No Cause Code","comment":"OUTAGE CAUSED BY PUBLIC INFLICTED DAMAGE TO OUR FACILITIES. CREWS ARE WORKING AND WILL RESTORE POWER SAFELY AND QUICKLY AS POSSIBLE.","crewAssigned":true,"estimateTime":1798441200000,"id":"782058","nbrOut":215,"planned":true,"timeOff":1798469790824},"type":"Feature"},
-{"geometry":{"coordinates":[-93.706968,34.246721],"type":"Point"},"properties":{"cause":"No Cause Code","crewAssigned":true,"id":"782060","nbrOut":3,"planned":false,"timeOff":1798470778447},"type":"Feature"}
+{"geometry":{"coordinates":[-93.128238,34.125767],"type":"Point"},"properties":{"cause":"No Cause Code","comment":"OUTAGE CAUSED BY PUBLIC INFLICTED DAMAGE TO OUR FACILITIES. CREWS ARE WORKING AND WILL RESTORE POWER SAFELY AND QUICKLY AS POSSIBLE.","crewAssigned":true,"estimateTime":1798441200000,"id":"782058","nbrOut":215,"planned":true,"timeOff":1798469790824},"type":"Feature"}
 ]}
