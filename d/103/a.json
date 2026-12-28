@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.950087,29.895253],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-28T15:30:04.883-06:00","outageName":"","outagePoint":{"lat":29.89525259991003,"lng":-97.95008685961301},"outageRecID":"2026-12-28-0170","outageStartTime":"2026-12-28T15:11:45-06:00","outageWorkStatus":"","streetsAffected":["W HOLLAND ST"],"verified":true},"type":"Feature"}
 ]}
