@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-97.753313,28.822653],"type":"Point"},"properties":{"comment":"KEC Contractor working on location","crewAssigned":true,"estimateTime":1798579800000,"id":"335812","nbrOut":4,"planned":false,"timeOff":1798553937000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.293622,28.71308],"type":"Point"},"properties":{"comment":"Next available KEC crew to be enroute.","crewAssigned":true,"id":"335816","nbrOut":10,"planned":false,"timeOff":1798568351810},"type":"Feature"},
-{"geometry":{"coordinates":[-98.217769,28.710378],"type":"Point"},"properties":{"crewAssigned":false,"id":"335817","nbrOut":1,"planned":false,"timeOff":1798571595687},"type":"Feature"}
+{"geometry":{"coordinates":[-98.217769,28.710378],"type":"Point"},"properties":{"comment":"Next available KEC crew to be enroute.","crewAssigned":true,"id":"335817","nbrOut":1,"planned":false,"timeOff":1798571595687},"type":"Feature"}
 ]}
