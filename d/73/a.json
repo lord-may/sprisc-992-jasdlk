@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.553185,35.017654],"type":"Point"},"properties":{"cause":"Unknown","code":"999","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-28T22:00:00-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-28T20:09:01.723-06:00","outageName":"43516 - W203","outagePoint":{"lat":35.01765394823677,"lng":-92.55318535017871},"outageRecID":"2026-12-28-0152","outageStartTime":"2026-12-28T19:58:37-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["LOLLIE RD (WELL)"],"verified":true},"type":"Feature"}
 ]}
