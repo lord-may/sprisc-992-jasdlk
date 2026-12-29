@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.430247,32.864784],"type":"Point"},"properties":{"cause":"Tree/Limb","code":"44","crewAssigned":true,"customersOutInitially":18,"customersOutNow":18,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-29T15:39:21.017-06:00","outageName":"2026-12-29-0844","outagePoint":{"lat":32.86478439445571,"lng":-95.43024702097892},"outageRecID":"2026-12-29-0844","outageStartTime":"2026-12-29T15:37:15-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
