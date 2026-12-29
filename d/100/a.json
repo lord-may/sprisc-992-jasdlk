@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.422361,30.648128],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-29T10:23:29.933-06:00","outageName":"T21640","outagePoint":{"lat":30.648128273340053,"lng":-93.42236131442486},"outageRecID":"2026-12-29-3850","outageStartTime":"2026-12-29T10:22:43-06:00","outageWorkStatus":"","streetsAffected":["N BEARHEAD RD","NORTH BEARHEAD RD MH"],"verified":false},"type":"Feature"}
 ]}
