@@ -1,6 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-99.655684,28.940475],"type":"Point"},"properties":{"crewAssigned":true,"id":"877397","nbrOut":1,"planned":false,"timeOff":1798552800000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.592761,27.096665],"type":"Point"},"properties":{"comment":"We are aware of a power outage affecting meters in your area. We are working to identify the cause of the outage and restore power as safely and quickly as possible. Updates will be provided as more information becomes available. Thank you.","crewAssigned":true,"id":"877399","nbrOut":3,"planned":false,"timeOff":1798546910000},"type":"Feature"},
 {"geometry":{"coordinates":[-98.544926,26.758983],"type":"Point"},"properties":{"comment":"We are aware of a power outage affecting meters in your area. We are working to identify the cause of the outage and restore power as safely and quickly as possible. Updates will be provided as more information becomes available. Thank you.","crewAssigned":true,"id":"877408","nbrOut":21,"planned":false,"timeOff":1798549565000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.863204,29.273181],"type":"Point"},"properties":{"crewAssigned":true,"id":"877412","nbrOut":1,"planned":false,"timeOff":1798553666346},"type":"Feature"}
+{"geometry":{"coordinates":[-99.863204,29.273181],"type":"Point"},"properties":{"crewAssigned":true,"id":"877412","nbrOut":1,"planned":false,"timeOff":1798553666346},"type":"Feature"},
+{"geometry":{"coordinates":[-98.564671,26.810002],"type":"Point"},"properties":{"crewAssigned":true,"id":"877414","nbrOut":5,"planned":false,"timeOff":1798549565000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.988963,29.356874],"type":"Point"},"properties":{"cause":"Planned","crewAssigned":true,"id":"877416","nbrOut":2,"planned":true,"timeOff":1798557184000},"type":"Feature"}
 ]}
