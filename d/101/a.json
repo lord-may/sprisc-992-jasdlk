@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.204263,34.76614],"type":"Point"},"properties":{"cause":"Maintenance","code":"110","crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-30T17:26:39.31-06:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-30T13:27:19.38-06:00","outageName":"","outagePoint":{"lat":34.766140481046136,"lng":-92.20426348515977},"outageRecID":"2026-12-30-0320","outageStartTime":"2026-12-30T13:18:59-06:00","outageWorkStatus":"Repair in Progress","statusMessage":null,"streetsAffected":["KNIGHT DR"],"verified":true},"type":"Feature"}
+
 ]}
