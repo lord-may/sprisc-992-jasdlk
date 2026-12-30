@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.246297,30.641427],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-30T08:54:38.247-06:00","outageName":"3032443-1-1","outagePoint":{"lat":30.641427184654784,"lng":-96.2462965992822},"outageRecID":"2026-12-30-0889","outageStartTime":"2026-12-30T08:52:11-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"},
+{"geometry":{"coordinates":[-96.391443,30.673597],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":6,"customersOutNow":6,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-30T08:55:39.3-06:00","outageName":"XFMR41508","outagePoint":{"lat":30.673596519457803,"lng":-96.39144288864247},"outageRecID":"2026-12-30-0890","outageStartTime":"2026-12-30T08:52:29-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
