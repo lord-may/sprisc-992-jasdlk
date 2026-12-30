@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.415991,30.677076],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419310","nbrOut":1,"planned":true,"timeOff":1798638152000},"type":"Feature"},
 {"geometry":{"coordinates":[-99.233566,30.284195],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419311","nbrOut":1,"planned":true,"timeOff":1798640673000},"type":"Feature"},
-{"geometry":{"coordinates":[-98.85577,30.219183],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419312","nbrOut":1,"planned":true,"timeOff":1798642010000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.85577,30.219183],"type":"Point"},"properties":{"cause":"Pre-arranged / Scheduled","id":"419312","nbrOut":1,"planned":true,"timeOff":1798642010000},"type":"Feature"},
+{"geometry":{"coordinates":[-99.217306,30.055618],"type":"Point"},"properties":{"cause":"Cause to be determined","id":"419313","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1798644960000},"type":"Feature"}
 ]}

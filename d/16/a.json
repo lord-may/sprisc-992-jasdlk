@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.883258,30.558688],"type":"Point"},"properties":{"comment":"Crew Assigned","estimateTime":1798650000000,"id":"628703","nbrOut":2,"planned":false,"timeOff":1798642443000},"type":"Feature"},
 {"geometry":{"coordinates":[-94.400944,30.331038],"type":"Point"},"properties":{"comment":"Scheduled Maintenance/ System upgrade","estimateTime":1798650900000,"id":"628704","nbrOut":1,"planned":false,"timeOff":1798643318755},"type":"Feature"},
 {"geometry":{"coordinates":[-94.797864,31.000499],"type":"Point"},"properties":{"comment":"Construction crew on site.","estimateTime":1798651800000,"id":"628705","nbrOut":1,"planned":false,"timeOff":1798644303795},"type":"Feature"}
 ]}
