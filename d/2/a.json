@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.39427,35.38767],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"2026-12-30T07:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-30T02:20:52Z","title":"Area Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-97.39405,35.78882],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"2026-12-30T11:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-30T05:03:15Z","title":"Area Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-97.39405,35.78882],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":null,"cust_a":{"mask":10,"val":9},"etr":"2026-12-30T07:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-30T05:03:15Z","title":"Area Outage"},"type":"Feature"}
 ]}
