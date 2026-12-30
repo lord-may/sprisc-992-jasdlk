@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.235434,30.698342],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":7,"customersOutNow":7,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-30T10:41:27.017-06:00","outageName":"T32226","outagePoint":{"lat":30.698342101602968,"lng":-93.23543372787273},"outageRecID":"2026-12-30-3884","outageStartTime":"2026-12-30T10:40:48-06:00","outageWorkStatus":"","streetsAffected":["EVERGREEN #25","EVERGREEN #28","EVERGREEN #30","EVERGREEN #32","EVERGREEN #34               ","EVERGREEN #36","EVERGREEN #40"],"verified":false},"type":"Feature"}
 ]}
