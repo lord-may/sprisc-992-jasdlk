@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.051169,30.517646],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-30T16:09:22.883-06:00","outageName":"D53351","outagePoint":{"lat":30.517646462439515,"lng":-93.05116929347909},"outageRecID":"2026-12-30-3894","outageStartTime":"2026-12-30T16:06:53-06:00","outageWorkStatus":"","streetsAffected":["CLARK AVE TRA","LEGNON ST MH"],"verified":false},"type":"Feature"}
 ]}

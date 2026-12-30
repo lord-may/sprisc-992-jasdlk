@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.272468,34.804821],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-30T18:42:12-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-30T15:16:00.143-06:00","outageName":"","outagePoint":{"lat":34.80482058921068,"lng":-92.27246805603257},"outageRecID":"2026-12-30-0321","outageStartTime":"2026-12-30T14:42:12-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["PICKWICK LN"],"verified":true},"type":"Feature"}
+
 ]}
