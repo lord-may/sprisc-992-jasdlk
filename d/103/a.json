@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-97.969924,29.865424],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-29T21:21:45.737-06:00","outageName":"","outagePoint":{"lat":29.865423963665975,"lng":-97.96992409165924},"outageRecID":"2026-12-29-0175","outageStartTime":"2026-12-29T21:15:34-06:00","outageWorkStatus":"","streetsAffected":["SAGELEAF WILLOW DR"],"verified":false},"type":"Feature"}
 ]}
