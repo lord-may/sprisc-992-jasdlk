@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.302446,32.278554],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":9,"customersOutNow":9,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-30T15:59:10.44-06:00","outageName":"F26236","outagePoint":{"lat":32.27855427496229,"lng":-99.30244645326894},"outageRecID":"2026-12-30-0124","outageStartTime":"2026-12-30T15:58:50.33-06:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["CORNER OF CR 461","CR 461","CR 461 HUNTING CAMP & SL","CR 463","CR 463 (SHOP)","CR 470","HUNTING CAMP"],"verified":false},"type":"Feature"}
 ]}
