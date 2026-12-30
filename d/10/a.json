@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.30693,29.70253],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Mary (6)"]},{"property":"feeder","value":"3975D"},{"property":"predictedDevice","value":"0084137663"},{"property":"substation","value":"Park Street"}],"cause":"","etrTime":1798630200000,"id":2278642,"identifier":"INC 8106082030","lastUpdatedTime":1798623264000,"latitude":29.70253,"longitude":-91.30693,"numPeople":6,"startTime":1798622752000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
