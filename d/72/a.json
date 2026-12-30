@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-91.746776,33.94611],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-30T19:00:04.983-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-30T15:02:21.547-06:00","outageName":"","outagePoint":{"lat":33.94610982701102,"lng":-91.746775749867},"outageRecID":"2026-12-30-0702","outageStartTime":"2026-12-30T14:59:36-06:00","outageWorkStatus":"Crew in Route","streetsAffected":["GREENFIELD RD."],"verified":false},"type":"Feature"}
 ]}
