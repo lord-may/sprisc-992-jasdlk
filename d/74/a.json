@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.338719,31.391735],"type":"Point"},"properties":{"cause":"110 Maintenance","code":"110","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-31T09:54:39.01-06:00","outageName":"T9218","outagePoint":{"lat":31.391734745978383,"lng":-96.3387185773493},"outageRecID":"2026-12-31-1693","outageStartTime":"2026-12-31T09:38:12-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
