@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-95.543648,32.252511],"type":"Point"},"properties":{"cause":"430 Dead Tree/Tree Limb in ROW","code":"430","crewAssigned":true,"customersOutInitially":39,"customersOutNow":39,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-31T17:34:24.91-06:00","outageName":"2026-12-31-0860","outagePoint":{"lat":32.252510777953226,"lng":-95.54364788777565},"outageRecID":"2026-12-31-0860","outageStartTime":"2026-12-31T17:32:11-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
