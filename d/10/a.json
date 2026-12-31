@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.42421,31.35561],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Rapides (1)"]},{"property":"feeder","value":"5455F"},{"property":"predictedDevice","value":"0239925053"},{"property":"substation","value":"Buhlow Lake"}],"cause":"","etrTime":1798750800000,"id":2279209,"identifier":"INC 8106082240","lastUpdatedTime":1798743311000,"latitude":31.35561,"longitude":-92.42421,"numPeople":1,"startTime":1798743026000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
