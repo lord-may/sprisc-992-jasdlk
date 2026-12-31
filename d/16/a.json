@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.473712,30.460583],"type":"Point"},"properties":{"comment":"Crew on site","estimateTime":1798731000000,"id":"628740","nbrOut":1,"planned":false,"timeOff":1798722780000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-94.175808,30.490963],[-94.174667,30.491072],[-94.175071,30.491118],[-94.175808,30.490963]]],"type":"Polygon"},{"coordinates":[-94.175179,30.491048],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Scheduled Maintenance/ System upgrade","estimateTime":1798736400000,"id":"628744","nbrOut":3,"planned":false,"timeOff":1798728385036},"type":"Feature"}
 ]}
