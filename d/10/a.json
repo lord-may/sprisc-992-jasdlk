@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-91.22332,29.70033],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Mary (7)"]},{"property":"feeder","value":"3947B"},{"property":"predictedDevice","value":"0350337589"},{"property":"substation","value":"Berwick (Oregon St.)"}],"cause":"","etrTime":1798742700000,"id":2279180,"identifier":"INC 8106082232","lastUpdatedTime":1798735513000,"latitude":29.70033,"longitude":-91.22332,"numPeople":7,"startTime":1798735443000,"status":"","title":"Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-91.31135,29.69298],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["St. Mary (5)"]},{"property":"feeder","value":"3975B"},{"property":"predictedDevice","value":"0069637321"},{"property":"substation","value":"Park Street"}],"cause":"","etrTime":1798742700000,"id":2279181,"identifier":"INC 8106082233","lastUpdatedTime":1798735513000,"latitude":29.69298,"longitude":-91.31135,"numPeople":5,"startTime":1798735459000,"status":"","title":"Outage"},"type":"Feature"}
+
 ]}
