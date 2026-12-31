@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.626636,33.036726],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":26,"customersOutNow":3,"customersRestored":23,"estimatedTimeOfRestoral":"2026-12-30T19:52:22.337-06:00","isPlanned":false,"outageEndTime":"2026-12-30T19:10:26-06:00","outageModifiedTime":"2026-12-30T19:11:47.363-06:00","outageName":"FDR1001","outagePoint":{"lat":33.036726368569006,"lng":-96.6266364149772},"outageRecID":"2026-12-30-1663","outageStartTime":"2026-12-30T16:50:50-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
+
 ]}
