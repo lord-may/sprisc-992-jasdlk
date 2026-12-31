@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.497522,31.823128],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-31T13:42:50.63-06:00","outageName":"TR_4825","outagePoint":{"lat":31.823127999918892,"lng":-99.49752199999631},"outageRecID":"2026-12-31-0121","outageStartTime":"2026-12-31T13:37:00-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
