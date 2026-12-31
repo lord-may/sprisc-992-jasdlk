@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.708554,29.180776],"type":"Point"},"properties":{"comment":"active power fail,   Next available KEC crew to be enroute.","crewAssigned":true,"id":"335828","nbrOut":1,"planned":false,"timeOff":1798727427973},"type":"Feature"},
-{"geometry":{"coordinates":[-98.339176,28.799346],"type":"Point"},"properties":{"comment":"Next available KEC crew to be enroute.","crewAssigned":false,"id":"335829","nbrOut":1,"planned":false,"timeOff":1798728560670},"type":"Feature"}
+{"geometry":{"coordinates":[-98.339176,28.799346],"type":"Point"},"properties":{"comment":"Next available KEC crew to be enroute.","crewAssigned":true,"id":"335829","nbrOut":1,"planned":false,"timeOff":1798728560670},"type":"Feature"}
 ]}
