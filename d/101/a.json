@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.209472,34.809639],"type":"Point"},"properties":{"cause":"Cause unknown","code":"999","crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2027-01-01T12:38:27.037-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-01T08:40:23.537-06:00","outageName":"","outagePoint":{"lat":34.809639099992935,"lng":-92.2094719908673},"outageRecID":"2027-01-01-0002","outageStartTime":"2027-01-01T08:30:30-06:00","outageWorkStatus":"Crew in Route","statusMessage":null,"streetsAffected":["WADLEY RD"],"verified":true},"type":"Feature"}
+
 ]}
