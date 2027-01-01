@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-97.90568,30.23473],[-97.90479,30.23535],[-97.90452,30.23558],[-97.9046,30.23563],[-97.90495,30.2358],[-97.90522,30.2359],[-97.90536,30.23589],[-97.90551,30.23577],[-97.906,30.23506],[-97.90613,30.23487],[-97.90619,30.23476],[-97.90568,30.23473]]],"type":"Polygon"},{"coordinates":[-97.90538,30.23532],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"EQUP-Equipment Failure"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On-site","es-US":"En sitio","orig":"On-Site"},"cust_a":{"val":30},"etr":"2027-01-01T22:30:00Z","etr_confidence":null,"inc_id":"J.27.01.0031","n_out":1,"start_time":"2027-01-01T20:26:33Z","title":"Area Outage"},"type":"Feature"}
+
 ]}
