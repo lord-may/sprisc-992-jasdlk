@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-99.479923,36.467112],"type":"Point"},"properties":{"AffectedCounties":null,"AffectedRegions":null,"Assigned":"True","AssignedTo":"Truck 47","CaseNumber":"270101-P0001","CaseStatus":"Predicted","Cause":"","CutomersAffected":1,"ElementName":"T-6223","EndTime":"/Date(-62135575200000)/","OutageTime":"1/1/2027 1:16:20 PM","PoleNumber":"6223","RestorationTime":null,"StartTime":"/Date(-62135575200000)/","X":-99.47992261391055,"Y":36.467112149343784,"__type":"OutageWebMap.Web.MobileOutage"},"type":"Feature"}
 ]}

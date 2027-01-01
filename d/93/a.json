@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.24679,30.55624],"type":"Point"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Confirmed","es-US":"Confirmado","orig":"Created"},"cust_a":{"val":2},"etr":"2027-01-01T21:15:00Z","etr_confidence":null,"inc_id":"J.27.01.0025","n_out":1,"start_time":"2027-01-01T19:03:39Z","title":"Area Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-98.3621,29.91347],"type":"Point"},"properties":{"cause":{"EN-US":"Assessing","es-US":"Evaluando","orig":"_default"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Dispatched","es-US":"Despachado","orig":"Dispatched"},"cust_a":{"val":1},"etr":"2027-01-01T21:15:00Z","etr_confidence":null,"inc_id":"J.27.01.0026","n_out":1,"start_time":"2027-01-01T19:08:38Z","title":"Area Outage"},"type":"Feature"}
 ]}
