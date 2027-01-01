@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.001452,30.783046],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":11,"customersOutNow":11,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-01T01:43:01.537-06:00","outageName":"D55397","outagePoint":{"lat":30.78304601832174,"lng":-93.00145177694384},"outageRecID":"2027-01-01-0001","outageStartTime":"2027-01-01T01:41:58-06:00","outageWorkStatus":"","streetsAffected":["DICKENS RD","DICKENS RD HSE","DICKENS RD SHOP","DICKENS RD SHOP IN BACK","JOHN COMPTON RD","JOHN COMPTON RD MH","JOHN COMPTON RD SHOP","JOHN COMPTON RD TRA"],"verified":false},"type":"Feature"}
 ]}
