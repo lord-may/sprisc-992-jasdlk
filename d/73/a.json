@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.410917,35.100315],"type":"Point"},"properties":{"cause":"Unknown","code":"999","crewAssigned":true,"customersOutInitially":7,"customersOutNow":7,"customersRestored":0,"estimatedTimeOfRestoral":"2027-01-01T11:00:00-06:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-01T09:16:51.26-06:00","outageName":"FUS4569 - I102","outagePoint":{"lat":35.10031469627627,"lng":-92.41091746711693},"outageRecID":"2027-01-01-0001","outageStartTime":"2027-01-01T08:40:27-06:00","outageWorkStatus":"Repair in Progress","streetsAffected":["DAN ROSE DR","DAN ROSE DR (ACCESSORY)","TRISON LN","TRISON LN APT 2"],"verified":true},"type":"Feature"}
+
 ]}
