@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-91.78159,29.92451],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Iberia (1)"]},{"property":"feeder","value":"3032B"},{"property":"predictedDevice","value":"8582645765"},{"property":"substation","value":"Darnall Rd."}],"cause":"","etrTime":1798830900000,"id":2279517,"identifier":"INC 8106082349","lastUpdatedTime":1798823413000,"latitude":29.92451,"longitude":-91.78159,"numPeople":1,"startTime":1798823194000,"status":"","title":"Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-91.78005,29.91512],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Iberia (2)"]},{"property":"feeder","value":"3032B"},{"property":"predictedDevice","value":"8585145423"},{"property":"substation","value":"Darnall Rd."}],"cause":"","etrTime":1798835400000,"id":2279537,"identifier":"INC 8106082353","lastUpdatedTime":1798828213000,"latitude":29.91512,"longitude":-91.78005,"numPeople":2,"startTime":1798828195000,"status":"","title":"Outage"},"type":"Feature"}
+
 ]}
