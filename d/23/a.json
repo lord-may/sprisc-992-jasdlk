@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.767789,26.406022],"type":"Point"},"properties":{"crewAssigned":true,"id":"877608","nbrOut":6,"planned":false,"timeOff":1798905664000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.206616,27.624573],"type":"Point"},"properties":{"crewAssigned":false,"id":"877609","nbrOut":1,"planned":false,"timeOff":1798907970893},"type":"Feature"}
+{"geometry":{"coordinates":[-98.588827,27.006589],"type":"Point"},"properties":{"comment":"Currently 62 meters are without power. At this time, the cause of the outage and restoration time are unknown. We appreciate your patience as crews work to restore power as quickly and safely as possible. Outage updates will be posted on our outage map as they become available.","crewAssigned":true,"id":"877625","nbrOut":62,"planned":false,"timeOff":1798908517000},"type":"Feature"}
 ]}
