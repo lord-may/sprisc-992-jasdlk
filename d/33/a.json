@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.559281,35.681563],"type":"Point"},"properties":{"comment":"Crew has been Dispatched to Outage location.","crewAssigned":false,"id":"383355","nbrOut":7,"planned":false,"timeOff":1798865440769},"type":"Feature"}
+{"geometry":{"coordinates":[-92.559281,35.681563],"type":"Point"},"properties":{"comment":"Crew has Arrived Onsite and is Troubleshooting the outage.","crewAssigned":false,"id":"383355","nbrOut":7,"planned":false,"timeOff":1798865440769},"type":"Feature"}
 ]}

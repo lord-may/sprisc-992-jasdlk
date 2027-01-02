@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.33764,30.80567],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Avoyelles (1)","Evangeline (3)"]},{"property":"feeder","value":"6357B"},{"property":"predictedDevice","value":"6847177905"},{"property":"substation","value":"Morrison Corner"}],"cause":"","etrTime":1798874100000,"id":2279876,"identifier":"INC 8106082375","lastUpdatedTime":1798866609000,"latitude":30.80567,"longitude":-92.33764,"numPeople":4,"startTime":1798866552000,"status":"","title":"Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.29882,31.25727],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Rapides (2)"]},{"property":"feeder","value":"5482B"},{"property":"predictedDevice","value":"0629521467"},{"property":"substation","value":"Ruby"}],"cause":"","etrTime":1798875000000,"id":2279880,"identifier":"INC 8106082376","lastUpdatedTime":1798867509000,"latitude":31.25727,"longitude":-92.29882,"numPeople":2,"startTime":1798867259000,"status":"","title":"Outage"},"type":"Feature"}
+
 ]}
