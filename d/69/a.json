@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-91.806934,35.230334],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2027-01-01T18:00:00-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-01T15:54:09.377-08:00","outageName":"2027-01-01-0014","outagePoint":{"lat":35.230334321416755,"lng":-91.80693391855787},"outageRecID":"2027-01-01-0014","outageStartTime":"2027-01-01T14:08:27-08:00","outageWorkStatus":"","streetsAffected":["WILL BLVD"],"verified":false},"type":"Feature"}
+
 ]}
