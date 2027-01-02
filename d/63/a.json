@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-107.029712,33.198678],[-106.953588,33.462123],[-106.965904,33.467699],[-106.966048,33.467549],[-107.046807,33.210915],[-107.029712,33.198678]]],"type":"Polygon"},{"coordinates":[-107.001585,33.3265],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"id":"255222","nbrOut":12,"planned":false,"timeOff":1798914460000},"type":"Feature"}
 ]}
