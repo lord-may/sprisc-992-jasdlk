@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-91.78289,30.03441],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Iberia (3)"]},{"property":"feeder","value":"3684A"},{"property":"predictedDevice","value":"8577549766"},{"property":"substation","value":"Belle Place"}],"cause":"","etrTime":1798920000000,"id":2280024,"identifier":"INC 8106082512","lastUpdatedTime":1798912511000,"latitude":30.03441,"longitude":-91.78289,"numPeople":3,"startTime":1798912431000,"status":"","title":"Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-93.6296,31.40017],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Sabine (2)"]},{"property":"feeder","value":"5242"},{"property":"predictedDevice","value":"6476126858"},{"property":"substation","value":"Many 138"}],"cause":"","etrTime":1798920900000,"id":2280026,"identifier":"INC 8106082514","lastUpdatedTime":1798913109000,"latitude":31.40017,"longitude":-93.6296,"numPeople":2,"startTime":1798912851000,"status":"","title":"Outage"},"type":"Feature"}
+
 ]}
