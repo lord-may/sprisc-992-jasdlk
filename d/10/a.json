@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.33764,30.80567],"type":"Point"},"properties":{"additionalProperties":[{"property":"AREA_COUNTY_COUNT","value":["Avoyelles (1)","Evangeline (3)"]},{"property":"feeder","value":"6357B"},{"property":"predictedDevice","value":"6847177905"},{"property":"substation","value":"Morrison Corner"}],"cause":"","etrTime":1798874100000,"id":2279876,"identifier":"INC 8106082375","lastUpdatedTime":1798866609000,"latitude":30.80567,"longitude":-92.33764,"numPeople":4,"startTime":1798866552000,"status":"","title":"Outage"},"type":"Feature"}
 ]}
