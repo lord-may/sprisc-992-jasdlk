@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.356416,30.666742],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":58,"customersOutNow":58,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-02T09:08:40.667-06:00","outageName":"OH27496","outagePoint":{"lat":30.666742213486227,"lng":-96.35641624722498},"outageRecID":"2027-01-02-0005","outageStartTime":"2027-01-02T08:58:44-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
